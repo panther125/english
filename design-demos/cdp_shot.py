@@ -13,9 +13,9 @@ CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
 
 class CDP:
-    def __init__(self, url: str, width=1440, height=960, port=9333):
+    def __init__(self, url: str, width=1440, height=960, port=9333, profile=None):
         self.port = port
-        self.profile = os.path.join(os.path.dirname(__file__), ".cdp-profile")
+        self.profile = profile or os.path.join(os.path.dirname(__file__), f".cdp-profile-{port}")
         self.proc = subprocess.Popen(
             [
                 CHROME,

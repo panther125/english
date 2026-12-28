@@ -27,4 +27,4 @@ dist-ssr
 .workbuddy/
 
 # Browser profile / cache
-design-demos/.cdp-profile/
+design-demos/.cdp-profile*/
