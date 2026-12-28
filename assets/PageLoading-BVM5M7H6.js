@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./Icon-mChDmR5F.js";t();var n=e(),r=({label:e=`正在加载…`})=>(0,n.jsxs)(`div`,{className:`jlb-page-loading`,role:`status`,"aria-live":`polite`,children:[(0,n.jsx)(`span`,{className:`jlb-page-loading__spinner`,"aria-hidden":`true`}),(0,n.jsx)(`p`,{children:e})]});export{r as t};
