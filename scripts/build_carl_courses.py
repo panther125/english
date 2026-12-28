@@ -2,8 +2,8 @@ import json
 import os
 import glob
 
-source_dir = r"D:\Desktop\yinyuxuexi\earthworm-main\packages\xingrong-courses\data\courses"
-output_file = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "assets", "xingrong_courses.json")
+source_dir = r"D:\Desktop\yinyuxuexi\earthworm-main\packages\carl-courses\data\courses"
+output_file = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "src", "assets", "carl_courses.json")
 
 courses = []
 
@@ -32,8 +32,8 @@ for filepath in json_files:
     
     if words:
         courses.append({
-            "id": f"xingrong-{course_num:02d}",
-            "category": "星荣课程",
+            "id": f"carl-{course_num:02d}",
+            "category": "Carl课程",
             "title": f"第 {course_num} 课",
             "words": words
         })
@@ -41,5 +41,5 @@ for filepath in json_files:
 with open(output_file, "w", encoding="utf-8") as f:
     json.dump(courses, f, ensure_ascii=False, indent=2)
 
-print(f"Successfully generated {len(courses)} xingrong courses to {output_file}")
+print(f"Successfully generated {len(courses)} Carl courses to {output_file}")
 print(f"Total items: {sum(len(c['words']) for c in courses)}")

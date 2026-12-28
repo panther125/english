@@ -1,0 +1,1440 @@
+[
+  {
+    "id": "movie-wall-street-english",
+    "category": "影视英语",
+    "title": "华尔街英语 (Wall Street English)",
+    "words": [
+      {
+        "en": "He decided to invest in a small company.",
+        "zh": "他决定投资一家小公司。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"He decided to invest in a small company.\"",
+        "zh": "一种自然的表达是：“他决定投资一家小公司。”"
+      },
+      {
+        "en": "The stock price rose after the meeting.",
+        "zh": "会议后股价上涨了。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"The stock price rose after the meeting.\"",
+        "zh": "你可能会听到有人说：“会议后股价上涨了。”"
+      },
+      {
+        "en": "The market changes faster than people expect.",
+        "zh": "市场变化比人们预想的更快。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"The market changes faster than people expect.\"",
+        "zh": "这里有一个实用表达：“市场变化比人们预想的更快。”"
+      },
+      {
+        "en": "The company made a profit this year.",
+        "zh": "公司今年实现了盈利。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"The company made a profit this year.\"",
+        "zh": "可以这样说：“公司今年实现了盈利。”"
+      },
+      {
+        "en": "We need to stay within the budget.",
+        "zh": "我们需要控制在预算范围内。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"We need to stay within the budget.\"",
+        "zh": "一种自然的表达是：“我们需要控制在预算范围内。”"
+      },
+      {
+        "en": "The client asked for a clear plan.",
+        "zh": "客户要求一份清晰的计划。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"The client asked for a clear plan.\"",
+        "zh": "你可能会听到有人说：“客户要求一份清晰的计划。”"
+      },
+      {
+        "en": "They met to negotiate a new contract.",
+        "zh": "他们见面协商一份新合同。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"They met to negotiate a new contract.\"",
+        "zh": "这里有一个实用表达：“他们见面协商一份新合同。”"
+      },
+      {
+        "en": "She built a successful career in finance.",
+        "zh": "她在金融行业建立了成功的事业。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"She built a successful career in finance.\"",
+        "zh": "可以这样说：“她在金融行业建立了成功的事业。”"
+      },
+      {
+        "en": "A careful investor reads the report before making a decision.",
+        "zh": "谨慎的投资者在做决定前会先阅读报告。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"A careful investor reads the report before making a decision.\"",
+        "zh": "一种自然的表达是：“谨慎的投资者在做决定前会先阅读报告。”"
+      },
+      {
+        "en": "The team discussed the risk before they signed the contract.",
+        "zh": "团队在签合同前讨论了风险。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"The team discussed the risk before they signed the contract.\"",
+        "zh": "你可能会听到有人说：“团队在签合同前讨论了风险。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-wall-street-english-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-wall-street-english-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "he": "他",
+      "to": "到",
+      "invest": "投资",
+      "in": "在……里",
+      "a": "一个",
+      "small": "微弱的",
+      "company": "公司",
+      "the": "这",
+      "stock": "原料",
+      "price": "价格",
+      "rose": "玫瑰",
+      "after": "以后的",
+      "meeting": "会议",
+      "market": "市场",
+      "than": "比",
+      "people": "人",
+      "expect": "期待",
+      "profit": "益处",
+      "this": "这个",
+      "year": "年",
+      "we": "我们",
+      "need": "缺乏",
+      "stay": "停留",
+      "budget": "预算",
+      "for": "为了",
+      "clear": "通过",
+      "plan": "计划",
+      "they": "他们",
+      "negotiate": "协商",
+      "new": "新近",
+      "contract": "婚约",
+      "she": "她",
+      "successful": "成功的",
+      "career": "职业",
+      "finance": "财源",
+      "careful": "小心的",
+      "report": "报告",
+      "before": "在……之前",
+      "decision": "决定",
+      "team": "团队",
+      "risk": "风险"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-desperate-housewives",
+    "category": "影视英语",
+    "title": "绝望主妇 第一季",
+    "words": [
+      {
+        "en": "My name is Mary Alice Young.",
+        "zh": "我的名字是玛丽·爱丽丝·杨。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"My name is Mary Alice Young.\"",
+        "zh": "一种自然的表达是：“我的名字是玛丽·爱丽丝·杨。”"
+      },
+      {
+        "en": "When you read this morning's paper, you may see the story.",
+        "zh": "当你读今天早上的报纸时，你可能会看到这个故事。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"When you read this morning's paper, you may see the story.\"",
+        "zh": "你可能会听到有人说：“当你读今天早上的报纸时，你可能会看到这个故事。”"
+      },
+      {
+        "en": "You may come across an article about my neighborhood.",
+        "zh": "你可能会看到一篇关于我所在社区的文章。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"You may come across an article about my neighborhood.\"",
+        "zh": "这里有一个实用表达：“你可能会看到一篇关于我所在社区的文章。”"
+      },
+      {
+        "en": "It was an unusual day for everyone on the street.",
+        "zh": "对街上的每个人来说，那都是不寻常的一天。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"It was an unusual day for everyone on the street.\"",
+        "zh": "可以这样说：“对街上的每个人来说，那都是不寻常的一天。”"
+      },
+      {
+        "en": "Normally, there is never anything newsworthy about my life.",
+        "zh": "通常，我的生活没有任何值得报道的新闻。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"Normally, there is never anything newsworthy about my life.\"",
+        "zh": "一种自然的表达是：“通常，我的生活没有任何值得报道的新闻。”"
+      },
+      {
+        "en": "She greeted her neighbor with a warm smile.",
+        "zh": "她带着温暖的笑容向邻居问好。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"She greeted her neighbor with a warm smile.\"",
+        "zh": "你可能会听到有人说：“她带着温暖的笑容向邻居问好。”"
+      },
+      {
+        "en": "Every house on the street hides a secret.",
+        "zh": "街上的每栋房子都藏着一个秘密。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"Every house on the street hides a secret.\"",
+        "zh": "这里有一个实用表达：“街上的每栋房子都藏着一个秘密。”"
+      },
+      {
+        "en": "They live in a quiet suburb with perfect gardens.",
+        "zh": "他们住在一个有着漂亮花园的安静郊区。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"They live in a quiet suburb with perfect gardens.\"",
+        "zh": "可以这样说：“他们住在一个有着漂亮花园的安静郊区。”"
+      },
+      {
+        "en": "The neighbors noticed that something had changed on the street.",
+        "zh": "邻居们注意到街上发生了某些变化。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"The neighbors noticed that something had changed on the street.\"",
+        "zh": "一种自然的表达是：“邻居们注意到街上发生了某些变化。”"
+      },
+      {
+        "en": "She closed the curtain and kept the secret to herself.",
+        "zh": "她拉上窗帘，把秘密藏在心里。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"She closed the curtain and kept the secret to herself.\"",
+        "zh": "你可能会听到有人说：“她拉上窗帘，把秘密藏在心里。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-desperate-housewives-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-desperate-housewives-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "my": "我的",
+      "name": "名字",
+      "is": "是",
+      "young": "年轻的",
+      "when": "当……时",
+      "you": "你",
+      "read": "阅读",
+      "this": "这个",
+      "paper": "纸",
+      "may": "可能",
+      "the": "这",
+      "story": "故事",
+      "come": "出现",
+      "across": "在……对面",
+      "an": "一个",
+      "article": "文章",
+      "about": "关于",
+      "neighborhood": "社区",
+      "it": "它",
+      "was": "是",
+      "day": "天",
+      "for": "为了",
+      "everyone": "人人",
+      "on": "在……上",
+      "street": "街道",
+      "normally": "通常，正常地",
+      "there": "那里",
+      "never": "从未",
+      "anything": "任何事",
+      "life": "生命",
+      "she": "她",
+      "her": "她",
+      "neighbor": "邻居",
+      "with": "和",
+      "a": "一个",
+      "warm": "温暖的",
+      "smile": "微笑",
+      "every": "每隔…的",
+      "house": "住宅",
+      "secret": "秘密",
+      "they": "他们",
+      "live": "活的",
+      "in": "在……里",
+      "quiet": "安静的",
+      "perfect": "完美的",
+      "that": "那个",
+      "something": "某事",
+      "had": "有",
+      "curtain": "窗帘",
+      "and": "和",
+      "to": "到",
+      "herself": "她亲自"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-friends-s1",
+    "category": "影视英语",
+    "title": "老友记 第一季 Friends Season 1",
+    "words": [
+      {
+        "en": "There's nothing to tell. It's just some guy I work with.",
+        "zh": "没什么好说的。只是我一个同事而已。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"There's nothing to tell. It's just some guy I work with.\"",
+        "zh": "一种自然的表达是：“没什么好说的。只是我一个同事而已。”"
+      },
+      {
+        "en": "Come on. You're going out with a guy.",
+        "zh": "得了吧。你都要跟一个男人出去约会了。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"Come on. You're going out with a guy.\"",
+        "zh": "你可能会听到有人说：“得了吧。你都要跟一个男人出去约会了。”"
+      },
+      {
+        "en": "There's gotta be something wrong with him.",
+        "zh": "他身上肯定有什么不对劲的地方。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"There's gotta be something wrong with him.\"",
+        "zh": "这里有一个实用表达：“他身上肯定有什么不对劲的地方。”"
+      },
+      {
+        "en": "So does he have a hump? A hump and a hairpiece?",
+        "zh": "那他是不是驼背？驼背还戴假发？",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"So does he have a hump? A hump and a hairpiece?\"",
+        "zh": "可以这样说：“那他是不是驼背？驼背还戴假发？”"
+      },
+      {
+        "en": "Wait. Does he eat chalk?",
+        "zh": "等等。他吃粉笔吗？",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"Wait. Does he eat chalk?\"",
+        "zh": "一种自然的表达是：“等等。他吃粉笔吗？”"
+      },
+      {
+        "en": "She found a new roommate in the city.",
+        "zh": "她在城里找到了一个新室友。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"She found a new roommate in the city.\"",
+        "zh": "你可能会听到有人说：“她在城里找到了一个新室友。”"
+      },
+      {
+        "en": "They always meet for coffee at Central Perk.",
+        "zh": "他们总是在中央咖啡馆见面喝咖啡。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"They always meet for coffee at Central Perk.\"",
+        "zh": "这里有一个实用表达：“他们总是在中央咖啡馆见面喝咖啡。”"
+      },
+      {
+        "en": "He is nervous about his first date.",
+        "zh": "他对第一次约会感到很紧张。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"He is nervous about his first date.\"",
+        "zh": "可以这样说：“他对第一次约会感到很紧张。”"
+      },
+      {
+        "en": "They sat in the cafe and talked about their plans for the evening.",
+        "zh": "他们坐在咖啡馆里谈论晚上的计划。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"They sat in the cafe and talked about their plans for the evening.\"",
+        "zh": "一种自然的表达是：“他们坐在咖啡馆里谈论晚上的计划。”"
+      },
+      {
+        "en": "Just when everything seemed fine, another problem appeared.",
+        "zh": "就在一切看似顺利时，另一个问题出现了。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"Just when everything seemed fine, another problem appeared.\"",
+        "zh": "你可能会听到有人说：“就在一切看似顺利时，另一个问题出现了。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-friends-s1-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-friends-s1-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "nothing": "无",
+      "to": "到",
+      "just": "刚刚",
+      "some": "一些",
+      "i": "我",
+      "work": "工作",
+      "with": "和",
+      "come": "出现",
+      "on": "在……上",
+      "out": "向",
+      "a": "一个",
+      "be": "是",
+      "something": "某事",
+      "wrong": "坏事",
+      "him": "他",
+      "so": "所以",
+      "does": "做",
+      "he": "他",
+      "have": "有",
+      "and": "和",
+      "wait": "等待",
+      "eat": "吃饭",
+      "chalk": "记录",
+      "she": "她",
+      "found": "建立",
+      "new": "新近",
+      "in": "在……里",
+      "the": "这",
+      "city": "城市",
+      "they": "他们",
+      "always": "总是",
+      "meet": "见面",
+      "for": "为了",
+      "coffee": "咖啡",
+      "at": "在",
+      "central": "中心的",
+      "is": "是",
+      "nervous": "紧张的",
+      "about": "关于",
+      "his": "他的",
+      "first": "第一",
+      "date": "日期",
+      "cafe": "咖啡馆",
+      "their": "它们的",
+      "evening": "傍晚",
+      "when": "当……时",
+      "everything": "万事",
+      "fine": "好的",
+      "another": "另一个",
+      "problem": "难题"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-green-book",
+    "category": "影视英语",
+    "title": "绿皮书 Green Book",
+    "words": [
+      {
+        "en": "Tony took a job as a driver for the tour.",
+        "zh": "托尼接下了一份为巡演开车的工作。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"Tony took a job as a driver for the tour.\"",
+        "zh": "一种自然的表达是：“托尼接下了一份为巡演开车的工作。”"
+      },
+      {
+        "en": "Dr. Shirley was a talented pianist.",
+        "zh": "谢利博士是一位才华横溢的钢琴家。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"Dr. Shirley was a talented pianist.\"",
+        "zh": "你可能会听到有人说：“谢利博士是一位才华横溢的钢琴家。”"
+      },
+      {
+        "en": "They traveled south for a concert tour.",
+        "zh": "他们南下进行巡回演出。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"They traveled south for a concert tour.\"",
+        "zh": "这里有一个实用表达：“他们南下进行巡回演出。”"
+      },
+      {
+        "en": "The concert hall was full of guests.",
+        "zh": "音乐厅里坐满了宾客。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"The concert hall was full of guests.\"",
+        "zh": "可以这样说：“音乐厅里坐满了宾客。”"
+      },
+      {
+        "en": "Some hotels did not welcome Black travelers.",
+        "zh": "有些酒店不接待黑人旅客。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"Some hotels did not welcome Black travelers.\"",
+        "zh": "一种自然的表达是：“有些酒店不接待黑人旅客。”"
+      },
+      {
+        "en": "He faced prejudice with courage and dignity.",
+        "zh": "他以勇气和尊严面对偏见。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"He faced prejudice with courage and dignity.\"",
+        "zh": "你可能会听到有人说：“他以勇气和尊严面对偏见。”"
+      },
+      {
+        "en": "She treated everyone with respect and dignity.",
+        "zh": "她尊重并体面地对待每个人。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"She treated everyone with respect and dignity.\"",
+        "zh": "这里有一个实用表达：“她尊重并体面地对待每个人。”"
+      },
+      {
+        "en": "Their journey became a lasting friendship.",
+        "zh": "他们的旅程成就了一段持久的友谊。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"Their journey became a lasting friendship.\"",
+        "zh": "可以这样说：“他们的旅程成就了一段持久的友谊。”"
+      },
+      {
+        "en": "The driver checked the map before they started the long tour.",
+        "zh": "司机在开始长途巡演前查看了地图。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"The driver checked the map before they started the long tour.\"",
+        "zh": "一种自然的表达是：“司机在开始长途巡演前查看了地图。”"
+      },
+      {
+        "en": "Music opened a conversation that words alone could not start.",
+        "zh": "音乐开启了一场仅靠语言无法开始的对话。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"Music opened a conversation that words alone could not start.\"",
+        "zh": "你可能会听到有人说：“音乐开启了一场仅靠语言无法开始的对话。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-green-book-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-green-book-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "a": "一个",
+      "job": "工作",
+      "as": "因为",
+      "driver": "司机",
+      "for": "为了",
+      "the": "这",
+      "tour": "游览",
+      "was": "是",
+      "pianist": "钢琴家",
+      "they": "他们",
+      "south": "南部",
+      "concert": "音乐会",
+      "hall": "会堂",
+      "full": "整整",
+      "of": "的",
+      "some": "一些",
+      "did": "做",
+      "not": "不",
+      "welcome": "不客气",
+      "black": "黑色",
+      "he": "他",
+      "prejudice": "偏见",
+      "with": "和",
+      "courage": "勇气",
+      "and": "和",
+      "dignity": "尊严",
+      "she": "她",
+      "everyone": "人人",
+      "respect": "尊重",
+      "their": "它们的",
+      "journey": "旅程",
+      "friendship": "友谊",
+      "map": "地图",
+      "before": "在……之前",
+      "long": "渴望，极想念",
+      "music": "音乐，乐曲",
+      "conversation": "对话",
+      "that": "那个",
+      "alone": "独自的",
+      "could": "能",
+      "start": "开始"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-modern-family-s2",
+    "category": "影视英语",
+    "title": "摩登家庭 第二季",
+    "words": [
+      {
+        "en": "Modern Family follows three related families.",
+        "zh": "《摩登家庭》讲述三个相关家庭的故事。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"Modern Family follows three related families.\"",
+        "zh": "一种自然的表达是：“《摩登家庭》讲述三个相关家庭的故事。”"
+      },
+      {
+        "en": "Phil often speaks directly to the camera.",
+        "zh": "菲尔经常直接对着镜头说话。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"Phil often speaks directly to the camera.\"",
+        "zh": "你可能会听到有人说：“菲尔经常直接对着镜头说话。”"
+      },
+      {
+        "en": "Jay makes a joke about the children.",
+        "zh": "杰拿孩子们开了一个玩笑。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"Jay makes a joke about the children.\"",
+        "zh": "这里有一个实用表达：“杰拿孩子们开了一个玩笑。”"
+      },
+      {
+        "en": "Every parent wants the best for their kids.",
+        "zh": "每位家长都想给孩子最好的。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"Every parent wants the best for their kids.\"",
+        "zh": "可以这样说：“每位家长都想给孩子最好的。”"
+      },
+      {
+        "en": "The whole family gathers for dinner.",
+        "zh": "全家人聚在一起吃晚餐。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"The whole family gathers for dinner.\"",
+        "zh": "一种自然的表达是：“全家人聚在一起吃晚餐。”"
+      },
+      {
+        "en": "Lily is getting ready for school.",
+        "zh": "莉莉正准备去上学。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"Lily is getting ready for school.\"",
+        "zh": "你可能会听到有人说：“莉莉正准备去上学。”"
+      },
+      {
+        "en": "The situation becomes funny and warm.",
+        "zh": "这个场面变得既好笑又温馨。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"The situation becomes funny and warm.\"",
+        "zh": "这里有一个实用表达：“这个场面变得既好笑又温馨。”"
+      },
+      {
+        "en": "They learn to solve problems together.",
+        "zh": "他们学会一起解决问题。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"They learn to solve problems together.\"",
+        "zh": "可以这样说：“他们学会一起解决问题。”"
+      },
+      {
+        "en": "The family tried to solve the problem before dinner.",
+        "zh": "这家人试图在晚饭前解决问题。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"The family tried to solve the problem before dinner.\"",
+        "zh": "一种自然的表达是：“这家人试图在晚饭前解决问题。”"
+      },
+      {
+        "en": "Everyone had a different idea about the weekend plan.",
+        "zh": "每个人对周末计划都有不同想法。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"Everyone had a different idea about the weekend plan.\"",
+        "zh": "你可能会听到有人说：“每个人对周末计划都有不同想法。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-modern-family-s2-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-modern-family-s2-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "modern": "现代的",
+      "family": "家庭",
+      "three": "三",
+      "often": "常常，时常",
+      "directly": "立即",
+      "to": "到",
+      "the": "这",
+      "camera": "相机",
+      "a": "一个",
+      "joke": "笑话",
+      "about": "关于",
+      "every": "每隔…的",
+      "parent": "父母",
+      "best": "最好的",
+      "for": "为了",
+      "their": "它们的",
+      "whole": "整体",
+      "dinner": "宴会",
+      "lily": "百合",
+      "is": "是",
+      "ready": "准备好的",
+      "school": "学校",
+      "situation": "情况",
+      "funny": "滑稽人物",
+      "and": "和",
+      "warm": "温暖的",
+      "they": "他们",
+      "learn": "学习",
+      "solve": "解决",
+      "together": "一起",
+      "problem": "难题",
+      "before": "在……之前",
+      "everyone": "人人",
+      "had": "有",
+      "different": "不同的",
+      "idea": "想法",
+      "weekend": "周末",
+      "plan": "计划"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-modern-family-s1",
+    "category": "影视英语",
+    "title": "摩登家庭 第一季",
+    "words": [
+      {
+        "en": "Kids, breakfast!",
+        "zh": "孩子们，吃早饭了！",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"Kids, breakfast!\"",
+        "zh": "一种自然的表达是：“孩子们，吃早饭了！”"
+      },
+      {
+        "en": "Phil, would you get them?",
+        "zh": "菲尔，你把它们叫下来好吗？",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"Phil, would you get them?\"",
+        "zh": "你可能会听到有人说：“菲尔，你把它们叫下来好吗？”"
+      },
+      {
+        "en": "Yeah. Just a sec.",
+        "zh": "好，等一下。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"Yeah. Just a sec.\"",
+        "zh": "这里有一个实用表达：“好，等一下。”"
+      },
+      {
+        "en": "Okay, let's get ready.",
+        "zh": "好的，我们准备一下吧。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"Okay, let's get ready.\"",
+        "zh": "可以这样说：“好的，我们准备一下吧。”"
+      },
+      {
+        "en": "Kids? Get down here!",
+        "zh": "孩子们？快下来！",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"Kids? Get down here!\"",
+        "zh": "一种自然的表达是：“孩子们？快下来！”"
+      },
+      {
+        "en": "This is a modern family with a busy life.",
+        "zh": "这是一个生活忙碌的现代家庭。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"This is a modern family with a busy life.\"",
+        "zh": "你可能会听到有人说：“这是一个生活忙碌的现代家庭。”"
+      },
+      {
+        "en": "Their house is always full of noise.",
+        "zh": "他们家里总是充满喧闹声。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"Their house is always full of noise.\"",
+        "zh": "这里有一个实用表达：“他们家里总是充满喧闹声。”"
+      },
+      {
+        "en": "They show love in different ways.",
+        "zh": "他们用不同的方式表达爱。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"They show love in different ways.\"",
+        "zh": "可以这样说：“他们用不同的方式表达爱。”"
+      },
+      {
+        "en": "Breakfast was noisy, but everyone was ready on time.",
+        "zh": "早餐时很吵，但大家都按时准备好了。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"Breakfast was noisy, but everyone was ready on time.\"",
+        "zh": "一种自然的表达是：“早餐时很吵，但大家都按时准备好了。”"
+      },
+      {
+        "en": "The camera captured a moment nobody expected to see.",
+        "zh": "相机拍下了一个没人预料到的瞬间。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"The camera captured a moment nobody expected to see.\"",
+        "zh": "你可能会听到有人说：“相机拍下了一个没人预料到的瞬间。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-modern-family-s1-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-modern-family-s1-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "breakfast": "早餐",
+      "would": "会",
+      "you": "你",
+      "get": "到达",
+      "them": "他们",
+      "just": "刚刚",
+      "a": "一个",
+      "okay": "对，好",
+      "ready": "准备好的",
+      "down": "在下面",
+      "here": "这里",
+      "this": "这个",
+      "is": "是",
+      "modern": "现代的",
+      "family": "家庭",
+      "with": "和",
+      "busy": "忙碌的",
+      "life": "生命",
+      "their": "它们的",
+      "house": "住宅",
+      "always": "总是",
+      "full": "整整",
+      "of": "的",
+      "noise": "响声",
+      "they": "他们",
+      "show": "显示",
+      "love": "恋爱",
+      "in": "在……里",
+      "different": "不同的",
+      "was": "是",
+      "noisy": "嘈杂的",
+      "but": "但是",
+      "everyone": "人人",
+      "on": "在……上",
+      "time": "时间",
+      "the": "这",
+      "camera": "相机",
+      "moment": "重要，契机",
+      "nobody": "小人物",
+      "to": "到"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-shawshank",
+    "category": "影视英语",
+    "title": "肖申克的救赎",
+    "words": [
+      {
+        "en": "Andy was sent to Shawshank prison.",
+        "zh": "安迪被送进了肖申克监狱。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"Andy was sent to Shawshank prison.\"",
+        "zh": "一种自然的表达是：“安迪被送进了肖申克监狱。”"
+      },
+      {
+        "en": "Hope is a good thing, maybe the best of things.",
+        "zh": "希望是美好的，也许是最美好的东西。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"Hope is a good thing, maybe the best of things.\"",
+        "zh": "你可能会听到有人说：“希望是美好的，也许是最美好的东西。”"
+      },
+      {
+        "en": "He dreamed of freedom every day.",
+        "zh": "他每天都梦想着自由。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"He dreamed of freedom every day.\"",
+        "zh": "这里有一个实用表达：“他每天都梦想着自由。”"
+      },
+      {
+        "en": "The escape took many years to plan.",
+        "zh": "这次越狱筹划了许多年。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"The escape took many years to plan.\"",
+        "zh": "可以这样说：“这次越狱筹划了许多年。”"
+      },
+      {
+        "en": "He helped build a prison library.",
+        "zh": "他帮助建起了一座监狱图书馆。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"He helped build a prison library.\"",
+        "zh": "一种自然的表达是：“他帮助建起了一座监狱图书馆。”"
+      },
+      {
+        "en": "The guard watched the yard closely.",
+        "zh": "看守密切注视着操场。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"The guard watched the yard closely.\"",
+        "zh": "你可能会听到有人说：“看守密切注视着操场。”"
+      },
+      {
+        "en": "He insisted that he was innocent.",
+        "zh": "他坚称自己是无罪的。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"He insisted that he was innocent.\"",
+        "zh": "这里有一个实用表达：“他坚称自己是无罪的。”"
+      },
+      {
+        "en": "Patience helped him survive in prison.",
+        "zh": "耐心帮助他在监狱里活了下来。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"Patience helped him survive in prison.\"",
+        "zh": "可以这样说：“耐心帮助他在监狱里活了下来。”"
+      },
+      {
+        "en": "Hope gave him the strength to keep moving forward.",
+        "zh": "希望给了他继续前行的力量。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"Hope gave him the strength to keep moving forward.\"",
+        "zh": "一种自然的表达是：“希望给了他继续前行的力量。”"
+      },
+      {
+        "en": "The long tunnel led toward a different kind of freedom.",
+        "zh": "漫长的隧道通向另一种自由。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"The long tunnel led toward a different kind of freedom.\"",
+        "zh": "你可能会听到有人说：“漫长的隧道通向另一种自由。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-shawshank-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-shawshank-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "was": "是",
+      "to": "到",
+      "prison": "监狱",
+      "hope": "希望",
+      "is": "是",
+      "a": "一个",
+      "good": "好的",
+      "thing": "事情",
+      "maybe": "也许",
+      "the": "这",
+      "best": "最好的",
+      "of": "的",
+      "he": "他",
+      "freedom": "自由",
+      "every": "每隔…的",
+      "day": "天",
+      "escape": "逃离",
+      "many": "许多的",
+      "plan": "计划",
+      "build": "建筑",
+      "library": "图书馆",
+      "guard": "守卫",
+      "yard": "院子",
+      "closely": "紧密地，接近地",
+      "that": "那个",
+      "innocent": "清白的，幼稚的",
+      "patience": "耐心",
+      "him": "他",
+      "survive": "幸免于",
+      "in": "在……里",
+      "keep": "保持",
+      "forward": "早的",
+      "long": "渴望，极想念",
+      "tunnel": "隧道，坑道，地道",
+      "different": "不同的",
+      "kind": "友善的"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-family-album-usa-48",
+    "category": "影视英语",
+    "title": "新世纪走遍美国【48课】",
+    "words": [
+      {
+        "en": "The Stewart family welcomes a new friend.",
+        "zh": "斯图尔特一家欢迎一位新朋友。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"The Stewart family welcomes a new friend.\"",
+        "zh": "一种自然的表达是：“斯图尔特一家欢迎一位新朋友。”"
+      },
+      {
+        "en": "Richard works as a photographer.",
+        "zh": "理查德是一名摄影师。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"Richard works as a photographer.\"",
+        "zh": "你可能会听到有人说：“理查德是一名摄影师。”"
+      },
+      {
+        "en": "They travel across the United States.",
+        "zh": "他们穿越美国各地。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"They travel across the United States.\"",
+        "zh": "这里有一个实用表达：“他们穿越美国各地。”"
+      },
+      {
+        "en": "A friendly neighbor offers help.",
+        "zh": "一位友好的邻居主动提供帮助。",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"A friendly neighbor offers help.\"",
+        "zh": "可以这样说：“一位友好的邻居主动提供帮助。”"
+      },
+      {
+        "en": "The children talk about their school.",
+        "zh": "孩子们谈论他们的学校。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"The children talk about their school.\"",
+        "zh": "一种自然的表达是：“孩子们谈论他们的学校。”"
+      },
+      {
+        "en": "The doctor gives him some advice about his health.",
+        "zh": "医生就他的健康给出了一些建议。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"The doctor gives him some advice about his health.\"",
+        "zh": "你可能会听到有人说：“医生就他的健康给出了一些建议。”"
+      },
+      {
+        "en": "They go shopping for fresh food.",
+        "zh": "他们去买新鲜食物。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"They go shopping for fresh food.\"",
+        "zh": "这里有一个实用表达：“他们去买新鲜食物。”"
+      },
+      {
+        "en": "The family celebrates the holiday together.",
+        "zh": "这家人一起庆祝节日。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"The family celebrates the holiday together.\"",
+        "zh": "可以这样说：“这家人一起庆祝节日。”"
+      },
+      {
+        "en": "The family shared stories about work, school and travel.",
+        "zh": "这家人分享了关于工作、学校和旅行的故事。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"The family shared stories about work, school and travel.\"",
+        "zh": "一种自然的表达是：“这家人分享了关于工作、学校和旅行的故事。”"
+      },
+      {
+        "en": "A simple conversation helped them understand each other better.",
+        "zh": "一次简单的对话帮助他们更好地理解彼此。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"A simple conversation helped them understand each other better.\"",
+        "zh": "你可能会听到有人说：“一次简单的对话帮助他们更好地理解彼此。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-family-album-usa-48-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-family-album-usa-48-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "the": "这",
+      "family": "家庭",
+      "a": "一个",
+      "new": "新近",
+      "friend": "朋友",
+      "as": "因为",
+      "they": "他们",
+      "travel": "旅行",
+      "across": "在……对面",
+      "friendly": "友好的",
+      "neighbor": "邻居",
+      "help": "帮助",
+      "talk": "说",
+      "about": "关于",
+      "their": "它们的",
+      "school": "学校",
+      "doctor": "医生",
+      "him": "他",
+      "some": "一些",
+      "advice": "建议",
+      "his": "他的",
+      "health": "健康",
+      "go": "去",
+      "for": "为了",
+      "fresh": "开始",
+      "food": "食物",
+      "holiday": "假期",
+      "together": "一起",
+      "work": "工作",
+      "and": "和",
+      "simple": "笨蛋",
+      "conversation": "对话",
+      "them": "他们",
+      "each": "每",
+      "other": "另外一个",
+      "better": "更好的"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  },
+  {
+    "id": "movie-family-album-usa",
+    "category": "影视英语",
+    "title": "走遍美国｜Family Album U.S.A.",
+    "words": [
+      {
+        "en": "Richard Stewart is a photographer.",
+        "zh": "理查德·斯图尔特是一名摄影师。",
+        "sceneTitle": "开场对话"
+      },
+      {
+        "en": "A natural way to express it is, \"Richard Stewart is a photographer.\"",
+        "zh": "一种自然的表达是：“理查德·斯图尔特是一名摄影师。”"
+      },
+      {
+        "en": "He takes pictures of New York City on the Staten Island Ferry.",
+        "zh": "他在史泰登岛渡轮上拍摄纽约市。",
+        "sceneTitle": "人物相遇"
+      },
+      {
+        "en": "You might hear people say, \"He takes pictures of New York City on the Staten Island Ferry.\"",
+        "zh": "你可能会听到有人说：“他在史泰登岛渡轮上拍摄纽约市。”"
+      },
+      {
+        "en": "Richard meets Alexandra Pappas.",
+        "zh": "理查德遇到了亚历山德拉·帕帕斯。",
+        "sceneTitle": "情绪变化"
+      },
+      {
+        "en": "Here is a useful expression: \"Richard meets Alexandra Pappas.\"",
+        "zh": "这里有一个实用表达：“理查德遇到了亚历山德拉·帕帕斯。”"
+      },
+      {
+        "en": "Are you from New York?",
+        "zh": "你是纽约人吗？",
+        "sceneTitle": "冲突出现"
+      },
+      {
+        "en": "Put it this way: \"Are you from New York?\"",
+        "zh": "可以这样说：“你是纽约人吗？”"
+      },
+      {
+        "en": "No, I'm from Greece.",
+        "zh": "不，我来自希腊。",
+        "sceneTitle": "关键决定"
+      },
+      {
+        "en": "A natural way to express it is, \"No, I'm from Greece.\"",
+        "zh": "一种自然的表达是：“不，我来自希腊。”"
+      },
+      {
+        "en": "He takes pictures of the city and its people.",
+        "zh": "他拍摄这座城市和这里的人们。",
+        "sceneTitle": "意外转折"
+      },
+      {
+        "en": "You might hear people say, \"He takes pictures of the city and its people.\"",
+        "zh": "你可能会听到有人说：“他拍摄这座城市和这里的人们。”"
+      },
+      {
+        "en": "In act one, the story begins on the ferry.",
+        "zh": "第一幕的故事从渡轮上开始。",
+        "sceneTitle": "真相浮现"
+      },
+      {
+        "en": "Here is a useful expression: \"In act one, the story begins on the ferry.\"",
+        "zh": "这里有一个实用表达：“第一幕的故事从渡轮上开始。”"
+      },
+      {
+        "en": "The family album tells everyday stories.",
+        "zh": "这本家庭相册讲述着日常故事。",
+        "sceneTitle": "关系变化"
+      },
+      {
+        "en": "Put it this way: \"The family album tells everyday stories.\"",
+        "zh": "可以这样说：“这本家庭相册讲述着日常故事。”"
+      },
+      {
+        "en": "The photographer met the family at the ferry terminal.",
+        "zh": "摄影师在渡轮码头见到了这家人。",
+        "sceneTitle": "高潮场景"
+      },
+      {
+        "en": "A natural way to express it is, \"The photographer met the family at the ferry terminal.\"",
+        "zh": "一种自然的表达是：“摄影师在渡轮码头见到了这家人。”"
+      },
+      {
+        "en": "Their journey began with a question and a friendly smile.",
+        "zh": "他们的旅程始于一个问题和一个友善的微笑。",
+        "sceneTitle": "结尾回味"
+      },
+      {
+        "en": "You might hear people say, \"Their journey began with a question and a friendly smile.\"",
+        "zh": "你可能会听到有人说：“他们的旅程始于一个问题和一个友善的微笑。”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "movie-family-album-usa-chapter-01",
+        "title": "场景 1",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "movie-family-album-usa-chapter-02",
+        "title": "场景 2",
+        "description": "先观看对应片段，再根据中文提示逐词写出英文整句。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
+      }
+    ],
+    "glossary": {
+      "is": "是",
+      "a": "一个",
+      "he": "他",
+      "of": "的",
+      "new": "新近",
+      "city": "城市",
+      "on": "在……上",
+      "the": "这",
+      "island": "岛屿",
+      "ferry": "渡轮",
+      "are": "是",
+      "you": "你",
+      "from": "来自",
+      "no": "不",
+      "greece": "希腊",
+      "and": "和",
+      "its": "它的",
+      "people": "人",
+      "in": "在……里",
+      "act": "扮演",
+      "one": "一",
+      "story": "故事",
+      "family": "家庭",
+      "album": "专辑",
+      "everyday": "平时",
+      "at": "在",
+      "terminal": "末端",
+      "their": "它们的",
+      "journey": "旅程",
+      "with": "和",
+      "question": "质疑",
+      "friendly": "友好的",
+      "smile": "微笑"
+    },
+    "videoUrl": "",
+    "videoCredit": "影视片段需自行配置；可在播放器中加载本地视频或使用开放授权演示片段。"
+  }
+]

@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# WorkBuddy local data
+.workbuddy/
+
+# Browser profile / cache
+design-demos/.cdp-profile/

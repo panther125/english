@@ -4,9 +4,12 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build_public_catalog.mjs",
     "dev": "vite --host",
+    "prebuild": "node scripts/build_public_catalog.mjs",
     "build": "tsc -b && vite build",
-    "build:xingrong": "node scripts/build_xingrong.mjs",
+    "build:catalog": "node scripts/build_course_catalog.mjs && node scripts/build_public_catalog.mjs",
+    "build:essays": "node scripts/fetch_exam_essays.mjs && node scripts/build_public_catalog.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

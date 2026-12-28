@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>句乐部 · 听写台 — 设计方向 1</title>
+<style>
+:root{
+  --paper:#f1f0ec; --paper-2:#e8e6df; --line:#d5d2c8; --ink:#1b1c1f; --ink-2:#5f605c;
+  --console:#17181b; --console-2:#222328; --console-line:#34353c; --console-ink:#f2f2f0;
+  --brand:#863bff; --brand-soft:#ece3ff; --signal:#e4622c; --ok:#178a63;
+  --mono:ui-monospace,"SFMono-Regular","Cascadia Mono",Consolas,monospace;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.app{display:grid;grid-template-columns:212px minmax(0,1fr);min-height:100vh}
+/* 左侧功能条 */
+.rail{background:var(--paper-2);border-right:1px solid var(--line);padding:22px 16px 18px;display:flex;flex-direction:column;gap:26px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:inherit}
+.brand img{width:28px;height:28px;display:block}
+.brand strong{font-size:17px;letter-spacing:-.02em;font-weight:700}
+.brand small{display:block;font-family:var(--mono);font-size:10px;color:var(--ink-2);letter-spacing:.06em;margin-top:-3px}
+.rail-nav{display:flex;flex-direction:column;gap:3px}
+.rail-nav button{display:flex;align-items:center;gap:10px;height:38px;padding:0 11px;border:1px solid transparent;border-radius:7px;background:transparent;text-align:left;font-size:14px;color:var(--ink-2)}
+.rail-nav button:hover{background:#dedbd2;color:var(--ink)}
+.rail-nav button.on{background:var(--console);color:var(--console-ink);border-color:var(--console)}
+.rail-nav svg{width:16px;height:16px;flex:none}
+.rail-block{border-top:1px solid var(--line);padding-top:16px}
+.rail-label{font-size:12px;color:var(--ink-2);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.rail-label span{font-family:var(--mono);font-size:11px}
+.voice-select{width:100%;height:34px;padding:0 8px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font-size:13px;color:var(--ink)}
+.rate-stack{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.rate-stack button{height:30px;border:1px solid var(--line);border-radius:5px;background:var(--paper);font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.rate-stack button.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.key-list{display:flex;flex-direction:column;gap:7px;font-size:12px;color:var(--ink-2)}
+.key-list div{display:flex;justify-content:space-between;align-items:center;gap:6px}
+kbd{font-family:var(--mono);font-size:11px;border:1px solid #c7c4b9;border-bottom-width:2px;border-radius:4px;padding:1px 5px;background:#f7f6f2;color:var(--ink)}
+.rail-foot{margin-top:auto;display:flex;align-items:center;gap:7px;font-size:12px;color:var(--ink-2)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+/* 主区 */
+.desk{min-width:0;display:flex;flex-direction:column}
+.top{height:56px;border-bottom:1px solid var(--line);padding:0 28px;display:flex;align-items:center;gap:16px;background:var(--paper)}
+.top-title{font-size:14px;font-weight:600}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:7px;background:var(--paper-2);padding:2px;gap:2px;margin-left:auto}
+.seg button{height:28px;padding:0 13px;border:none;border-radius:5px;background:transparent;color:var(--ink-2);font-size:13px}
+.seg button.on{background:var(--console);color:var(--console-ink);font-weight:600}
+.top-meta{font-family:var(--mono);font-size:11px;color:var(--ink-2)}
+.view{display:none;padding:24px 28px 40px}
+.view.on{display:block}
+/* 监听台 */
+.meter{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.meter-name{font-size:14px;font-weight:600;white-space:nowrap}
+.meter-idx{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.scale{flex:1;position:relative;height:24px;border-bottom:1px solid #bfbcb2}
+.scale::after{content:"";position:absolute;left:0;bottom:-1px;height:10px;width:var(--pct,12%);border-bottom:2px solid var(--brand)}
+.scale::before{content:"";position:absolute;left:var(--pct,12%);bottom:-5px;width:9px;height:9px;background:var(--brand);transform:translateX(-50%) rotate(45deg);z-index:2}
+.ticks{position:absolute;inset:0;display:flex;justify-content:space-between;align-items:flex-end;pointer-events:none}
+.ticks i{display:block;width:1px;height:6px;background:#b9b6ab}
+.ticks i.maj{height:12px;background:#97938a}
+.console{background:var(--console);color:var(--console-ink);border-radius:10px;padding:26px 30px 24px;box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.transport{display:flex;align-items:center;gap:16px;border-bottom:1px solid var(--console-line);padding-bottom:18px}
+.wave{display:flex;align-items:center;gap:2px;height:28px;flex:1;max-width:330px}
+.wave i{display:block;width:2px;background:#52535d;border-radius:2px;height:var(--h)}
+.wave.playing i{background:var(--brand);animation:wv .9s ease-in-out infinite alternate}
+.wave.playing i:nth-child(3n){animation-delay:.2s}.wave.playing i:nth-child(4n){animation-delay:.4s}
+@keyframes wv{to{transform:scaleY(.35)}}
+.pbtn{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid var(--console-line);border-radius:6px;background:var(--console-2);color:var(--console-ink);font-size:13px}
+.pbtn:hover{border-color:#5a5c67}
+.pbtn.primary{background:var(--brand);border-color:var(--brand);font-weight:600}
+.pbtn.primary.live{box-shadow:0 0 0 3px rgba(134,59,255,.28)}
+.pbtn svg{width:15px;height:15px}
+.transport .right{margin-left:auto;display:flex;gap:8px;align-items:center}
+.speed{font-family:var(--mono);font-size:12px;color:#a2a3ad}
+.prompt-wrap{padding:24px 0 18px;text-align:center}
+.prompt-zh{font-size:24px;font-weight:600;letter-spacing:.01em;line-height:1.4}
+.prompt-sub{margin-top:7px;font-size:13px;color:#9798a2}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 6px;min-height:96px;align-content:flex-start}
+.chip{display:flex;flex-direction:column;align-items:center;min-width:56px;padding:7px 10px 6px;border:1px solid var(--console-line);border-radius:6px;background:var(--console-2);cursor:pointer;transition:background .12s,border-color .12s}
+.chip:hover{border-color:#6b6c78}
+.chip .w{font-size:22px;font-weight:700;letter-spacing:-.01em;line-height:1.2;color:#f4f4f2}
+.chip .ipa{font-family:var(--mono);font-size:10px;color:#8d8e99;margin-top:2px}
+.chip .pos{font-size:11px;color:#a9aab4;margin-top:3px}
+.chip.done{background:#24332f;border-color:#2f5a4c}
+.chip.done .w{color:#7ce3bf}
+.chip.now{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand) inset;background:#241d35}
+.chip.now .w{color:#fff}
+.chip.bad{background:#392523;border-color:#8c453c}
+.chip.bad .w{color:#ff9e8e;text-decoration:underline wavy #e4622c}
+.chip.blank .w{color:#5c5d67}
+.chip.blank .ipa,.chip.blank .pos{opacity:.3}
+.answer-bar{display:flex;align-items:center;gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid var(--console-line)}
+.answer-input{flex:1;height:46px;padding:0 14px;border:1px solid var(--console-line);border-radius:6px;background:#101114;color:#f4f4f2;font-size:15px;outline:none}
+.answer-input:focus{border-color:var(--brand);box-shadow:0 0 0 2px rgba(134,59,255,.22)}
+.answer-input::placeholder{color:#5f606a}
+.btn{height:46px;padding:0 18px;border:1px solid var(--console-line);border-radius:6px;background:var(--console-2);color:var(--console-ink);font-size:14px}
+.btn:hover{border-color:#5a5c67}
+.btn.act{background:var(--brand);border-color:var(--brand);font-weight:600}
+.feedback{min-height:20px;margin-top:10px;font-size:12px;color:#9798a2;display:flex;gap:14px}
+.feedback .good{color:#7ce3bf}.feedback .warn{color:#ff9e8e}
+.lexicon{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.lex{border-top:1px solid var(--line);padding:10px 2px 0;display:flex;align-items:baseline;gap:10px}
+.lex b{font-size:14px;font-weight:600}
+.lex span{font-family:var(--mono);font-size:11px;color:var(--ink-2)}
+.lex em{font-style:normal;font-size:13px;color:var(--ink-2);margin-left:auto}
+.queue{margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+.queue-head{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-2);margin-bottom:10px}
+.queue-list{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.q{border:1px solid var(--line);border-radius:6px;padding:10px 12px;background:#faf9f6;cursor:pointer;min-height:72px}
+.q:hover{border-color:#a8a397}
+.q.on{border-color:var(--brand);background:var(--brand-soft)}
+.q small{font-family:var(--mono);font-size:10px;color:var(--ink-2);display:block;margin-bottom:4px}
+.q b{font-size:12px;font-weight:600;display:block;line-height:1.4}
+.q em{font-style:normal;font-size:11px;color:var(--ink-2);display:block;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* 课程库 */
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.sec-head h2{font-size:17px;font-weight:600}
+.sec-head p{font-size:12px;color:var(--ink-2)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.tabs button{height:30px;padding:0 11px;border:1px solid var(--line);border-radius:5px;background:transparent;color:var(--ink-2);font-size:13px}
+.tabs button.on{background:var(--console);border-color:var(--console);color:#fff}
+.table{background:#faf9f6;border:1px solid var(--line);border-radius:7px;overflow:hidden}
+.row{display:grid;grid-template-columns:26px minmax(0,1.5fr) 116px 100px 150px 74px;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid #e4e1d8;font-size:13px;cursor:pointer}
+.row:last-child{border-bottom:none}
+.row:hover{background:#f0eee7}
+.row .num{font-family:var(--mono);font-size:11px;color:#9b988e}
+.row .t{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .cat{color:var(--ink-2)}
+.row .cnt{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.bar{height:3px;background:#e0ddd3;position:relative}
+.bar i{position:absolute;left:0;top:0;bottom:0;background:var(--brand)}
+.row .st{font-size:12px;text-align:right;color:var(--ink-2)}
+.row .st.done{color:var(--ok);font-weight:600}
+/* 成长 */
+.growth{display:grid;grid-template-columns:1.4fr 1fr;gap:18px}
+.panel{border:1px solid var(--line);border-radius:7px;background:#faf9f6;padding:18px}
+.panel h3{font-size:15px;font-weight:600;margin-bottom:4px}
+.panel .hint{font-size:12px;color:var(--ink-2);margin-bottom:16px}
+.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:290px}
+.heat i{aspect-ratio:1;border-radius:3px;background:#e5e2d9;display:block}
+.heat i.l1{background:#d8c7fb}.heat i.l2{background:#b494fb}.heat i.l3{background:#863bff}
+.heat i.today{outline:2px solid var(--signal);outline-offset:1px}
+.heat-legend{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--ink-2);margin-top:12px}
+.heat-legend i{width:10px;height:10px;border-radius:2px;background:#e5e2d9}
+.task{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #e6e3da;font-size:13px}
+.task b{font-weight:600}.task small{display:block;color:var(--ink-2);font-size:12px}
+.task .coin{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--signal)}
+.task .state{font-size:12px;color:var(--ok)}
+.foot-note{margin-top:18px;font-size:12px;color:#8b887f}
+@media(max-width:1000px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  .rail{flex-direction:row;align-items:center;gap:14px;padding:10px 14px;overflow-x:auto;border-right:none;border-bottom:1px solid var(--line)}
+  .rail-nav{flex-direction:row}.rail-block,.rail-foot{display:none}
+  .view{padding:16px}.top{padding:0 16px;gap:10px}.top-meta{display:none}
+  .growth{grid-template-columns:1fr}.lexicon{grid-template-columns:1fr}
+  .row{grid-template-columns:24px minmax(0,1fr) 90px;gap:8px}
+  .row .cat,.row .bar,.row .st{display:none}
+  .prompt-zh{font-size:20px}.console{padding:18px}
+  .transport{flex-wrap:wrap;gap:10px}.transport .right{margin-left:0}
+  .pbtn{white-space:nowrap}.chips{justify-content:flex-start}
+  .answer-bar{flex-wrap:wrap}.answer-input{min-width:0;flex:1 1 100%}
+  .queue-list{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+  .seg button{padding:0 9px;font-size:12px}.top-title{display:none}
+  .queue-list{grid-template-columns:1fr}.tabs{overflow-x:auto;flex-wrap:nowrap}
+  .meter{flex-wrap:wrap;gap:8px}.scale{flex:1 1 100%}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="rail">
+    <a class="brand" href="#" onclick="go('console');return false">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0NiIgZmlsbD0ibm9uZSIgdmlld0JveD0iMCAwIDQ4IDQ2Ij48cGF0aCBmaWxsPSIjODYzYmZmIiBkPSJNMjUuOTQ2IDQ0LjkzOGMtLjY2NC44NDUtMi4wMjEuMzc1LTIuMDIxLS42OThWMzMuOTM3YTIuMjYgMi4yNiAwIDAgMC0yLjI2Mi0yLjI2MkgxMC4yODdjLS45MiAwLTEuNDU2LTEuMDQtLjkyLTEuNzg4bDcuNDgtMTAuNDcxYzEuMDctMS40OTcgMC0zLjU3OC0xLjg0Mi0zLjU3OEgxLjIzN2MtLjkyIDAtMS40NTYtMS4wNC0uOTItMS43ODhMMTAuMDEzLjQ3NGMuMjE0LS4yOTcuNTU2LS40NzQuOTItLjQ3NGgyOC44OTRjLjkyIDAgMS40NTYgMS4wNC45MiAxLjc4OGwtNy40OCAxMC40NzFjLTEuMDcgMS40OTggMCAzLjU3OSAxLjg0MiAzLjU3OWgxMS4zNzdjLjk0MyAwIDEuNDczIDEuMDg4Ljg5IDEuODNMMjUuOTQ3IDQ0Ljk0eiIgc3R5bGU9ImZpbGw6Izg2M2JmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjUyNTIgLjIzIDEpO2ZpbGwtb3BhY2l0eToxIi8+PG1hc2sgaWQ9ImEiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0NiIgeD0iMCIgeT0iMCIgbWFza1VuaXRzPSJ1c2VyU3BhY2VPblVzZSIgc3R5bGU9Im1hc2stdHlwZTphbHBoYSI+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTI1Ljg0MiA0NC45MzhjLS42NjQuODQ0LTIuMDIxLjM3NS0yLjAyMS0uNjk4VjMzLjkzN2EyLjI2IDIuMjYgMCAwIDAtMi4yNjItMi4yNjJIMTAuMTgzYy0uOTIgMC0xLjQ1Ni0xLjA0LS45Mi0xLjc4OGw3LjQ4LTEwLjQ3MWMxLjA3LTEuNDk4IDAtMy41NzktMS44NDItMy41NzlIMS4xMzNjLS45MiAwLTEuNDU2LTEuMDQtLjkyLTEuNzg3TDkuOTEuNDczYy4yMTQtLjI5Ny41NTYtLjQ3NC45Mi0uNDc0aDI4Ljg5NGMuOTIgMCAxLjQ1NiAxLjA0LjkyIDEuNzg4bC03LjQ4IDEwLjQ3MWMtMS4wNyAxLjQ5OCAwIDMuNTc4IDEuODQyIDMuNTc4aDExLjM3N2MuOTQzIDAgMS40NzMgMS4wODguODkgMS44MzJMMjUuODQzIDQ0Ljk0eiIgc3R5bGU9ImZpbGw6IzAwMDtmaWxsLW9wYWNpdHk6MSIvPjwvbWFzaz48ZyBtYXNrPSJ1cmwoI2EpIj48ZyBmaWx0ZXI9InVybCgjYikiPjxlbGxpcHNlIGN4PSI1LjUwOCIgY3k9IjE0LjcwNCIgZmlsbD0iI2VkZTZmZiIgcng9IjUuNTA4IiByeT0iMTQuNzA0IiBzdHlsZT0iZmlsbDojZWRlNmZmO2ZpbGw6Y29sb3IoZGlzcGxheS1wMyAuOTI3NSAuOTAzMyAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJtYXRyaXgoLjAwMzI0IDEgMSAtLjAwMzI0IC00LjQ3IDMxLjUxNikiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI2MpIj48ZWxsaXBzZSBjeD0iMTAuMzk5IiBjeT0iMjkuODUxIiBmaWxsPSIjZWRlNmZmIiByeD0iMTAuMzk5IiByeT0iMjkuODUxIiBzdHlsZT0iZmlsbDojZWRlNmZmO2ZpbGw6Y29sb3IoZGlzcGxheS1wMyAuOTI3NSAuOTAzMyAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJtYXRyaXgoLjAwMzI0IDEgMSAtLjAwMzI0IC0zOS4zMjggNy44ODMpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNkKSI+PGVsbGlwc2UgY3g9IjUuNTA4IiBjeT0iMzAuNDg3IiBmaWxsPSIjN2UxNGZmIiByeD0iNS41MDgiIHJ5PSIzMC40ODciIHN0eWxlPSJmaWxsOiM3ZTE0ZmY7ZmlsbDpjb2xvcihkaXNwbGF5LXAzIC40OTIyIC4wNzY3IDEpO2ZpbGwtb3BhY2l0eToxIiB0cmFuc2Zvcm09InJvdGF0ZSg4OS44MTQgLTI1LjkxMyAtMTQuNjM5KXNjYWxlKDEgLTEpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNlKSI+PGVsbGlwc2UgY3g9IjUuNTA4IiBjeT0iMzAuNTk5IiBmaWxsPSIjN2UxNGZmIiByeD0iNS41MDgiIHJ5PSIzMC41OTkiIHN0eWxlPSJmaWxsOiM3ZTE0ZmY7ZmlsbDpjb2xvcihkaXNwbGF5LXAzIC40OTIyIC4wNzY3IDEpO2ZpbGwtb3BhY2l0eToxIiB0cmFuc2Zvcm09InJvdGF0ZSg4OS44MTQgLTMyLjY0NCAtMy4zMzQpc2NhbGUoMSAtMSkiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI2YpIj48ZWxsaXBzZSBjeD0iNS41MDgiIGN5PSIzMC41OTkiIGZpbGw9IiM3ZTE0ZmYiIHJ4PSI1LjUwOCIgcnk9IjMwLjU5OSIgc3R5bGU9ImZpbGw6IzdlMTRmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjQ5MjIgLjA3NjcgMSk7ZmlsbC1vcGFjaXR5OjEiIHRyYW5zZm9ybT0ibWF0cml4KC4wMDMyNCAxIDEgLS4wMDMyNCAtMzQuMzQgMzAuNDcpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNnKSI+PGVsbGlwc2UgY3g9IjE0LjA3MiIgY3k9IjIyLjA3OCIgZmlsbD0iI2VkZTZmZiIgcng9IjE0LjA3MiIgcnk9IjIyLjA3OCIgc3R5bGU9ImZpbGw6I2VkZTZmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjkyNzUgLjkwMzMgMSk7ZmlsbC1vcGFjaXR5OjEiIHRyYW5zZm9ybT0icm90YXRlKDkzLjM1IDI0LjUwNiA0OC40OTMpc2NhbGUoLTEgMSkiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI2gpIj48ZWxsaXBzZSBjeD0iMy40NyIgY3k9IjIxLjUwMSIgZmlsbD0iIzdlMTRmZiIgcng9IjMuNDciIHJ5PSIyMS41MDEiIHN0eWxlPSJmaWxsOiM3ZTE0ZmY7ZmlsbDpjb2xvcihkaXNwbGF5LXAzIC40OTIyIC4wNzY3IDEpO2ZpbGwtb3BhY2l0eToxIiB0cmFuc2Zvcm09InJvdGF0ZSg4OS4wMDkgMjguNzA4IDQ3LjU5KXNjYWxlKC0xIDEpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNpKSI+PGVsbGlwc2UgY3g9IjMuNDciIGN5PSIyMS41MDEiIGZpbGw9IiM3ZTE0ZmYiIHJ4PSIzLjQ3IiByeT0iMjEuNTAxIiBzdHlsZT0iZmlsbDojN2UxNGZmO2ZpbGw6Y29sb3IoZGlzcGxheS1wMyAuNDkyMiAuMDc2NyAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJyb3RhdGUoODkuMDA5IDI4LjcwOCA0Ny41OSlzY2FsZSgtMSAxKSIvPjwvZz48ZyBmaWx0ZXI9InVybCgjaikiPjxlbGxpcHNlIGN4PSIuMzg3IiBjeT0iOC45NzIiIGZpbGw9IiM3ZTE0ZmYiIHJ4PSI0LjQwNyIgcnk9IjI5LjEwOCIgc3R5bGU9ImZpbGw6IzdlMTRmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjQ5MjIgLjA3NjcgMSk7ZmlsbC1vcGFjaXR5OjEiIHRyYW5zZm9ybT0icm90YXRlKDM5LjUxIC4zODcgOC45NzIpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNrKSI+PGVsbGlwc2UgY3g9IjQ3LjUyMyIgY3k9Ii02LjA5MiIgZmlsbD0iIzdlMTRmZiIgcng9IjQuNDA3IiByeT0iMjkuMTA4IiBzdHlsZT0iZmlsbDojN2UxNGZmO2ZpbGw6Y29sb3IoZGlzcGxheS1wMyAuNDkyMiAuMDc2NyAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJyb3RhdGUoMzcuODkyIDQ3LjUyMyAtNi4wOTIpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNsKSI+PGVsbGlwc2UgY3g9IjQxLjQxMiIgY3k9IjYuMzMzIiBmaWxsPSIjNDdiZmZmIiByeD0iNS45NzEiIHJ5PSI5LjY2NSIgc3R5bGU9ImZpbGw6IzQ3YmZmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjI3OTkgLjc0OCAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJyb3RhdGUoMzcuODkyIDQxLjQxMiA2LjMzMykiLz48L2c+PGcgZmlsdGVyPSJ1cmwoI20pIj48ZWxsaXBzZSBjeD0iLTEuODc5IiBjeT0iMzguMzMyIiBmaWxsPSIjN2UxNGZmIiByeD0iNC40MDciIHJ5PSIyOS4xMDgiIHN0eWxlPSJmaWxsOiM3ZTE0ZmY7ZmlsbDpjb2xvcihkaXNwbGF5LXAzIC40OTIyIC4wNzY3IDEpO2ZpbGwtb3BhY2l0eToxIiB0cmFuc2Zvcm09InJvdGF0ZSgzNy44OTIgLTEuODggMzguMzMyKSIvPjwvZz48ZyBmaWx0ZXI9InVybCgjbikiPjxlbGxpcHNlIGN4PSItMS44NzkiIGN5PSIzOC4zMzIiIGZpbGw9IiM3ZTE0ZmYiIHJ4PSI0LjQwNyIgcnk9IjI5LjEwOCIgc3R5bGU9ImZpbGw6IzdlMTRmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjQ5MjIgLjA3NjcgMSk7ZmlsbC1vcGFjaXR5OjEiIHRyYW5zZm9ybT0icm90YXRlKDM3Ljg5MiAtMS44OCAzOC4zMzIpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNvKSI+PGVsbGlwc2UgY3g9IjM1LjY1MSIgY3k9IjI5LjkwNyIgZmlsbD0iIzdlMTRmZiIgcng9IjQuNDA3IiByeT0iMjkuMTA4IiBzdHlsZT0iZmlsbDojN2UxNGZmO2ZpbGw6Y29sb3IoZGlzcGxheS1wMyAuNDkyMiAuMDc2NyAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJyb3RhdGUoMzcuODkyIDM1LjY1MSAyOS45MDcpIi8+PC9nPjxnIGZpbHRlcj0idXJsKCNwKSI+PGVsbGlwc2UgY3g9IjM4LjQxOCIgY3k9IjMyLjQiIGZpbGw9IiM0N2JmZmYiIHJ4PSI1Ljk3MSIgcnk9IjE1LjI5NyIgc3R5bGU9ImZpbGw6IzQ3YmZmZjtmaWxsOmNvbG9yKGRpc3BsYXktcDMgLjI3OTkgLjc0OCAxKTtmaWxsLW9wYWNpdHk6MSIgdHJhbnNmb3JtPSJyb3RhdGUoMzcuODkyIDM4LjQxOCAzMi40KSIvPjwvZz48L2c+PGRlZnM+PGZpbHRlciBpZD0iYiIgd2lkdGg9IjYwLjA0NSIgaGVpZ2h0PSI0MS42NTQiIHg9Ii0xOS43NyIgeT0iMTYuMTQ5IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzIwMDJfMTcxNTgiIHN0ZERldmlhdGlvbj0iNy42NTkiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJjIiB3aWR0aD0iOTAuMzQiIGhlaWdodD0iNTEuNDM3IiB4PSItNTQuNjEzIiB5PSItNy41MzMiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMjAwMl8xNzE1OCIgc3RkRGV2aWF0aW9uPSI3LjY1OSIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImQiIHdpZHRoPSI3OS4zNTUiIGhlaWdodD0iMjkuNCIgeD0iLTQ5LjY0IiB5PSIyLjAzIiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzIwMDJfMTcxNTgiIHN0ZERldmlhdGlvbj0iNC41OTYiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJlIiB3aWR0aD0iNzkuNTc5IiBoZWlnaHQ9IjI5LjQiIHg9Ii00NS4wNDUiIHk9IjIwLjAyOSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8yMDAyXzE3MTU4IiBzdGREZXZpYXRpb249IjQuNTk2Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iZiIgd2lkdGg9Ijc5LjU3OSIgaGVpZ2h0PSIyOS40IiB4PSItNDMuNTEzIiB5PSIyMS4xNzgiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMjAwMl8xNzE1OCIgc3RkRGV2aWF0aW9uPSI0LjU5NiIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImciIHdpZHRoPSI3NC43NDkiIGhlaWdodD0iNTguODUyIiB4PSIxNS43NTYiIHk9Ii0xNy45MDEiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMjAwMl8xNzE1OCIgc3RkRGV2aWF0aW9uPSI3LjY1OSIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImgiIHdpZHRoPSI2MS4zNzciIGhlaWdodD0iMjUuMzYyIiB4PSIyMy41NDgiIHk9IjIuMjg0IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzIwMDJfMTcxNTgiIHN0ZERldmlhdGlvbj0iNC41OTYiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJpIiB3aWR0aD0iNjEuMzc3IiBoZWlnaHQ9IjI1LjM2MiIgeD0iMjMuNTQ4IiB5PSIyLjI4NCIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8yMDAyXzE3MTU4IiBzdGREZXZpYXRpb249IjQuNTk2Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0iaiIgd2lkdGg9IjU2LjA0NSIgaGVpZ2h0PSI2My42NDkiIHg9Ii0yNy42MzYiIHk9Ii0yMi44NTMiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMjAwMl8xNzE1OCIgc3RkRGV2aWF0aW9uPSI0LjU5NiIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImsiIHdpZHRoPSI1NC44MTQiIGhlaWdodD0iNjQuNjQ2IiB4PSIyMC4xMTYiIHk9Ii0zOC40MTUiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMjAwMl8xNzE1OCIgc3RkRGV2aWF0aW9uPSI0LjU5NiIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9ImwiIHdpZHRoPSIzMy41NDEiIGhlaWdodD0iMzUuMzEzIiB4PSIyNC42NDEiIHk9Ii0xMS4zMjMiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiIgZmlsdGVyVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48ZmVGbG9vZCBmbG9vZC1vcGFjaXR5PSIwIiByZXN1bHQ9IkJhY2tncm91bmRJbWFnZUZpeCIvPjxmZUJsZW5kIGluPSJTb3VyY2VHcmFwaGljIiBpbjI9IkJhY2tncm91bmRJbWFnZUZpeCIgcmVzdWx0PSJzaGFwZSIvPjxmZUdhdXNzaWFuQmx1ciByZXN1bHQ9ImVmZmVjdDFfZm9yZWdyb3VuZEJsdXJfMjAwMl8xNzE1OCIgc3RkRGV2aWF0aW9uPSI0LjU5NiIvPjwvZmlsdGVyPjxmaWx0ZXIgaWQ9Im0iIHdpZHRoPSI1NC44MTQiIGhlaWdodD0iNjQuNjQ2IiB4PSItMjkuMjg2IiB5PSI2LjAwOSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8yMDAyXzE3MTU4IiBzdGREZXZpYXRpb249IjQuNTk2Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0ibiIgd2lkdGg9IjU0LjgxNCIgaGVpZ2h0PSI2NC42NDYiIHg9Ii0yOS4yODYiIHk9IjYuMDA5IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzIwMDJfMTcxNTgiIHN0ZERldmlhdGlvbj0iNC41OTYiLz48L2ZpbHRlcj48ZmlsdGVyIGlkPSJvIiB3aWR0aD0iNTQuODE0IiBoZWlnaHQ9IjY0LjY0NiIgeD0iOC4yNDQiIHk9Ii0yLjQxNiIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiPjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+PGZlQmxlbmQgaW49IlNvdXJjZUdyYXBoaWMiIGluMj0iQmFja2dyb3VuZEltYWdlRml4IiByZXN1bHQ9InNoYXBlIi8+PGZlR2F1c3NpYW5CbHVyIHJlc3VsdD0iZWZmZWN0MV9mb3JlZ3JvdW5kQmx1cl8yMDAyXzE3MTU4IiBzdGREZXZpYXRpb249IjQuNTk2Ii8+PC9maWx0ZXI+PGZpbHRlciBpZD0icCIgd2lkdGg9IjM5LjQwOSIgaGVpZ2h0PSI0My42MjMiIHg9IjE4LjcxMyIgeT0iMTAuNTg4IiBjb2xvci1pbnRlcnBvbGF0aW9uLWZpbHRlcnM9InNSR0IiIGZpbHRlclVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PGZlRmxvb2QgZmxvb2Qtb3BhY2l0eT0iMCIgcmVzdWx0PSJCYWNrZ3JvdW5kSW1hZ2VGaXgiLz48ZmVCbGVuZCBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0ic2hhcGUiLz48ZmVHYXVzc2lhbkJsdXIgcmVzdWx0PSJlZmZlY3QxX2ZvcmVncm91bmRCbHVyXzIwMDJfMTcxNTgiIHN0ZERldmlhdGlvbj0iNC41OTYiLz48L2ZpbHRlcj48L2RlZnM+PC9zdmc+" alt="句乐部">
+      <span><strong>句乐部</strong><small>JULEBU ENGINE</small></span>
+    </a>
+    <nav class="rail-nav">
+      <button class="on" data-view="console" onclick="go('console')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10h3m4 0h3M7 14h10"/></svg>听写台</button>
+      <button data-view="library" onclick="go('library')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h6v14H4zM14 5h6v14h-6z"/></svg>课程库</button>
+      <button data-view="growth" onclick="go('growth')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18V9m5 9V5m5 13v-6m5 6V8"/></svg>成长记录</button>
+    </nav>
+    <div class="rail-block">
+      <div class="rail-label">发音音色 <span>本地语音</span></div>
+      <select class="voice-select" id="voiceSel">
+        <option>美式女声 · en-US</option>
+        <option>美式男声 · en-US</option>
+        <option>英式女声 · en-GB</option>
+        <option>英式男声 · en-GB</option>
+      </select>
+    </div>
+    <div class="rail-block">
+      <div class="rail-label">播放语速 <span id="speedReadout">1.0×</span></div>
+      <div class="rate-stack" id="rateStack">
+        <button data-r="0.75">0.75</button><button class="on" data-r="1">1.0</button><button data-r="1.25">1.25</button><button data-r="1.5">1.5</button>
+      </div>
+    </div>
+    <div class="rail-block">
+      <div class="rail-label">键盘</div>
+      <div class="key-list">
+        <div><span>重播发音</span><kbd>Space</kbd></div>
+        <div><span>逐词点读</span><kbd>点词块</kbd></div>
+        <div><span>下一句</span><kbd>Enter</kbd></div>
+        <div><span>返回课程</span><kbd>Esc</kbd></div>
+      </div>
+    </div>
+    <div class="rail-foot"><i class="dot"></i>离线运行 · 进度保存在本机</div>
+  </aside>
+
+  <main class="desk">
+    <header class="top">
+      <div class="top-title" id="topTitle">听写台 · 当前训练</div>
+      <div class="seg">
+        <button class="on" data-view="console" onclick="go('console')">听写台</button>
+        <button data-view="library" onclick="go('library')">课程库</button>
+        <button data-view="growth" onclick="go('growth')">成长</button>
+      </div>
+      <div class="top-meta">79 课程包 · 离线</div>
+    </header>
+
+    <section class="view on" id="view-console">
+      <div class="meter">
+        <div class="meter-name" id="courseName">学术英语与课堂表达</div>
+        <div class="meter-idx" id="idxText">第 14 / 128 句</div>
+        <div class="scale" id="scale"><div class="ticks"></div></div>
+      </div>
+      <div class="console">
+        <div class="transport">
+          <div class="wave" id="wave"></div>
+          <button class="pbtn primary" id="playBtn" onclick="speakAll()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>播放发音</button>
+          <div class="right">
+            <span class="speed" id="speedTag">1.0×</span>
+            <button class="pbtn" onclick="speakAll()">重播 <kbd style="margin-left:4px">Space</kbd></button>
+          </div>
+        </div>
+        <div class="prompt-wrap">
+          <div class="prompt-zh" id="zhPrompt">先读摘要以理解研究目的。</div>
+          <div class="prompt-sub">听发音，按中文提示逐词敲出英文句子 · 点击词块可单独点读</div>
+        </div>
+        <div class="chips" id="chips"></div>
+        <div class="answer-bar">
+          <input class="answer-input" id="answer" placeholder="在这里直接输入英文句子…" autocomplete="off" spellcheck="false">
+          <button class="btn" onclick="reveal()">提示一词</button>
+          <button class="btn act" onclick="next()">下一句</button>
+        </div>
+        <div class="feedback" id="feedback"><span>输入时自动逐词比对，正确词会转为青色</span></div>
+      </div>
+      <div class="lexicon" id="lexicon"></div>
+      <div class="queue">
+        <div class="queue-head"><span>本课句子队列 · 按序推进</span><span>点击任意句跳转</span></div>
+        <div class="queue-list" id="queue"></div>
+      </div>
+      <div class="foot-note">设计方向 1 · 听写台 Quiet Console：首页即听写工作台，课程与进度退为顶部刻度，全站只有「发声中」使用品牌紫。页面中的课程、例句取自项目真实数据；连胜与进度为界面示意。</div>
+    </section>
+
+    <section class="view" id="view-library">
+      <div class="sec-head"><h2>课程库</h2><p>79 个课程包 · 8 个分类 · 离线内置</p></div>
+      <div class="tabs" id="tabs"></div>
+      <div class="table" id="table"></div>
+      <div class="foot-note">点击任意课程进入听写台。分类筛选与真实课程目录一致。</div>
+    </section>
+
+    <section class="view" id="view-growth">
+      <div class="growth">
+        <div class="panel">
+          <h3>十二月练习刻度</h3>
+          <p class="hint">每个格子是一天的练习词句量，深色代表达成当日目标</p>
+          <div class="heat" id="heat"></div>
+          <div class="heat-legend">少 <i></i><i style="background:#d8c7fb"></i><i style="background:#b494fb"></i><i style="background:#863bff"></i> 多</div>
+        </div>
+        <div class="panel">
+          <h3>今日任务</h3>
+          <p class="hint">完成即自动记录，无需手动打卡</p>
+          <div class="task"><div><b>完成今日目标</b><small>14 / 20 句</small></div><span class="coin">+20</span></div>
+          <div class="task"><div><b>完成一次整句听写</b><small>今日已完成</small></div><span class="state">已达成</span></div>
+          <div class="task"><div><b>体验场景单词练习</b><small>打开场景单词课程</small></div><span class="coin">+15</span></div>
+          <div class="task"><div><b>连续学习 2 天</b><small>2 / 2 天</small></div><span class="state">已达成</span></div>
+        </div>
+      </div>
+      <div class="foot-note">设计示意数据；正式实现读取 useLearningActivity 的本地记录。</div>
+    </section>
+  </main>
+</div>
+
+<script>
+const LINES=[
+  {en:"Read the abstract first to understand the study's purpose.",zh:"先读摘要以理解研究目的。",lex:[["abstract","n.","摘要"],["understand","v.","理解"],["purpose","n.","目的"]]},
+  {en:"The author develops the argument through three examples.",zh:"作者通过三个例子展开论证。",lex:[["author","n.","作者"],["argument","n.","论点"],["example","n.","例子"]]},
+  {en:"The university database contains thousands of journals.",zh:"大学数据库包含数千种期刊。",lex:[["database","n.","数据库"],["contain","v.","包含"],["journal","n.","期刊"]]},
+  {en:"It is important to read the abstract first to understand the study's purpose.",zh:"重要的是要先读摘要以理解研究目的。",lex:[["important","adj.","重要的"],["abstract","n.","摘要"],["purpose","n.","目的"]]}
+];
+const COURSES=[
+  ["学术英语与课堂表达","大学英语",128,"进行中",11],
+  ["新概念英语 第一册 · 基础入门","大学英语",1152,"进行中",8],
+  ["新概念英语 第二册 · 实践与进步","大学英语",768,"待开始",0],
+  ["新概念英语 第三册 · 培养技能","大学英语",480,"待开始",0],
+  ["小王子 The Little Prince","文学经典",96,"进行中",34],
+  ["了不起的盖茨比 The Great Gatsby","文学经典",96,"待开始",0],
+  ["傲慢与偏见 Pride and Prejudice","文学经典",96,"待开始",0],
+  ["老友记 第一季 Friends Season 1","影视英语",20,"待开始",0],
+  ["绿皮书 Green Book","影视英语",20,"待开始",0],
+  ["日常问候与寒暄","实用口语",64,"已完成",100],
+  ["餐厅点餐","实用口语",64,"待开始",0],
+  ["情绪英语单词大全","权威主题库",28,"待开始",0],
+  ["🎓 校园与教育","场景单词",46,"进行中",42],
+  ["💼 职场与经济","场景单词",76,"待开始",0],
+  ["高中考试作文 · 范文精读","考试作文",60,"待开始",0],
+  ["高频功能词","高频功能词",3765,"进行中",3]
+];
+const META={abstract:["/ˈæbstrækt/","n."],read:["/riːd/","v."],the:["/ðə/","art."],first:["/fɜːst/","adv."],to:["/tuː/","prep."],understand:["/ˌʌndəˈstænd/","v."],study:["/ˈstʌdi/","n."],s:["/s/",""],purpose:["/ˈpɜːpəs/","n."],author:["/ˈɔːθə/","n."],develops:["/dɪˈveləps/","v."],argument:["/ˈɑːɡjəmənt/","n."],through:["/θruː/","prep."],three:["/θriː/","num."],examples:["/ɪɡˈzɑːmpəlz/","n."],university:["/ˌjuːnɪˈvɜːsəti/","n."],database:["/ˈdeɪtəbeɪs/","n."],contains:["/kənˈteɪnz/","v."],thousands:["/ˈθaʊzəndz/","num."],of:["/ɒv/","prep."],journals:["/ˈdʒɜːnəlz/","n."],it:["/ɪt/","pron."],is:["/ɪz/","v."],important:["/ɪmˈpɔːtnt/","adj."],read:["/riːd/","v."]};
+let li=0,rate=1,cat='全部',hintCount=0,course='学术英语与课堂表达';
+const clean=s=>String(s||'').toLowerCase().replace(/[^a-z0-9'\s]/g,'').replace(/\s+/g,' ').trim();
+function renderScale(){
+  const el=document.getElementById('scale');
+  el.style.setProperty('--pct',((li+14)/128*100)+'%');
+  el.querySelector('.ticks').innerHTML=Array.from({length:21},(_,i)=>`<i class="${i%5===0?'maj':''}"></i>`).join('');
+  document.getElementById('idxText').textContent=`第 ${14+li} / 128 句`;
+}
+function renderLine(){
+  const L=LINES[li];hintCount=0;
+  document.getElementById('zhPrompt').textContent=L.zh;
+  document.getElementById('answer').value='';
+  document.getElementById('feedback').innerHTML='<span>输入时自动逐词比对，正确词会转为青色</span>';
+  document.getElementById('lexicon').innerHTML=L.lex.map(([w,p,z])=>`<div class="lex"><b>${w}</b><span>${p}</span><em>${z}</em></div>`).join('');
+  renderScale();renderChips('');renderQueue();
+}
+function renderQueue(){
+  document.getElementById('queue').innerHTML=LINES.map((L,i)=>`<div class="q ${i===li?'on':''}" onclick="li=${i};renderLine()">
+    <small>第 ${14+i} 句${i===li?' · 当前':''}</small><b>${L.en}</b><em>${L.zh}</em></div>`).join('');
+}
+function renderChips(val){
+  const L=LINES[li];const target=L.en.split(' ');
+  const typed=clean(val).split(' ').filter(Boolean);
+  document.getElementById('chips').innerHTML=target.map((w,i)=>{
+    const key=w.replace(/[^a-zA-Z]/g,'').toLowerCase();
+    const m=META[key]||['',''];
+    let cls='blank';
+    if(typed.length>i){
+      const t=typed[i].replace(/'/g,'');
+      const norm=w.toLowerCase().replace(/[^a-z0-9]/g,'');
+      cls=t===norm?'done':'bad';
+    }else if(typed.length===i){cls='now'}
+    const show=cls==='blank'?`<span style="opacity:.45;letter-spacing:.02em">${'_'.repeat(Math.min(Math.max(w.length,4),10))}</span>`:w;
+    return `<button class="chip ${cls}" onclick="speakOne('${w.replace(/'/g,"\\'")}')" title="点读 ${w}">
+      <span class="w">${show}</span><span class="ipa">${m[0]||'·'}</span><span class="pos">${m[1]||''}</span></button>`;
+  }).join('');
+}
+const wave=document.getElementById('wave');
+wave.innerHTML=Array.from({length:52},(_,i)=>`<i style="--h:${6+Math.round(Math.abs(Math.sin(i*.41)*Math.cos(i*.17))*20)}px"></i>`).join('');
+document.getElementById('answer').addEventListener('input',e=>{
+  renderChips(e.target.value);
+  const L=LINES[li],t=clean(e.target.value).split(' ').filter(Boolean),target=clean(L.en).split(' '),n=target.length;
+  const ok=t.filter((w,i)=>w===target[i]).length;
+  document.getElementById('feedback').innerHTML=`<span>已匹配 <b class="good">${ok}/${n}</b> 词</span>${t.length&&t.some((w,i)=>w!==target[i])?'<span class="warn">红色词块需要修正</span>':''}`;
+});
+document.getElementById('answer').addEventListener('keydown',e=>{if(e.key==='Enter')next()});
+function reveal(){
+  const t=clean(document.getElementById('answer').value).split(' ').filter(Boolean);
+  const target=clean(LINES[li].en).split(' ');
+  t.push(target[Math.min(t.length,target.length-1)]);
+  document.getElementById('answer').value=t.join(' ');
+  renderChips(document.getElementById('answer').value);
+  speakOne(target[t.length-1]);
+}
+function next(){li=(li+1)%LINES.length;renderLine();document.getElementById('answer').focus()}
+function speakOne(w){if(!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=rate;speechSynthesis.speak(u)}
+function speakAll(){
+  const L=LINES[li];const btn=document.getElementById('playBtn');
+  wave.classList.add('playing');btn.classList.add('live');btn.textContent='正在播放…';
+  if('speechSynthesis' in window){speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(L.en);u.lang='en-US';u.rate=rate;u.onend=stopPlay;speechSynthesis.speak(u)}
+  else setTimeout(stopPlay,1400);
+}
+function stopPlay(){wave.classList.remove('playing');const b=document.getElementById('playBtn');b.classList.remove('live');b.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>播放发音'}
+document.getElementById('rateStack').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  rate=parseFloat(b.dataset.r);
+  document.querySelectorAll('#rateStack button').forEach(x=>x.classList.toggle('on',x===b));
+  const s=rate.toFixed(2).replace(/0$/,'')+'×';
+  document.getElementById('speedReadout').textContent=s;document.getElementById('speedTag').textContent=s;
+});
+function go(v){
+  document.querySelectorAll('.view').forEach(x=>x.classList.toggle('on',x.id==='view-'+v));
+  document.querySelectorAll('[data-view]').forEach(x=>x.classList.toggle('on',x.dataset.view===v));
+  document.getElementById('topTitle').textContent={console:'听写台 · 当前训练',library:'课程库 · 79 个课程包',growth:'成长记录 · 十二月'}[v];
+}
+function renderLibrary(){
+  const cats=['全部',...new Set(COURSES.map(c=>c[1]))];
+  document.getElementById('tabs').innerHTML=cats.map(c=>`<button class="${c===cat?'on':''}" onclick="cat='${c}';renderLibrary()">${c}</button>`).join('');
+  const rows=COURSES.filter(c=>cat==='全部'||c[1]===cat);
+  document.getElementById('table').innerHTML=rows.map((c,i)=>`<div class="row" onclick="course='${c[0]}';document.getElementById('courseName').textContent=course;go('console')">
+    <span class="num">${String(i+1).padStart(2,'0')}</span><span class="t">${c[0]}</span><span class="cat">${c[1]}</span>
+    <span class="cnt">${c[2]} 句</span><span class="bar"><i style="width:${c[4]}%"></i></span>
+    <span class="st ${c[3]==='已完成'?'done':''}">${c[3]}</span></div>`).join('');
+}
+const heatData=[0,0,1,2,1,0,3,2,3,1,0,2,3,3,2,1,0,2,3,3,1,2,3,3,2,1,3,3,2,3];
+document.getElementById('heat').innerHTML=heatData.map((v,i)=>`<i class="${v?'l'+v:''} ${i===28?'today':''}"></i>`).join('');
+renderLine();renderLibrary();
+document.addEventListener('keydown',e=>{
+  if(e.code==='Space'&&document.activeElement.id!=='answer'){e.preventDefault();speakAll()}
+  if(e.key==='Escape')go('console');
+});
+</script>
+</body>
+</html>

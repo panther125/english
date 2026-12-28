@@ -6,31 +6,83 @@
     "words": [
       {
         "en": "happy",
-        "zh": "快乐的",
-        "ipa": "/ˈhæpi/",
-        "sentenceEn": "I feel happy today.",
-        "sentenceZh": "我今天感到很快乐。"
+        "zh": "快乐的"
       },
       {
         "en": "sad",
-        "zh": "悲伤的",
-        "ipa": "/sæd/",
-        "sentenceEn": "He is feeling sad.",
-        "sentenceZh": "他感到很悲伤。"
+        "zh": "悲伤的"
       },
       {
         "en": "angry",
-        "zh": "生气的",
-        "ipa": "/ˈæŋɡri/",
-        "sentenceEn": "The boss is angry.",
-        "sentenceZh": "老板很生气。"
+        "zh": "生气的"
+      },
+      {
+        "en": "excited",
+        "zh": "兴奋的"
+      },
+      {
+        "en": "worried",
+        "zh": "担心的"
+      },
+      {
+        "en": "relaxed",
+        "zh": "放松的"
+      },
+      {
+        "en": "nervous",
+        "zh": "紧张的"
+      },
+      {
+        "en": "proud",
+        "zh": "自豪的"
+      },
+      {
+        "en": "disappointed",
+        "zh": "失望的"
       },
       {
         "en": "surprised",
-        "zh": "惊讶的",
-        "ipa": "/sərˈpraɪzd/",
-        "sentenceEn": "I was very surprised.",
-        "sentenceZh": "我非常惊讶。"
+        "zh": "惊讶的"
+      },
+      {
+        "en": "calm",
+        "zh": "平静的"
+      },
+      {
+        "en": "bored",
+        "zh": "无聊的"
+      },
+      {
+        "en": "afraid",
+        "zh": "害怕的"
+      },
+      {
+        "en": "hopeful",
+        "zh": "充满希望的"
+      },
+      {
+        "en": "grateful",
+        "zh": "感激的"
+      },
+      {
+        "en": "lonely",
+        "zh": "孤独的"
+      },
+      {
+        "en": "confident",
+        "zh": "自信的"
+      },
+      {
+        "en": "confused",
+        "zh": "困惑的"
+      },
+      {
+        "en": "upset",
+        "zh": "心烦的"
+      },
+      {
+        "en": "cheerful",
+        "zh": "愉快的"
       },
       {
         "en": "tired",
@@ -38,41 +90,6 @@
         "ipa": "/ˈtaɪərd/",
         "sentenceEn": "She is getting tired.",
         "sentenceZh": "她渐渐感到疲倦了。"
-      },
-      {
-        "en": "excited",
-        "zh": "兴奋的",
-        "ipa": "/ɪkˈsaɪtɪd/",
-        "sentenceEn": "We are so excited.",
-        "sentenceZh": "我们太兴奋了。"
-      },
-      {
-        "en": "nervous",
-        "zh": "紧张的",
-        "ipa": "/ˈnɜːrvəs/",
-        "sentenceEn": "I am nervous before exams.",
-        "sentenceZh": "考试前我很紧张。"
-      },
-      {
-        "en": "calm",
-        "zh": "平静的",
-        "ipa": "/kɑːm/",
-        "sentenceEn": "Please stay calm.",
-        "sentenceZh": "请保持平静。"
-      },
-      {
-        "en": "bored",
-        "zh": "无聊的",
-        "ipa": "/bɔːrd/",
-        "sentenceEn": "I am totally bored.",
-        "sentenceZh": "我彻底无聊了。"
-      },
-      {
-        "en": "proud",
-        "zh": "骄傲的",
-        "ipa": "/praʊd/",
-        "sentenceEn": "They are proud of you.",
-        "sentenceZh": "他们为你感到骄傲。"
       },
       {
         "en": "jealous",
@@ -89,18 +106,29 @@
         "sentenceZh": "不要害怕。"
       },
       {
-        "en": "lonely",
-        "zh": "孤独的",
-        "ipa": "/ˈləʊnli/",
-        "sentenceEn": "He lives a lonely life.",
-        "sentenceZh": "他过着孤独的生活。"
-      },
-      {
         "en": "shy",
         "zh": "害羞的",
         "ipa": "/ʃaɪ/",
         "sentenceEn": "The little girl is shy.",
         "sentenceZh": "那个小女孩很害羞。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-0-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 12
+      },
+      {
+        "id": "course-premium-0-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 12,
+        "wordCount": 12
       }
     ]
   },
@@ -111,73 +139,101 @@
     "words": [
       {
         "en": "apple",
-        "zh": "苹果",
-        "ipa": "/ˈæpl/",
-        "sentenceEn": "I like eating fresh apples.",
-        "sentenceZh": "我喜欢吃新鲜的苹果。"
+        "zh": "苹果"
       },
       {
         "en": "banana",
-        "zh": "香蕉",
-        "ipa": "/bəˈnænə/",
-        "sentenceEn": "He bought a yellow banana.",
-        "sentenceZh": "他买了一根黄香蕉。"
+        "zh": "香蕉"
       },
       {
         "en": "orange",
-        "zh": "橙子",
-        "ipa": "/ˈɔːrɪndʒ/",
-        "sentenceEn": "Please give me an orange.",
-        "sentenceZh": "请给我一个橙子。"
+        "zh": "橙子"
+      },
+      {
+        "en": "pear",
+        "zh": "梨"
       },
       {
         "en": "grape",
-        "zh": "葡萄",
-        "ipa": "/ɡreɪp/",
-        "sentenceEn": "These grapes are very sweet.",
-        "sentenceZh": "这些葡萄非常甜。"
-      },
-      {
-        "en": "strawberry",
-        "zh": "草莓",
-        "ipa": "/ˈstrɔːberi/",
-        "sentenceEn": "I love strawberry cake.",
-        "sentenceZh": "我爱草莓蛋糕。"
-      },
-      {
-        "en": "watermelon",
-        "zh": "西瓜",
-        "ipa": "/ˈwɔːtərmelən/",
-        "sentenceEn": "Watermelon is great in summer.",
-        "sentenceZh": "夏天吃西瓜太棒了。"
+        "zh": "葡萄"
       },
       {
         "en": "peach",
-        "zh": "桃子",
-        "ipa": "/piːtʃ/",
-        "sentenceEn": "This peach is soft.",
-        "sentenceZh": "这个桃子很软。"
+        "zh": "桃子"
       },
       {
-        "en": "cherry",
-        "zh": "樱桃",
-        "ipa": "/ˈtʃeri/",
-        "sentenceEn": "She picked a red cherry.",
-        "sentenceZh": "她摘了一颗红樱桃。"
+        "en": "strawberry",
+        "zh": "草莓"
+      },
+      {
+        "en": "watermelon",
+        "zh": "西瓜"
       },
       {
         "en": "mango",
-        "zh": "芒果",
-        "ipa": "/ˈmæŋɡoʊ/",
-        "sentenceEn": "Mango is my favorite fruit.",
-        "sentenceZh": "芒果是我最爱的水果。"
+        "zh": "芒果"
+      },
+      {
+        "en": "pineapple",
+        "zh": "菠萝"
       },
       {
         "en": "lemon",
-        "zh": "柠檬",
-        "ipa": "/ˈlemən/",
-        "sentenceEn": "The lemon is very sour.",
-        "sentenceZh": "这个柠檬非常酸。"
+        "zh": "柠檬"
+      },
+      {
+        "en": "cherry",
+        "zh": "樱桃"
+      },
+      {
+        "en": "plum",
+        "zh": "李子"
+      },
+      {
+        "en": "kiwi",
+        "zh": "猕猴桃"
+      },
+      {
+        "en": "grapefruit",
+        "zh": "葡萄柚"
+      },
+      {
+        "en": "blueberry",
+        "zh": "蓝莓"
+      },
+      {
+        "en": "coconut",
+        "zh": "椰子"
+      },
+      {
+        "en": "papaya",
+        "zh": "木瓜"
+      },
+      {
+        "en": "apricot",
+        "zh": "杏"
+      },
+      {
+        "en": "avocado",
+        "zh": "牛油果"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-1-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-1-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -188,52 +244,101 @@
     "words": [
       {
         "en": "spring",
-        "zh": "春天",
-        "ipa": "/sprɪŋ/",
-        "sentenceEn": "Spring is coming soon.",
-        "sentenceZh": "春天很快就要来了。"
+        "zh": "春天"
       },
       {
         "en": "summer",
-        "zh": "夏天",
-        "ipa": "/ˈsʌmər/",
-        "sentenceEn": "Summer is very hot here.",
-        "sentenceZh": "这里夏天非常热。"
+        "zh": "夏天"
       },
       {
         "en": "autumn",
-        "zh": "秋天",
-        "ipa": "/ˈɔːtəm/",
-        "sentenceEn": "Autumn leaves are falling down.",
-        "sentenceZh": "秋天的落叶飘下来。"
+        "zh": "秋天"
       },
       {
         "en": "winter",
-        "zh": "冬天",
-        "ipa": "/ˈwɪntər/",
-        "sentenceEn": "I like playing in winter.",
-        "sentenceZh": "我喜欢在冬天玩耍。"
+        "zh": "冬天"
       },
       {
         "en": "season",
-        "zh": "季节",
-        "ipa": "/ˈsiːzn/",
-        "sentenceEn": "What is your favorite season?",
-        "sentenceZh": "你最喜欢哪个季节？"
+        "zh": "季节"
       },
       {
         "en": "warm",
-        "zh": "温暖的",
-        "ipa": "/wɔːrm/",
-        "sentenceEn": "The weather is warm today.",
-        "sentenceZh": "今天天气很温暖。"
+        "zh": "温暖的"
+      },
+      {
+        "en": "hot",
+        "zh": "炎热的"
       },
       {
         "en": "cool",
-        "zh": "凉爽的",
-        "ipa": "/kuːl/",
-        "sentenceEn": "It is cool in autumn.",
-        "sentenceZh": "秋天很凉爽。"
+        "zh": "凉爽的"
+      },
+      {
+        "en": "cold",
+        "zh": "寒冷的"
+      },
+      {
+        "en": "blossom",
+        "zh": "花朵；开花"
+      },
+      {
+        "en": "harvest",
+        "zh": "收获"
+      },
+      {
+        "en": "snow",
+        "zh": "雪"
+      },
+      {
+        "en": "sunshine",
+        "zh": "阳光"
+      },
+      {
+        "en": "rain",
+        "zh": "雨"
+      },
+      {
+        "en": "wind",
+        "zh": "风"
+      },
+      {
+        "en": "leaf",
+        "zh": "叶子"
+      },
+      {
+        "en": "flower",
+        "zh": "花"
+      },
+      {
+        "en": "frost",
+        "zh": "霜"
+      },
+      {
+        "en": "holiday",
+        "zh": "假期"
+      },
+      {
+        "en": "change",
+        "zh": "变化"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-2-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-2-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -244,52 +349,101 @@
     "words": [
       {
         "en": "China",
-        "zh": "中国",
-        "ipa": "/ˈtʃaɪnə/",
-        "sentenceEn": "I am from China.",
-        "sentenceZh": "我来自中国。"
+        "zh": "中国"
       },
       {
         "en": "America",
-        "zh": "美国",
-        "ipa": "/əˈmerɪkə/",
-        "sentenceEn": "He lives in America.",
-        "sentenceZh": "他住在美国。"
+        "zh": "美国"
       },
       {
         "en": "Britain",
-        "zh": "英国",
-        "ipa": "/ˈbrɪtn/",
-        "sentenceEn": "London is in Britain.",
-        "sentenceZh": "伦敦在英国。"
-      },
-      {
-        "en": "Japan",
-        "zh": "日本",
-        "ipa": "/dʒəˈpæn/",
-        "sentenceEn": "She traveled to Japan.",
-        "sentenceZh": "她去日本旅行了。"
-      },
-      {
-        "en": "France",
-        "zh": "法国",
-        "ipa": "/fræns/",
-        "sentenceEn": "Paris is the capital of France.",
-        "sentenceZh": "巴黎是法国的首府。"
-      },
-      {
-        "en": "Germany",
-        "zh": "德国",
-        "ipa": "/ˈdʒɜːrməni/",
-        "sentenceEn": "He bought a car from Germany.",
-        "sentenceZh": "他买了一辆德国车。"
+        "zh": "英国"
       },
       {
         "en": "Canada",
-        "zh": "加拿大",
-        "ipa": "/ˈkænədə/",
-        "sentenceEn": "It is cold in Canada.",
-        "sentenceZh": "加拿大很冷。"
+        "zh": "加拿大"
+      },
+      {
+        "en": "Australia",
+        "zh": "澳大利亚"
+      },
+      {
+        "en": "France",
+        "zh": "法国"
+      },
+      {
+        "en": "Germany",
+        "zh": "德国"
+      },
+      {
+        "en": "Japan",
+        "zh": "日本"
+      },
+      {
+        "en": "Korea",
+        "zh": "韩国"
+      },
+      {
+        "en": "India",
+        "zh": "印度"
+      },
+      {
+        "en": "Italy",
+        "zh": "意大利"
+      },
+      {
+        "en": "Spain",
+        "zh": "西班牙"
+      },
+      {
+        "en": "Russia",
+        "zh": "俄罗斯"
+      },
+      {
+        "en": "Brazil",
+        "zh": "巴西"
+      },
+      {
+        "en": "Mexico",
+        "zh": "墨西哥"
+      },
+      {
+        "en": "Egypt",
+        "zh": "埃及"
+      },
+      {
+        "en": "Thailand",
+        "zh": "泰国"
+      },
+      {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      {
+        "en": "Greece",
+        "zh": "希腊"
+      },
+      {
+        "en": "Ireland",
+        "zh": "爱尔兰"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-3-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-3-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -300,45 +454,101 @@
     "words": [
       {
         "en": "hammer",
-        "zh": "锤子",
-        "ipa": "/ˈhæmər/",
-        "sentenceEn": "Pass me the hammer.",
-        "sentenceZh": "把锤子递给我。"
+        "zh": "锤子"
       },
       {
         "en": "wrench",
-        "zh": "扳手",
-        "ipa": "/rentʃ/",
-        "sentenceEn": "I need a wrench.",
-        "sentenceZh": "我需要一个扳手。"
+        "zh": "扳手"
+      },
+      {
+        "en": "screwdriver",
+        "zh": "螺丝刀"
       },
       {
         "en": "nail",
-        "zh": "钉子",
-        "ipa": "/neɪl/",
-        "sentenceEn": "He hit the nail.",
-        "sentenceZh": "他敲了那个钉子。"
+        "zh": "钉子"
+      },
+      {
+        "en": "saw",
+        "zh": "锯子"
+      },
+      {
+        "en": "drill",
+        "zh": "钻头；钻"
+      },
+      {
+        "en": "pliers",
+        "zh": "钳子"
       },
       {
         "en": "screw",
-        "zh": "螺丝",
-        "ipa": "/skruː/",
-        "sentenceEn": "Tighten the screw now.",
-        "sentenceZh": "现在把螺丝拧紧。"
+        "zh": "螺丝"
+      },
+      {
+        "en": "tape",
+        "zh": "胶带"
+      },
+      {
+        "en": "ruler",
+        "zh": "尺子"
+      },
+      {
+        "en": "knife",
+        "zh": "刀"
       },
       {
         "en": "scissors",
-        "zh": "剪刀",
-        "ipa": "/ˈsɪzərz/",
-        "sentenceEn": "Use the scissors to cut it.",
-        "sentenceZh": "用剪刀把它剪开。"
+        "zh": "剪刀"
       },
       {
         "en": "brush",
-        "zh": "刷子",
-        "ipa": "/brʌʃ/",
-        "sentenceEn": "Clean it with a brush.",
-        "sentenceZh": "用刷子清洗它。"
+        "zh": "刷子"
+      },
+      {
+        "en": "ladder",
+        "zh": "梯子"
+      },
+      {
+        "en": "toolbox",
+        "zh": "工具箱"
+      },
+      {
+        "en": "bolt",
+        "zh": "螺栓"
+      },
+      {
+        "en": "clamp",
+        "zh": "夹钳"
+      },
+      {
+        "en": "chisel",
+        "zh": "凿子"
+      },
+      {
+        "en": "file",
+        "zh": "锉刀"
+      },
+      {
+        "en": "axe",
+        "zh": "斧头"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-4-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-4-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -349,31 +559,83 @@
     "words": [
       {
         "en": "bedroom",
-        "zh": "卧室",
-        "ipa": "/ˈbedruːm/",
-        "sentenceEn": "I sleep in my bedroom.",
-        "sentenceZh": "我在卧室里睡觉。"
+        "zh": "卧室"
       },
       {
         "en": "kitchen",
-        "zh": "厨房",
-        "ipa": "/ˈkɪtʃɪn/",
-        "sentenceEn": "She is cooking in the kitchen.",
-        "sentenceZh": "她正在厨房做饭。"
+        "zh": "厨房"
       },
       {
         "en": "bathroom",
-        "zh": "浴室",
-        "ipa": "/ˈbæθruːm/",
-        "sentenceEn": "The bathroom is very clean.",
-        "sentenceZh": "这间浴室非常干净。"
+        "zh": "浴室"
+      },
+      {
+        "en": "living room",
+        "zh": "客厅"
+      },
+      {
+        "en": "dining room",
+        "zh": "餐厅"
+      },
+      {
+        "en": "study",
+        "zh": "书房"
+      },
+      {
+        "en": "hallway",
+        "zh": "走廊"
       },
       {
         "en": "balcony",
-        "zh": "阳台",
-        "ipa": "/ˈbælkəni/",
-        "sentenceEn": "We stood on the balcony.",
-        "sentenceZh": "我们站在阳台上。"
+        "zh": "阳台"
+      },
+      {
+        "en": "garage",
+        "zh": "车库"
+      },
+      {
+        "en": "basement",
+        "zh": "地下室"
+      },
+      {
+        "en": "attic",
+        "zh": "阁楼"
+      },
+      {
+        "en": "garden",
+        "zh": "花园"
+      },
+      {
+        "en": "office",
+        "zh": "办公室"
+      },
+      {
+        "en": "classroom",
+        "zh": "教室"
+      },
+      {
+        "en": "library",
+        "zh": "图书馆"
+      },
+      {
+        "en": "laundry room",
+        "zh": "洗衣房"
+      },
+      {
+        "en": "guest room",
+        "zh": "客房"
+      },
+      {
+        "en": "storeroom",
+        "zh": "储藏室"
+      },
+      {
+        "en": "entrance",
+        "zh": "入口"
+      },
+      {
+        "en": "stairs",
+        "zh": "楼梯"
       },
       {
         "en": "floor",
@@ -389,6 +651,24 @@
         "sentenceEn": "Paint the wall white.",
         "sentenceZh": "把墙漆成白色。"
       }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-5-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 11
+      },
+      {
+        "id": "course-premium-5-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 11,
+        "wordCount": 11
+      }
     ]
   },
   {
@@ -398,45 +678,101 @@
     "words": [
       {
         "en": "water",
-        "zh": "水",
-        "ipa": "/ˈwɔːtər/",
-        "sentenceEn": "Can I have some water?",
-        "sentenceZh": "能给我点水吗？"
+        "zh": "水"
       },
       {
         "en": "tea",
-        "zh": "茶",
-        "ipa": "/tiː/",
-        "sentenceEn": "Would you like some tea?",
-        "sentenceZh": "你想喝点茶吗？"
+        "zh": "茶"
       },
       {
         "en": "coffee",
-        "zh": "咖啡",
-        "ipa": "/ˈkɔːfi/",
-        "sentenceEn": "I drink coffee every morning.",
-        "sentenceZh": "我每天早上喝咖啡。"
+        "zh": "咖啡"
       },
       {
         "en": "milk",
-        "zh": "牛奶",
-        "ipa": "/mɪlk/",
-        "sentenceEn": "Drink a glass of milk.",
-        "sentenceZh": "喝一杯牛奶吧。"
+        "zh": "牛奶"
       },
       {
         "en": "juice",
-        "zh": "果汁",
-        "ipa": "/dʒuːs/",
-        "sentenceEn": "She ordered an apple juice.",
-        "sentenceZh": "她点了一杯苹果汁。"
+        "zh": "果汁"
+      },
+      {
+        "en": "soda",
+        "zh": "汽水"
+      },
+      {
+        "en": "wine",
+        "zh": "葡萄酒"
       },
       {
         "en": "beer",
-        "zh": "啤酒",
-        "ipa": "/bɪr/",
-        "sentenceEn": "He is drinking cold beer.",
-        "sentenceZh": "他正在喝冰啤酒。"
+        "zh": "啤酒"
+      },
+      {
+        "en": "lemonade",
+        "zh": "柠檬水"
+      },
+      {
+        "en": "hot chocolate",
+        "zh": "热巧克力"
+      },
+      {
+        "en": "mineral water",
+        "zh": "矿泉水"
+      },
+      {
+        "en": "orange juice",
+        "zh": "橙汁"
+      },
+      {
+        "en": "apple juice",
+        "zh": "苹果汁"
+      },
+      {
+        "en": "green tea",
+        "zh": "绿茶"
+      },
+      {
+        "en": "black tea",
+        "zh": "红茶"
+      },
+      {
+        "en": "iced coffee",
+        "zh": "冰咖啡"
+      },
+      {
+        "en": "smoothie",
+        "zh": "果昔"
+      },
+      {
+        "en": "yogurt drink",
+        "zh": "酸奶饮品"
+      },
+      {
+        "en": "coconut water",
+        "zh": "椰子水"
+      },
+      {
+        "en": "energy drink",
+        "zh": "能量饮料"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-6-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-6-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -447,31 +783,83 @@
     "words": [
       {
         "en": "desk",
-        "zh": "桌子",
-        "ipa": "/desk/",
-        "sentenceEn": "My computer is on the desk.",
-        "sentenceZh": "我的电脑在桌子上。"
+        "zh": "书桌；办公桌"
       },
       {
         "en": "chair",
-        "zh": "椅子",
-        "ipa": "/tʃer/",
-        "sentenceEn": "Sit down on the chair.",
-        "sentenceZh": "在椅子上坐下。"
+        "zh": "椅子"
       },
       {
         "en": "computer",
-        "zh": "电脑",
-        "ipa": "/kəmˈpjuːtər/",
-        "sentenceEn": "Turn on the computer.",
-        "sentenceZh": "打开电脑吧。"
+        "zh": "电脑"
       },
       {
         "en": "printer",
-        "zh": "打印机",
-        "ipa": "/ˈprɪntər/",
-        "sentenceEn": "The printer is broken.",
-        "sentenceZh": "这台打印机坏了。"
+        "zh": "打印机"
+      },
+      {
+        "en": "phone",
+        "zh": "电话"
+      },
+      {
+        "en": "file",
+        "zh": "文件"
+      },
+      {
+        "en": "folder",
+        "zh": "文件夹"
+      },
+      {
+        "en": "meeting",
+        "zh": "会议"
+      },
+      {
+        "en": "manager",
+        "zh": "经理"
+      },
+      {
+        "en": "colleague",
+        "zh": "同事"
+      },
+      {
+        "en": "report",
+        "zh": "报告"
+      },
+      {
+        "en": "schedule",
+        "zh": "日程"
+      },
+      {
+        "en": "stationery",
+        "zh": "文具"
+      },
+      {
+        "en": "notebook",
+        "zh": "笔记本"
+      },
+      {
+        "en": "calculator",
+        "zh": "计算器"
+      },
+      {
+        "en": "keyboard",
+        "zh": "键盘"
+      },
+      {
+        "en": "screen",
+        "zh": "屏幕"
+      },
+      {
+        "en": "cabinet",
+        "zh": "柜子"
+      },
+      {
+        "en": "envelope",
+        "zh": "信封"
+      },
+      {
+        "en": "document",
+        "zh": "文件；文档"
       },
       {
         "en": "paper",
@@ -487,6 +875,24 @@
         "sentenceEn": "My boss is a nice man.",
         "sentenceZh": "我的老板是个好人。"
       }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-7-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 11
+      },
+      {
+        "id": "course-premium-7-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 11,
+        "wordCount": 11
+      }
     ]
   },
   {
@@ -496,52 +902,101 @@
     "words": [
       {
         "en": "sun",
-        "zh": "太阳",
-        "ipa": "/sʌn/",
-        "sentenceEn": "The sun is shining bright.",
-        "sentenceZh": "太阳照耀得很明亮。"
+        "zh": "太阳"
       },
       {
         "en": "moon",
-        "zh": "月亮",
-        "ipa": "/muːn/",
-        "sentenceEn": "Look at the full moon.",
-        "sentenceZh": "看那轮满月。"
+        "zh": "月亮"
       },
       {
         "en": "sky",
-        "zh": "天空",
-        "ipa": "/skaɪ/",
-        "sentenceEn": "The sky is blue today.",
-        "sentenceZh": "今天天空很蓝。"
+        "zh": "天空"
+      },
+      {
+        "en": "star",
+        "zh": "星星"
       },
       {
         "en": "cloud",
-        "zh": "云",
-        "ipa": "/klaʊd/",
-        "sentenceEn": "There is a dark cloud.",
-        "sentenceZh": "有一朵乌云。"
+        "zh": "云"
       },
       {
-        "en": "wind",
-        "zh": "风",
-        "ipa": "/wɪnd/",
-        "sentenceEn": "The wind is blowing hard.",
-        "sentenceZh": "风吹得很大。"
+        "en": "mountain",
+        "zh": "山"
+      },
+      {
+        "en": "river",
+        "zh": "河流"
+      },
+      {
+        "en": "lake",
+        "zh": "湖"
+      },
+      {
+        "en": "sea",
+        "zh": "海"
+      },
+      {
+        "en": "forest",
+        "zh": "森林"
       },
       {
         "en": "tree",
-        "zh": "树",
-        "ipa": "/triː/",
-        "sentenceEn": "This tree is very tall.",
-        "sentenceZh": "这棵树非常高。"
+        "zh": "树"
       },
       {
         "en": "flower",
-        "zh": "花",
-        "ipa": "/ˈflaʊər/",
-        "sentenceEn": "She picked a beautiful flower.",
-        "sentenceZh": "她摘了一朵美丽的花。"
+        "zh": "花"
+      },
+      {
+        "en": "grass",
+        "zh": "草"
+      },
+      {
+        "en": "stone",
+        "zh": "石头"
+      },
+      {
+        "en": "beach",
+        "zh": "海滩"
+      },
+      {
+        "en": "island",
+        "zh": "岛屿"
+      },
+      {
+        "en": "valley",
+        "zh": "山谷"
+      },
+      {
+        "en": "hill",
+        "zh": "小山"
+      },
+      {
+        "en": "wind",
+        "zh": "风"
+      },
+      {
+        "en": "rainbow",
+        "zh": "彩虹"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-8-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-8-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -552,52 +1007,101 @@
     "words": [
       {
         "en": "bread",
-        "zh": "面包",
-        "ipa": "/bred/",
-        "sentenceEn": "I like eating warm bread.",
-        "sentenceZh": "我喜欢吃热面包。"
+        "zh": "面包"
       },
       {
         "en": "rice",
-        "zh": "米饭",
-        "ipa": "/raɪs/",
-        "sentenceEn": "We eat rice every day.",
-        "sentenceZh": "我们每天吃米饭。"
+        "zh": "米饭"
       },
       {
         "en": "noodle",
-        "zh": "面条",
-        "ipa": "/ˈnuːdl/",
-        "sentenceEn": "He cooking a bowl of noodle.",
-        "sentenceZh": "他在煮一碗面条。"
+        "zh": "面条"
+      },
+      {
+        "en": "soup",
+        "zh": "汤"
       },
       {
         "en": "meat",
-        "zh": "肉",
-        "ipa": "/miːt/",
-        "sentenceEn": "They sell fresh meat here.",
-        "sentenceZh": "他们这里卖鲜肉。"
+        "zh": "肉"
       },
       {
         "en": "fish",
-        "zh": "鱼",
-        "ipa": "/fɪʃ/",
-        "sentenceEn": "The fish tastes very good.",
-        "sentenceZh": "这条鱼味道非常好。"
+        "zh": "鱼"
       },
       {
         "en": "egg",
-        "zh": "鸡蛋",
-        "ipa": "/eɡ/",
-        "sentenceEn": "I had a boiled egg.",
-        "sentenceZh": "我吃了一个水煮蛋。"
+        "zh": "鸡蛋"
+      },
+      {
+        "en": "cheese",
+        "zh": "奶酪"
+      },
+      {
+        "en": "salad",
+        "zh": "沙拉"
+      },
+      {
+        "en": "sandwich",
+        "zh": "三明治"
+      },
+      {
+        "en": "pizza",
+        "zh": "披萨"
+      },
+      {
+        "en": "burger",
+        "zh": "汉堡"
       },
       {
         "en": "cake",
-        "zh": "蛋糕",
-        "ipa": "/keɪk/",
-        "sentenceEn": "Happy birthday and cut the cake.",
-        "sentenceZh": "生日快乐，切蛋糕吧。"
+        "zh": "蛋糕"
+      },
+      {
+        "en": "biscuit",
+        "zh": "饼干"
+      },
+      {
+        "en": "cereal",
+        "zh": "谷物早餐"
+      },
+      {
+        "en": "dumpling",
+        "zh": "饺子"
+      },
+      {
+        "en": "pancake",
+        "zh": "煎饼"
+      },
+      {
+        "en": "steak",
+        "zh": "牛排"
+      },
+      {
+        "en": "sauce",
+        "zh": "酱汁"
+      },
+      {
+        "en": "dessert",
+        "zh": "甜点"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-9-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-9-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -608,45 +1112,101 @@
     "words": [
       {
         "en": "father",
-        "zh": "父亲",
-        "ipa": "/ˈfɑːðər/",
-        "sentenceEn": "My father is very tall.",
-        "sentenceZh": "我的父亲非常高。"
+        "zh": "父亲"
       },
       {
         "en": "mother",
-        "zh": "母亲",
-        "ipa": "/ˈmʌðər/",
-        "sentenceEn": "I love my dear mother.",
-        "sentenceZh": "我爱我亲爱的母亲。"
+        "zh": "母亲"
       },
       {
         "en": "son",
-        "zh": "儿子",
-        "ipa": "/sʌn/",
-        "sentenceEn": "He is a good son.",
-        "sentenceZh": "他是个好儿子。"
+        "zh": "儿子"
       },
       {
         "en": "daughter",
-        "zh": "女儿",
-        "ipa": "/ˈdɔːtər/",
-        "sentenceEn": "Her daughter is quite young.",
-        "sentenceZh": "她的女儿还很小。"
+        "zh": "女儿"
       },
       {
         "en": "brother",
-        "zh": "兄弟",
-        "ipa": "/ˈbrʌðər/",
-        "sentenceEn": "My brother plays the guitar.",
-        "sentenceZh": "我的兄弟弹吉他。"
+        "zh": "兄弟"
       },
       {
         "en": "sister",
-        "zh": "姐妹",
-        "ipa": "/ˈsɪstər/",
-        "sentenceEn": "His sister works very hard.",
-        "sentenceZh": "他的姐妹工作很努力。"
+        "zh": "姐妹"
+      },
+      {
+        "en": "grandfather",
+        "zh": "祖父；外祖父"
+      },
+      {
+        "en": "grandmother",
+        "zh": "祖母；外祖母"
+      },
+      {
+        "en": "uncle",
+        "zh": "叔叔；舅舅"
+      },
+      {
+        "en": "aunt",
+        "zh": "阿姨；姑妈"
+      },
+      {
+        "en": "cousin",
+        "zh": "堂/表兄弟姐妹"
+      },
+      {
+        "en": "nephew",
+        "zh": "侄子；外甥"
+      },
+      {
+        "en": "niece",
+        "zh": "侄女；外甥女"
+      },
+      {
+        "en": "husband",
+        "zh": "丈夫"
+      },
+      {
+        "en": "wife",
+        "zh": "妻子"
+      },
+      {
+        "en": "parent",
+        "zh": "父母"
+      },
+      {
+        "en": "child",
+        "zh": "孩子"
+      },
+      {
+        "en": "relative",
+        "zh": "亲戚"
+      },
+      {
+        "en": "family",
+        "zh": "家庭"
+      },
+      {
+        "en": "twin",
+        "zh": "双胞胎"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-10-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-10-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -657,45 +1217,101 @@
     "words": [
       {
         "en": "red",
-        "zh": "红色的",
-        "ipa": "/red/",
-        "sentenceEn": "She likes her red dress.",
-        "sentenceZh": "她喜欢她的红裙子。"
+        "zh": "红色"
       },
       {
         "en": "blue",
-        "zh": "蓝色的",
-        "ipa": "/bluː/",
-        "sentenceEn": "The sea is deeply blue.",
-        "sentenceZh": "大海深蓝。"
+        "zh": "蓝色"
       },
       {
         "en": "green",
-        "zh": "绿色的",
-        "ipa": "/ɡriːn/",
-        "sentenceEn": "The leaves turned green.",
-        "sentenceZh": "树叶变绿了。"
+        "zh": "绿色"
       },
       {
         "en": "yellow",
-        "zh": "黄色的",
-        "ipa": "/ˈjeloʊ/",
-        "sentenceEn": "He draws a yellow sun.",
-        "sentenceZh": "他画了一个黄色的太阳。"
+        "zh": "黄色"
       },
       {
         "en": "black",
-        "zh": "黑色的",
-        "ipa": "/blæk/",
-        "sentenceEn": "I bought a black car.",
-        "sentenceZh": "我买了一辆黑色的车。"
+        "zh": "黑色"
       },
       {
         "en": "white",
-        "zh": "白色的",
-        "ipa": "/waɪt/",
-        "sentenceEn": "Look at the white cloud.",
-        "sentenceZh": "看那朵白云。"
+        "zh": "白色"
+      },
+      {
+        "en": "brown",
+        "zh": "棕色"
+      },
+      {
+        "en": "orange",
+        "zh": "橙色"
+      },
+      {
+        "en": "purple",
+        "zh": "紫色"
+      },
+      {
+        "en": "pink",
+        "zh": "粉色"
+      },
+      {
+        "en": "gray",
+        "zh": "灰色"
+      },
+      {
+        "en": "gold",
+        "zh": "金色"
+      },
+      {
+        "en": "silver",
+        "zh": "银色"
+      },
+      {
+        "en": "beige",
+        "zh": "米色"
+      },
+      {
+        "en": "navy",
+        "zh": "海军蓝"
+      },
+      {
+        "en": "violet",
+        "zh": "紫罗兰色"
+      },
+      {
+        "en": "turquoise",
+        "zh": "蓝绿色"
+      },
+      {
+        "en": "cream",
+        "zh": "奶油色"
+      },
+      {
+        "en": "dark",
+        "zh": "深色的"
+      },
+      {
+        "en": "light",
+        "zh": "浅色的"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-11-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-11-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -706,24 +1322,83 @@
     "words": [
       {
         "en": "car",
-        "zh": "小汽车",
-        "ipa": "/kɑːr/",
-        "sentenceEn": "I drive a car to work.",
-        "sentenceZh": "我开车去上班。"
+        "zh": "汽车"
       },
       {
         "en": "bus",
-        "zh": "公共汽车",
-        "ipa": "/bʌs/",
-        "sentenceEn": "We always take the bus.",
-        "sentenceZh": "我们总是坐公交车。"
+        "zh": "公交车"
       },
       {
         "en": "train",
-        "zh": "火车",
-        "ipa": "/treɪn/",
-        "sentenceEn": "The train is arriving soon.",
-        "sentenceZh": "火车马上就要到了。"
+        "zh": "火车"
+      },
+      {
+        "en": "subway",
+        "zh": "地铁"
+      },
+      {
+        "en": "plane",
+        "zh": "飞机"
+      },
+      {
+        "en": "ship",
+        "zh": "轮船"
+      },
+      {
+        "en": "boat",
+        "zh": "小船"
+      },
+      {
+        "en": "bicycle",
+        "zh": "自行车"
+      },
+      {
+        "en": "taxi",
+        "zh": "出租车"
+      },
+      {
+        "en": "truck",
+        "zh": "卡车"
+      },
+      {
+        "en": "motorcycle",
+        "zh": "摩托车"
+      },
+      {
+        "en": "ferry",
+        "zh": "渡轮"
+      },
+      {
+        "en": "helicopter",
+        "zh": "直升机"
+      },
+      {
+        "en": "tram",
+        "zh": "有轨电车"
+      },
+      {
+        "en": "van",
+        "zh": "厢式货车"
+      },
+      {
+        "en": "ambulance",
+        "zh": "救护车"
+      },
+      {
+        "en": "fire engine",
+        "zh": "消防车"
+      },
+      {
+        "en": "scooter",
+        "zh": "滑板车"
+      },
+      {
+        "en": "ticket",
+        "zh": "票"
+      },
+      {
+        "en": "station",
+        "zh": "车站"
       },
       {
         "en": "bike",
@@ -731,20 +1406,24 @@
         "ipa": "/baɪk/",
         "sentenceEn": "He riding a fast bike.",
         "sentenceZh": "他在骑一辆快车。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-12-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 11
       },
       {
-        "en": "plane",
-        "zh": "飞机",
-        "ipa": "/pleɪn/",
-        "sentenceEn": "They flew in a large plane.",
-        "sentenceZh": "他们坐大飞机飞行。"
-      },
-      {
-        "en": "boat",
-        "zh": "小船",
-        "ipa": "/boʊt/",
-        "sentenceEn": "Row the boat gently.",
-        "sentenceZh": "轻轻地划这只小船。"
+        "id": "course-premium-12-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 11,
+        "wordCount": 10
       }
     ]
   },
@@ -754,32 +1433,102 @@
     "title": "音乐英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 音乐.",
-        "sentenceZh": "这是音乐的例子。"
+        "en": "piano",
+        "zh": "钢琴"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "guitar",
+        "zh": "吉他"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "violin",
+        "zh": "小提琴"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "drum",
+        "zh": "鼓"
+      },
+      {
+        "en": "flute",
+        "zh": "长笛"
+      },
+      {
+        "en": "trumpet",
+        "zh": "小号"
+      },
+      {
+        "en": "cello",
+        "zh": "大提琴"
+      },
+      {
+        "en": "saxophone",
+        "zh": "萨克斯"
+      },
+      {
+        "en": "keyboard",
+        "zh": "键盘乐器"
+      },
+      {
+        "en": "song",
+        "zh": "歌曲"
+      },
+      {
+        "en": "singer",
+        "zh": "歌手"
+      },
+      {
+        "en": "band",
+        "zh": "乐队"
+      },
+      {
+        "en": "concert",
+        "zh": "音乐会"
+      },
+      {
+        "en": "melody",
+        "zh": "旋律"
+      },
+      {
+        "en": "rhythm",
+        "zh": "节奏"
+      },
+      {
+        "en": "lyric",
+        "zh": "歌词"
+      },
+      {
+        "en": "album",
+        "zh": "专辑"
+      },
+      {
+        "en": "stage",
+        "zh": "舞台"
+      },
+      {
+        "en": "microphone",
+        "zh": "麦克风"
+      },
+      {
+        "en": "orchestra",
+        "zh": "管弦乐队"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-13-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-13-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -790,38 +1539,83 @@
     "words": [
       {
         "en": "read",
-        "zh": "阅读",
-        "ipa": "/riːd/",
-        "sentenceEn": "I like to read books.",
-        "sentenceZh": "我喜欢看书。"
+        "zh": "阅读"
       },
       {
         "en": "write",
-        "zh": "写作",
-        "ipa": "/raɪt/",
-        "sentenceEn": "She will write a novel.",
-        "sentenceZh": "她要写一本小说。"
+        "zh": "写作"
       },
       {
         "en": "draw",
-        "zh": "画画",
-        "ipa": "/drɔː/",
-        "sentenceEn": "He can draw a portrait.",
-        "sentenceZh": "他能画一幅肖像。"
+        "zh": "画画"
       },
       {
-        "en": "sing",
-        "zh": "唱歌",
-        "ipa": "/sɪŋ/",
-        "sentenceEn": "They sing a beautiful song.",
-        "sentenceZh": "他们唱了一支优美的歌。"
+        "en": "paint",
+        "zh": "绘画"
       },
       {
         "en": "dance",
-        "zh": "跳舞",
-        "ipa": "/dæns/",
-        "sentenceEn": "Let us dance together now.",
-        "sentenceZh": "让我们现在一起跳舞吧。"
+        "zh": "跳舞"
+      },
+      {
+        "en": "sing",
+        "zh": "唱歌"
+      },
+      {
+        "en": "cook",
+        "zh": "烹饪"
+      },
+      {
+        "en": "garden",
+        "zh": "园艺"
+      },
+      {
+        "en": "photograph",
+        "zh": "摄影"
+      },
+      {
+        "en": "collect",
+        "zh": "收集"
+      },
+      {
+        "en": "hike",
+        "zh": "徒步"
+      },
+      {
+        "en": "fish",
+        "zh": "钓鱼"
+      },
+      {
+        "en": "camp",
+        "zh": "露营"
+      },
+      {
+        "en": "knit",
+        "zh": "编织"
+      },
+      {
+        "en": "chess",
+        "zh": "国际象棋"
+      },
+      {
+        "en": "puzzle",
+        "zh": "拼图"
+      },
+      {
+        "en": "skate",
+        "zh": "滑冰"
+      },
+      {
+        "en": "surf",
+        "zh": "冲浪"
+      },
+      {
+        "en": "travel",
+        "zh": "旅行"
+      },
+      {
+        "en": "bake",
+        "zh": "烘焙"
       },
       {
         "en": "swim",
@@ -829,6 +1623,24 @@
         "ipa": "/swɪm/",
         "sentenceEn": "I swim in the pool.",
         "sentenceZh": "我在泳池里游泳。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-14-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 11
+      },
+      {
+        "id": "course-premium-14-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 11,
+        "wordCount": 10
       }
     ]
   },
@@ -838,32 +1650,102 @@
     "title": "旅行英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 旅行.",
-        "sentenceZh": "这是旅行的例子。"
+        "en": "passport",
+        "zh": "护照"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "luggage",
+        "zh": "行李"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "hotel",
+        "zh": "酒店"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "ticket",
+        "zh": "票"
+      },
+      {
+        "en": "airport",
+        "zh": "机场"
+      },
+      {
+        "en": "station",
+        "zh": "车站"
+      },
+      {
+        "en": "map",
+        "zh": "地图"
+      },
+      {
+        "en": "journey",
+        "zh": "旅程"
+      },
+      {
+        "en": "tour",
+        "zh": "游览"
+      },
+      {
+        "en": "guide",
+        "zh": "导游"
+      },
+      {
+        "en": "visa",
+        "zh": "签证"
+      },
+      {
+        "en": "reservation",
+        "zh": "预订"
+      },
+      {
+        "en": "souvenir",
+        "zh": "纪念品"
+      },
+      {
+        "en": "camera",
+        "zh": "相机"
+      },
+      {
+        "en": "backpack",
+        "zh": "背包"
+      },
+      {
+        "en": "ferry",
+        "zh": "渡轮"
+      },
+      {
+        "en": "flight",
+        "zh": "航班"
+      },
+      {
+        "en": "destination",
+        "zh": "目的地"
+      },
+      {
+        "en": "sightseeing",
+        "zh": "观光"
+      },
+      {
+        "en": "itinerary",
+        "zh": "行程"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-15-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-15-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -873,32 +1755,109 @@
     "title": "健康英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 健康.",
-        "sentenceZh": "这是健康的例子。"
+        "en": "health",
+        "zh": "健康"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "exercise",
+        "zh": "运动"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "doctor",
+        "zh": "医生"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "nurse",
+        "zh": "护士"
+      },
+      {
+        "en": "medicine",
+        "zh": "药"
+      },
+      {
+        "en": "hospital",
+        "zh": "医院"
+      },
+      {
+        "en": "illness",
+        "zh": "疾病"
+      },
+      {
+        "en": "fever",
+        "zh": "发烧"
+      },
+      {
+        "en": "cough",
+        "zh": "咳嗽"
+      },
+      {
+        "en": "headache",
+        "zh": "头痛"
+      },
+      {
+        "en": "injury",
+        "zh": "受伤"
+      },
+      {
+        "en": "diet",
+        "zh": "饮食"
+      },
+      {
+        "en": "sleep",
+        "zh": "睡眠"
+      },
+      {
+        "en": "rest",
+        "zh": "休息"
+      },
+      {
+        "en": "healthy",
+        "zh": "健康的"
+      },
+      {
+        "en": "strong",
+        "zh": "强壮的"
+      },
+      {
+        "en": "treatment",
+        "zh": "治疗"
+      },
+      {
+        "en": "check-up",
+        "zh": "体检"
+      },
+      {
+        "en": "recovery",
+        "zh": "康复"
+      },
+      {
+        "en": "habit",
+        "zh": "习惯"
+      },
+      {
+        "en": "nutrition",
+        "zh": "营养",
+        "ipa": "/nuˈtrɪʃn/",
+        "sentenceEn": "Fresh food provides good nutrition.",
+        "sentenceZh": "新鲜食物提供良好的营养。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-16-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 11
+      },
+      {
+        "id": "course-premium-16-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 11,
+        "wordCount": 10
       }
     ]
   },
@@ -908,32 +1867,102 @@
     "title": "天气英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 天气.",
-        "sentenceZh": "这是天气的例子。"
+        "en": "sunny",
+        "zh": "晴朗的"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "rainy",
+        "zh": "下雨的"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "cloudy",
+        "zh": "多云的"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "windy",
+        "zh": "有风的"
+      },
+      {
+        "en": "snowy",
+        "zh": "下雪的"
+      },
+      {
+        "en": "storm",
+        "zh": "暴风雨"
+      },
+      {
+        "en": "thunder",
+        "zh": "雷"
+      },
+      {
+        "en": "lightning",
+        "zh": "闪电"
+      },
+      {
+        "en": "fog",
+        "zh": "雾"
+      },
+      {
+        "en": "temperature",
+        "zh": "温度"
+      },
+      {
+        "en": "warm",
+        "zh": "温暖的"
+      },
+      {
+        "en": "cool",
+        "zh": "凉爽的"
+      },
+      {
+        "en": "cold",
+        "zh": "寒冷的"
+      },
+      {
+        "en": "hot",
+        "zh": "炎热的"
+      },
+      {
+        "en": "forecast",
+        "zh": "预报"
+      },
+      {
+        "en": "shower",
+        "zh": "阵雨"
+      },
+      {
+        "en": "breeze",
+        "zh": "微风"
+      },
+      {
+        "en": "humidity",
+        "zh": "湿度"
+      },
+      {
+        "en": "rainbow",
+        "zh": "彩虹"
+      },
+      {
+        "en": "climate",
+        "zh": "气候"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-17-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-17-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -943,32 +1972,102 @@
     "title": "学校英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 学校.",
-        "sentenceZh": "这是学校的例子。"
+        "en": "teacher",
+        "zh": "教师"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "student",
+        "zh": "学生"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "classroom",
+        "zh": "教室"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "lesson",
+        "zh": "课程"
+      },
+      {
+        "en": "homework",
+        "zh": "家庭作业"
+      },
+      {
+        "en": "exam",
+        "zh": "考试"
+      },
+      {
+        "en": "library",
+        "zh": "图书馆"
+      },
+      {
+        "en": "playground",
+        "zh": "操场"
+      },
+      {
+        "en": "subject",
+        "zh": "学科"
+      },
+      {
+        "en": "notebook",
+        "zh": "笔记本"
+      },
+      {
+        "en": "pencil",
+        "zh": "铅笔"
+      },
+      {
+        "en": "ruler",
+        "zh": "尺子"
+      },
+      {
+        "en": "blackboard",
+        "zh": "黑板"
+      },
+      {
+        "en": "principal",
+        "zh": "校长"
+      },
+      {
+        "en": "campus",
+        "zh": "校园"
+      },
+      {
+        "en": "course",
+        "zh": "课程"
+      },
+      {
+        "en": "grade",
+        "zh": "年级；成绩"
+      },
+      {
+        "en": "study",
+        "zh": "学习"
+      },
+      {
+        "en": "question",
+        "zh": "问题"
+      },
+      {
+        "en": "answer",
+        "zh": "回答"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-18-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-18-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -979,45 +2078,101 @@
     "words": [
       {
         "en": "dog",
-        "zh": "狗",
-        "ipa": "/dɔːɡ/",
-        "sentenceEn": "The dog is barking loudly.",
-        "sentenceZh": "那只狗在狂吠。"
+        "zh": "狗"
       },
       {
         "en": "cat",
-        "zh": "猫",
-        "ipa": "/kæt/",
-        "sentenceEn": "My cat is sleeping peacefully.",
-        "sentenceZh": "我的猫睡得很香。"
+        "zh": "猫"
       },
       {
         "en": "bird",
-        "zh": "鸟",
-        "ipa": "/bɜːrd/",
-        "sentenceEn": "A bird flies in the sky.",
-        "sentenceZh": "一只鸟在天上飞。"
-      },
-      {
-        "en": "fish",
-        "zh": "鱼",
-        "ipa": "/fɪʃ/",
-        "sentenceEn": "The fish swims in water.",
-        "sentenceZh": "鱼在水中游。"
+        "zh": "鸟"
       },
       {
         "en": "horse",
-        "zh": "马",
-        "ipa": "/hɔːrs/",
-        "sentenceEn": "He rides a wild horse.",
-        "sentenceZh": "他骑着一匹野马。"
+        "zh": "马"
       },
       {
         "en": "cow",
-        "zh": "牛",
-        "ipa": "/kaʊ/",
-        "sentenceEn": "The cow eats green grass.",
-        "sentenceZh": "牛吃着青草。"
+        "zh": "奶牛"
+      },
+      {
+        "en": "sheep",
+        "zh": "绵羊"
+      },
+      {
+        "en": "pig",
+        "zh": "猪"
+      },
+      {
+        "en": "rabbit",
+        "zh": "兔子"
+      },
+      {
+        "en": "mouse",
+        "zh": "老鼠"
+      },
+      {
+        "en": "tiger",
+        "zh": "老虎"
+      },
+      {
+        "en": "lion",
+        "zh": "狮子"
+      },
+      {
+        "en": "elephant",
+        "zh": "大象"
+      },
+      {
+        "en": "monkey",
+        "zh": "猴子"
+      },
+      {
+        "en": "bear",
+        "zh": "熊"
+      },
+      {
+        "en": "fox",
+        "zh": "狐狸"
+      },
+      {
+        "en": "wolf",
+        "zh": "狼"
+      },
+      {
+        "en": "duck",
+        "zh": "鸭子"
+      },
+      {
+        "en": "chicken",
+        "zh": "鸡"
+      },
+      {
+        "en": "fish",
+        "zh": "鱼"
+      },
+      {
+        "en": "whale",
+        "zh": "鲸"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-19-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-19-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1028,45 +2183,101 @@
     "words": [
       {
         "en": "one",
-        "zh": "一",
-        "ipa": "/wʌn/",
-        "sentenceEn": "I have only one apple.",
-        "sentenceZh": "我只有一个苹果。"
+        "zh": "一"
       },
       {
         "en": "two",
-        "zh": "二",
-        "ipa": "/tuː/",
-        "sentenceEn": "She needs two fresh tickets.",
-        "sentenceZh": "她需要两张新票。"
+        "zh": "二"
       },
       {
         "en": "three",
-        "zh": "三",
-        "ipa": "/θriː/",
-        "sentenceEn": "We bought three small books.",
-        "sentenceZh": "我们买了两本小书。"
+        "zh": "三"
       },
       {
         "en": "four",
-        "zh": "四",
-        "ipa": "/fɔːr/",
-        "sentenceEn": "There are four big seasons.",
-        "sentenceZh": "有四个大季节。"
+        "zh": "四"
       },
       {
         "en": "five",
-        "zh": "五",
-        "ipa": "/faɪv/",
-        "sentenceEn": "He found five golden rings.",
-        "sentenceZh": "他找到了五枚金戒指。"
+        "zh": "五"
+      },
+      {
+        "en": "six",
+        "zh": "六"
+      },
+      {
+        "en": "seven",
+        "zh": "七"
+      },
+      {
+        "en": "eight",
+        "zh": "八"
+      },
+      {
+        "en": "nine",
+        "zh": "九"
+      },
+      {
+        "en": "ten",
+        "zh": "十"
+      },
+      {
+        "en": "eleven",
+        "zh": "十一"
+      },
+      {
+        "en": "twelve",
+        "zh": "十二"
+      },
+      {
+        "en": "twenty",
+        "zh": "二十"
+      },
+      {
+        "en": "hundred",
+        "zh": "一百"
+      },
+      {
+        "en": "thousand",
+        "zh": "一千"
+      },
+      {
+        "en": "million",
+        "zh": "一百万"
+      },
+      {
+        "en": "first",
+        "zh": "第一"
+      },
+      {
+        "en": "second",
+        "zh": "第二"
+      },
+      {
+        "en": "half",
+        "zh": "一半"
       },
       {
         "en": "zero",
-        "zh": "零",
-        "ipa": "/ˈzɪroʊ/",
-        "sentenceEn": "The score is completely zero.",
-        "sentenceZh": "分数完全是零。"
+        "zh": "零"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-20-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-20-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1076,32 +2287,102 @@
     "title": "衣服英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 衣服.",
-        "sentenceZh": "这是衣服的例子。"
+        "en": "shirt",
+        "zh": "衬衫"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "trousers",
+        "zh": "长裤"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "jacket",
+        "zh": "夹克"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "coat",
+        "zh": "外套"
+      },
+      {
+        "en": "dress",
+        "zh": "连衣裙"
+      },
+      {
+        "en": "skirt",
+        "zh": "裙子"
+      },
+      {
+        "en": "sweater",
+        "zh": "毛衣"
+      },
+      {
+        "en": "T-shirt",
+        "zh": "T 恤"
+      },
+      {
+        "en": "jeans",
+        "zh": "牛仔裤"
+      },
+      {
+        "en": "shorts",
+        "zh": "短裤"
+      },
+      {
+        "en": "socks",
+        "zh": "袜子"
+      },
+      {
+        "en": "shoes",
+        "zh": "鞋"
+      },
+      {
+        "en": "boots",
+        "zh": "靴子"
+      },
+      {
+        "en": "hat",
+        "zh": "帽子"
+      },
+      {
+        "en": "scarf",
+        "zh": "围巾"
+      },
+      {
+        "en": "gloves",
+        "zh": "手套"
+      },
+      {
+        "en": "belt",
+        "zh": "腰带"
+      },
+      {
+        "en": "uniform",
+        "zh": "制服"
+      },
+      {
+        "en": "pocket",
+        "zh": "口袋"
+      },
+      {
+        "en": "button",
+        "zh": "纽扣"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-21-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-21-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1111,32 +2392,102 @@
     "title": "时间英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 时间.",
-        "sentenceZh": "这是时间的例子。"
+        "en": "hour",
+        "zh": "小时"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "minute",
+        "zh": "分钟"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "second",
+        "zh": "秒；第二"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "morning",
+        "zh": "早晨"
+      },
+      {
+        "en": "afternoon",
+        "zh": "下午"
+      },
+      {
+        "en": "evening",
+        "zh": "傍晚"
+      },
+      {
+        "en": "night",
+        "zh": "夜晚"
+      },
+      {
+        "en": "day",
+        "zh": "天"
+      },
+      {
+        "en": "week",
+        "zh": "周"
+      },
+      {
+        "en": "month",
+        "zh": "月"
+      },
+      {
+        "en": "year",
+        "zh": "年"
+      },
+      {
+        "en": "today",
+        "zh": "今天"
+      },
+      {
+        "en": "tomorrow",
+        "zh": "明天"
+      },
+      {
+        "en": "yesterday",
+        "zh": "昨天"
+      },
+      {
+        "en": "early",
+        "zh": "早的"
+      },
+      {
+        "en": "late",
+        "zh": "晚的"
+      },
+      {
+        "en": "clock",
+        "zh": "时钟"
+      },
+      {
+        "en": "calendar",
+        "zh": "日历"
+      },
+      {
+        "en": "weekend",
+        "zh": "周末"
+      },
+      {
+        "en": "season",
+        "zh": "季节"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-22-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-22-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1146,32 +2497,102 @@
     "title": "运动英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 运动.",
-        "sentenceZh": "这是运动的例子。"
+        "en": "football",
+        "zh": "足球"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "basketball",
+        "zh": "篮球"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "tennis",
+        "zh": "网球"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "swimming",
+        "zh": "游泳"
+      },
+      {
+        "en": "running",
+        "zh": "跑步"
+      },
+      {
+        "en": "cycling",
+        "zh": "骑行"
+      },
+      {
+        "en": "volleyball",
+        "zh": "排球"
+      },
+      {
+        "en": "baseball",
+        "zh": "棒球"
+      },
+      {
+        "en": "badminton",
+        "zh": "羽毛球"
+      },
+      {
+        "en": "table tennis",
+        "zh": "乒乓球"
+      },
+      {
+        "en": "skiing",
+        "zh": "滑雪"
+      },
+      {
+        "en": "boxing",
+        "zh": "拳击"
+      },
+      {
+        "en": "yoga",
+        "zh": "瑜伽"
+      },
+      {
+        "en": "gym",
+        "zh": "健身房"
+      },
+      {
+        "en": "match",
+        "zh": "比赛"
+      },
+      {
+        "en": "team",
+        "zh": "队伍"
+      },
+      {
+        "en": "player",
+        "zh": "运动员"
+      },
+      {
+        "en": "coach",
+        "zh": "教练"
+      },
+      {
+        "en": "medal",
+        "zh": "奖牌"
+      },
+      {
+        "en": "exercise",
+        "zh": "运动；锻炼"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-23-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-23-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1181,32 +2602,102 @@
     "title": "厨房英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 厨房.",
-        "sentenceZh": "这是厨房的例子。"
+        "en": "kitchen",
+        "zh": "厨房"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "knife",
+        "zh": "刀"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "spoon",
+        "zh": "勺子"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "fork",
+        "zh": "叉子"
+      },
+      {
+        "en": "plate",
+        "zh": "盘子"
+      },
+      {
+        "en": "bowl",
+        "zh": "碗"
+      },
+      {
+        "en": "cup",
+        "zh": "杯子"
+      },
+      {
+        "en": "pot",
+        "zh": "锅"
+      },
+      {
+        "en": "pan",
+        "zh": "平底锅"
+      },
+      {
+        "en": "stove",
+        "zh": "炉灶"
+      },
+      {
+        "en": "oven",
+        "zh": "烤箱"
+      },
+      {
+        "en": "fridge",
+        "zh": "冰箱"
+      },
+      {
+        "en": "sink",
+        "zh": "水槽"
+      },
+      {
+        "en": "cutting board",
+        "zh": "砧板"
+      },
+      {
+        "en": "kettle",
+        "zh": "水壶"
+      },
+      {
+        "en": "bottle",
+        "zh": "瓶子"
+      },
+      {
+        "en": "lid",
+        "zh": "盖子"
+      },
+      {
+        "en": "dish",
+        "zh": "菜；盘子"
+      },
+      {
+        "en": "towel",
+        "zh": "毛巾"
+      },
+      {
+        "en": "cabinet",
+        "zh": "橱柜"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-24-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-24-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1216,32 +2707,102 @@
     "title": "蔬菜英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 蔬菜.",
-        "sentenceZh": "这是蔬菜的例子。"
+        "en": "tomato",
+        "zh": "番茄"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "potato",
+        "zh": "土豆"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "carrot",
+        "zh": "胡萝卜"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "onion",
+        "zh": "洋葱"
+      },
+      {
+        "en": "cabbage",
+        "zh": "卷心菜"
+      },
+      {
+        "en": "broccoli",
+        "zh": "西兰花"
+      },
+      {
+        "en": "cucumber",
+        "zh": "黄瓜"
+      },
+      {
+        "en": "pepper",
+        "zh": "辣椒；胡椒"
+      },
+      {
+        "en": "mushroom",
+        "zh": "蘑菇"
+      },
+      {
+        "en": "spinach",
+        "zh": "菠菜"
+      },
+      {
+        "en": "lettuce",
+        "zh": "生菜"
+      },
+      {
+        "en": "bean",
+        "zh": "豆"
+      },
+      {
+        "en": "pea",
+        "zh": "豌豆"
+      },
+      {
+        "en": "corn",
+        "zh": "玉米"
+      },
+      {
+        "en": "pumpkin",
+        "zh": "南瓜"
+      },
+      {
+        "en": "garlic",
+        "zh": "大蒜"
+      },
+      {
+        "en": "celery",
+        "zh": "芹菜"
+      },
+      {
+        "en": "eggplant",
+        "zh": "茄子"
+      },
+      {
+        "en": "radish",
+        "zh": "萝卜"
+      },
+      {
+        "en": "vegetable",
+        "zh": "蔬菜"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-25-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-25-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1252,45 +2813,101 @@
     "words": [
       {
         "en": "head",
-        "zh": "头",
-        "ipa": "/hed/",
-        "sentenceEn": "My head hurts a lot.",
-        "sentenceZh": "我的头很痛。"
+        "zh": "头"
       },
       {
         "en": "hair",
-        "zh": "头发",
-        "ipa": "/her/",
-        "sentenceEn": "She has beautiful long hair.",
-        "sentenceZh": "她有美丽的长发。"
+        "zh": "头发"
       },
       {
         "en": "eye",
-        "zh": "眼睛",
-        "ipa": "/aɪ/",
-        "sentenceEn": "Close your right eye please.",
-        "sentenceZh": "请闭上你的右眼。"
+        "zh": "眼睛"
       },
       {
         "en": "ear",
-        "zh": "耳朵",
-        "ipa": "/ɪr/",
-        "sentenceEn": "Listen with your own ear.",
-        "sentenceZh": "用你自己的耳朵听。"
+        "zh": "耳朵"
       },
       {
         "en": "nose",
-        "zh": "鼻子",
-        "ipa": "/noʊz/",
-        "sentenceEn": "He wiped his red nose.",
-        "sentenceZh": "他擦了擦发红的鼻子。"
+        "zh": "鼻子"
       },
       {
         "en": "mouth",
-        "zh": "嘴巴",
-        "ipa": "/maʊθ/",
-        "sentenceEn": "Open your mouth wide now.",
-        "sentenceZh": "现在张大你的嘴巴。"
+        "zh": "嘴"
+      },
+      {
+        "en": "tooth",
+        "zh": "牙齿"
+      },
+      {
+        "en": "neck",
+        "zh": "脖子"
+      },
+      {
+        "en": "shoulder",
+        "zh": "肩膀"
+      },
+      {
+        "en": "arm",
+        "zh": "手臂"
+      },
+      {
+        "en": "hand",
+        "zh": "手"
+      },
+      {
+        "en": "finger",
+        "zh": "手指"
+      },
+      {
+        "en": "chest",
+        "zh": "胸部"
+      },
+      {
+        "en": "back",
+        "zh": "背"
+      },
+      {
+        "en": "stomach",
+        "zh": "胃；腹部"
+      },
+      {
+        "en": "leg",
+        "zh": "腿"
+      },
+      {
+        "en": "knee",
+        "zh": "膝盖"
+      },
+      {
+        "en": "foot",
+        "zh": "脚"
+      },
+      {
+        "en": "skin",
+        "zh": "皮肤"
+      },
+      {
+        "en": "body",
+        "zh": "身体"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-26-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-26-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1300,32 +2917,102 @@
     "title": "花英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 花.",
-        "sentenceZh": "这是花的例子。"
+        "en": "flower",
+        "zh": "花"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "rose",
+        "zh": "玫瑰"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "lily",
+        "zh": "百合"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "tulip",
+        "zh": "郁金香"
+      },
+      {
+        "en": "sunflower",
+        "zh": "向日葵"
+      },
+      {
+        "en": "daisy",
+        "zh": "雏菊"
+      },
+      {
+        "en": "orchid",
+        "zh": "兰花"
+      },
+      {
+        "en": "lotus",
+        "zh": "荷花"
+      },
+      {
+        "en": "jasmine",
+        "zh": "茉莉"
+      },
+      {
+        "en": "lavender",
+        "zh": "薰衣草"
+      },
+      {
+        "en": "violet",
+        "zh": "紫罗兰"
+      },
+      {
+        "en": "carnation",
+        "zh": "康乃馨"
+      },
+      {
+        "en": "lily of the valley",
+        "zh": "铃兰"
+      },
+      {
+        "en": "chrysanthemum",
+        "zh": "菊花"
+      },
+      {
+        "en": "blossom",
+        "zh": "花朵；开花"
+      },
+      {
+        "en": "petal",
+        "zh": "花瓣"
+      },
+      {
+        "en": "stem",
+        "zh": "茎"
+      },
+      {
+        "en": "leaf",
+        "zh": "叶子"
+      },
+      {
+        "en": "seed",
+        "zh": "种子"
+      },
+      {
+        "en": "garden",
+        "zh": "花园"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-27-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-27-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1335,32 +3022,102 @@
     "title": "职业英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 职业.",
-        "sentenceZh": "这是职业的例子。"
+        "en": "doctor",
+        "zh": "医生"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "engineer",
+        "zh": "工程师"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "teacher",
+        "zh": "教师"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "nurse",
+        "zh": "护士"
+      },
+      {
+        "en": "farmer",
+        "zh": "农民"
+      },
+      {
+        "en": "driver",
+        "zh": "司机"
+      },
+      {
+        "en": "police officer",
+        "zh": "警察"
+      },
+      {
+        "en": "firefighter",
+        "zh": "消防员"
+      },
+      {
+        "en": "chef",
+        "zh": "厨师"
+      },
+      {
+        "en": "waiter",
+        "zh": "服务员"
+      },
+      {
+        "en": "pilot",
+        "zh": "飞行员"
+      },
+      {
+        "en": "artist",
+        "zh": "艺术家"
+      },
+      {
+        "en": "writer",
+        "zh": "作家"
+      },
+      {
+        "en": "scientist",
+        "zh": "科学家"
+      },
+      {
+        "en": "lawyer",
+        "zh": "律师"
+      },
+      {
+        "en": "manager",
+        "zh": "经理"
+      },
+      {
+        "en": "worker",
+        "zh": "工人"
+      },
+      {
+        "en": "singer",
+        "zh": "歌手"
+      },
+      {
+        "en": "actor",
+        "zh": "演员"
+      },
+      {
+        "en": "dentist",
+        "zh": "牙医"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-28-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-28-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   },
@@ -1370,32 +3127,102 @@
     "title": "家具英语单词大全",
     "words": [
       {
-        "en": "example",
-        "zh": "例子",
-        "ipa": "/ɪɡˈzæmpl/",
-        "sentenceEn": "This is an example for 家具.",
-        "sentenceZh": "这是家具的例子。"
+        "en": "sofa",
+        "zh": "沙发"
       },
       {
-        "en": "learn",
-        "zh": "学习",
-        "ipa": "/lɜːrn/",
-        "sentenceEn": "We love learning new words.",
-        "sentenceZh": "我们热爱学习新单词。"
+        "en": "table",
+        "zh": "桌子"
       },
       {
-        "en": "practice",
-        "zh": "练习",
-        "ipa": "/ˈpræktɪs/",
-        "sentenceEn": "Practice makes perfect.",
-        "sentenceZh": "熟能生巧。"
+        "en": "bed",
+        "zh": "床"
       },
       {
-        "en": "focus",
-        "zh": "专注",
-        "ipa": "/ˈfoʊkəs/",
-        "sentenceEn": "Stay completely focused now.",
-        "sentenceZh": "现在保持绝对专注。"
+        "en": "chair",
+        "zh": "椅子"
+      },
+      {
+        "en": "desk",
+        "zh": "书桌"
+      },
+      {
+        "en": "shelf",
+        "zh": "架子"
+      },
+      {
+        "en": "cabinet",
+        "zh": "柜子"
+      },
+      {
+        "en": "wardrobe",
+        "zh": "衣柜"
+      },
+      {
+        "en": "drawer",
+        "zh": "抽屉"
+      },
+      {
+        "en": "mirror",
+        "zh": "镜子"
+      },
+      {
+        "en": "lamp",
+        "zh": "台灯"
+      },
+      {
+        "en": "rug",
+        "zh": "地毯"
+      },
+      {
+        "en": "curtain",
+        "zh": "窗帘"
+      },
+      {
+        "en": "bookcase",
+        "zh": "书柜"
+      },
+      {
+        "en": "armchair",
+        "zh": "扶手椅"
+      },
+      {
+        "en": "bench",
+        "zh": "长凳"
+      },
+      {
+        "en": "stool",
+        "zh": "凳子"
+      },
+      {
+        "en": "dresser",
+        "zh": "梳妆台"
+      },
+      {
+        "en": "sideboard",
+        "zh": "餐边柜"
+      },
+      {
+        "en": "furniture",
+        "zh": "家具"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "course-premium-29-chapter-01",
+        "title": "主题词汇 1",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 10
+      },
+      {
+        "id": "course-premium-29-chapter-02",
+        "title": "主题词汇 2",
+        "description": "按主题成组学习高频词汇，反复听读并检查拼写。",
+        "order": 2,
+        "wordStart": 10,
+        "wordCount": 10
       }
     ]
   }

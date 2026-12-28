@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "practical-greetings",
+    "category": "实用口语",
+    "title": "日常问候与寒暄",
+    "words": [
+      {
+        "en": "hello",
+        "zh": "你好",
+        "sentenceEn": "Hello, nice to meet you.",
+        "sentenceZh": "你好，很高兴认识你。"
+      },
+      {
+        "en": "You can say, \"Hello, nice to meet you.\"",
+        "zh": "你可以这样说：“你好，很高兴认识你。”"
+      },
+      {
+        "en": "A simple way to say it is, \"Hello, nice to meet you.\"",
+        "zh": "一种简单的说法是：“你好，很高兴认识你。”"
+      },
+      {
+        "en": "morning",
+        "zh": "早晨",
+        "sentenceEn": "Good morning, everyone.",
+        "sentenceZh": "大家早上好。"
+      },
+      {
+        "en": "A simple way to say it is, \"Good morning, everyone.\"",
+        "zh": "一种简单的说法是：“大家早上好。”"
+      },
+      {
+        "en": "Try saying, \"Good morning, everyone.\"",
+        "zh": "试着说：“大家早上好。”"
+      },
+      {
+        "en": "afternoon",
+        "zh": "下午",
+        "sentenceEn": "I will call you this afternoon.",
+        "sentenceZh": "我今天下午会给你打电话。"
+      },
+      {
+        "en": "I would put it this way: I will call you this afternoon.",
+        "zh": "我会这样说：我今天下午会给你打电话。"
+      },
+      {
+        "en": "For my part, I will call you this afternoon.",
+        "zh": "就我而言，我今天下午会给你打电话。"
+      },
+      {
+        "en": "evening",
+        "zh": "傍晚；晚上",
+        "sentenceEn": "Good evening, welcome to our home.",
+        "sentenceZh": "晚上好，欢迎来到我们家。"
+      },
+      {
+        "en": "Let's read this expression: \"Good evening, welcome to our home.\"",
+        "zh": "我们来读一下这个表达：“晚上好，欢迎来到我们家。”"
+      },
+      {
+        "en": "You can say, \"Good evening, welcome to our home.\"",
+        "zh": "你可以这样说：“晚上好，欢迎来到我们家。”"
+      },
+      {
+        "en": "how are you",
+        "zh": "你好吗",
+        "sentenceEn": "How are you today?",
+        "sentenceZh": "你今天好吗？"
+      },
+      {
+        "en": "I have a question: \"How are you today?\"",
+        "zh": "我有个问题：“你今天好吗？”"
+      },
+      {
+        "en": "I would like to ask: \"How are you today?\"",
+        "zh": "我想问一下：“你今天好吗？”"
+      },
+      {
+        "en": "thanks",
+        "zh": "谢谢",
+        "sentenceEn": "Thanks, I am doing well.",
+        "sentenceZh": "谢谢，我很好。"
+      },
+      {
+        "en": "A simple way to say it is, \"Thanks, I am doing well.\"",
+        "zh": "一种简单的说法是：“谢谢，我很好。”"
+      },
+      {
+        "en": "Try saying, \"Thanks, I am doing well.\"",
+        "zh": "试着说：“谢谢，我很好。”"
+      },
+      {
+        "en": "nice to meet",
+        "zh": "很高兴认识",
+        "sentenceEn": "It is nice to meet you.",
+        "sentenceZh": "很高兴认识你。"
+      },
+      {
+        "en": "I think that it is nice to meet you.",
+        "zh": "我认为，很高兴认识你。"
+      },
+      {
+        "en": "Is it true that it is nice to meet you?",
+        "zh": "“很高兴认识你”这个说法是真的吗？"
+      },
+      {
+        "en": "goodbye",
+        "zh": "再见",
+        "sentenceEn": "Goodbye, and have a safe trip.",
+        "sentenceZh": "再见，祝你一路平安。"
+      },
+      {
+        "en": "Let's read this expression: \"Goodbye, and have a safe trip.\"",
+        "zh": "我们来读一下这个表达：“再见，祝你一路平安。”"
+      },
+      {
+        "en": "You can say, \"Goodbye, and have a safe trip.\"",
+        "zh": "你可以这样说：“再见，祝你一路平安。”"
+      },
+      {
+        "en": "reunion",
+        "zh": "重逢",
+        "sentenceEn": "What a pleasant surprise to see you again!",
+        "sentenceZh": "再次见到你真是个惊喜！"
+      },
+      {
+        "en": "You can say, \"What a pleasant surprise to see you again!\"",
+        "zh": "你可以这样说：“再次见到你真是个惊喜！”"
+      },
+      {
+        "en": "A simple way to say it is, \"What a pleasant surprise to see you again!\"",
+        "zh": "一种简单的说法是：“再次见到你真是个惊喜！”"
+      },
+      {
+        "en": "catch up",
+        "zh": "叙旧；了解近况",
+        "sentenceEn": "Let us meet for coffee and catch up.",
+        "sentenceZh": "我们约个时间喝咖啡叙叙旧吧。"
+      },
+      {
+        "en": "I suggest that we meet for coffee and catch up.",
+        "zh": "我建议：我们约个时间喝咖啡叙叙旧吧。"
+      },
+      {
+        "en": "Shall we meet for coffee and catch up?",
+        "zh": "这个建议如何：我们约个时间喝咖啡叙叙旧吧？"
+      },
+      {
+        "en": "how have you been",
+        "zh": "你最近怎么样",
+        "sentenceEn": "How have you been since we last met?",
+        "sentenceZh": "自从上次见面后你怎么样？"
+      },
+      {
+        "en": "Let me ask: \"How have you been since we last met?\"",
+        "zh": "让我问一下：“自从上次见面后你怎么样？”"
+      },
+      {
+        "en": "Please answer this question: \"How have you been since we last met?\"",
+        "zh": "请回答这个问题：“自从上次见面后你怎么样？”"
+      },
+      {
+        "en": "keep in touch",
+        "zh": "保持联系",
+        "sentenceEn": "It was good to see you; let us keep in touch.",
+        "sentenceZh": "见到你真好，我们保持联系吧。"
+      },
+      {
+        "en": "Let's read this expression: \"It was good to see you; let us keep in touch.\"",
+        "zh": "我们来读一下这个表达：“见到你真好，我们保持联系吧。”"
+      },
+      {
+        "en": "You can say, \"It was good to see you; let us keep in touch.\"",
+        "zh": "你可以这样说：“见到你真好，我们保持联系吧。”"
+      },
+      {
+        "en": "introduce",
+        "zh": "介绍",
+        "sentenceEn": "May I introduce my colleague, Anna?",
+        "sentenceZh": "我可以介绍一下我的同事安娜吗？"
+      },
+      {
+        "en": "I have a question: \"May I introduce my colleague, Anna?\"",
+        "zh": "我有个问题：“我可以介绍一下我的同事安娜吗？”"
+      },
+      {
+        "en": "I would like to ask: \"May I introduce my colleague, Anna?\"",
+        "zh": "我想问一下：“我可以介绍一下我的同事安娜吗？”"
+      },
+      {
+        "en": "pleasure",
+        "zh": "荣幸",
+        "sentenceEn": "It is a pleasure to meet you.",
+        "sentenceZh": "很高兴认识你。"
+      },
+      {
+        "en": "Is it true that it is a pleasure to meet you?",
+        "zh": "“很高兴认识你”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that it is a pleasure to meet you?",
+        "zh": "你同意“很高兴认识你”这个说法吗？"
+      },
+      {
+        "en": "take care",
+        "zh": "保重",
+        "sentenceEn": "Take care, and say hello to your family.",
+        "sentenceZh": "保重，代我向你的家人问好。"
+      },
+      {
+        "en": "Please take care, and say hello to your family.",
+        "zh": "请保重，代我向你的家人问好。"
+      },
+      {
+        "en": "It is important to take care, and say hello to your family.",
+        "zh": "重要的是要保重，代我向你的家人问好。"
+      },
+      {
+        "en": "see you soon",
+        "zh": "回头见",
+        "sentenceEn": "I have to go now; see you soon.",
+        "sentenceZh": "我现在得走了，回头见。"
+      },
+      {
+        "en": "For my part, I have to go now; see you soon.",
+        "zh": "就我而言，我现在得走了，回头见。"
+      },
+      {
+        "en": "To be clear, I have to go now; see you soon.",
+        "zh": "准确地说，我现在得走了，回头见。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-greetings-lesson-001",
+        "title": "见面问候",
+        "description": "用不同时间的问候语开始交谈。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-002",
+        "title": "一天中的问候",
+        "description": "在下午和晚上礼貌问候。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-003",
+        "title": "询问近况",
+        "description": "询问对方近况并回应。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-004",
+        "title": "介绍与告别",
+        "description": "介绍朋友并自然告别。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-005",
+        "title": "久别重逢",
+        "description": "与很久没见的朋友自然寒暄。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-006",
+        "title": "礼貌回应",
+        "description": "回应问候并表达关心。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-007",
+        "title": "介绍他人",
+        "description": "在社交场合介绍朋友。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-greetings-lesson-008",
+        "title": "结束对话",
+        "description": "自然结束交谈并约定下次见面。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-restaurant",
+    "category": "实用口语",
+    "title": "餐厅点餐",
+    "words": [
+      {
+        "en": "menu",
+        "zh": "菜单",
+        "sentenceEn": "Could we see the menu, please?",
+        "sentenceZh": "可以给我们看一下菜单吗？"
+      },
+      {
+        "en": "I have a question: \"Could we see the menu, please?\"",
+        "zh": "我有个问题：“可以给我们看一下菜单吗？”"
+      },
+      {
+        "en": "I would like to ask: \"Could we see the menu, please?\"",
+        "zh": "我想问一下：“可以给我们看一下菜单吗？”"
+      },
+      {
+        "en": "order",
+        "zh": "点餐；订单",
+        "sentenceEn": "We are ready to order now.",
+        "sentenceZh": "我们现在可以点餐了。"
+      },
+      {
+        "en": "Is it true that we are ready to order now?",
+        "zh": "“我们现在可以点餐了”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that we are ready to order now?",
+        "zh": "你同意“我们现在可以点餐了”这个说法吗？"
+      },
+      {
+        "en": "water",
+        "zh": "水",
+        "sentenceEn": "Could we have two glasses of water?",
+        "sentenceZh": "可以给我们两杯水吗？"
+      },
+      {
+        "en": "Let me ask: \"Could we have two glasses of water?\"",
+        "zh": "让我问一下：“可以给我们两杯水吗？”"
+      },
+      {
+        "en": "Please answer this question: \"Could we have two glasses of water?\"",
+        "zh": "请回答这个问题：“可以给我们两杯水吗？”"
+      },
+      {
+        "en": "bread",
+        "zh": "面包",
+        "sentenceEn": "The bread is fresh and warm.",
+        "sentenceZh": "面包新鲜又温热。"
+      },
+      {
+        "en": "It is clear that the bread is fresh and warm.",
+        "zh": "很明显，面包新鲜又温热。"
+      },
+      {
+        "en": "We can say that the bread is fresh and warm.",
+        "zh": "我们可以说，面包新鲜又温热。"
+      },
+      {
+        "en": "waiter",
+        "zh": "服务员",
+        "sentenceEn": "The waiter recommended the fish.",
+        "sentenceZh": "服务员推荐了鱼。"
+      },
+      {
+        "en": "We can say that the waiter recommended the fish.",
+        "zh": "我们可以说，服务员推荐了鱼。"
+      },
+      {
+        "en": "I believe that the waiter recommended the fish.",
+        "zh": "我相信，服务员推荐了鱼。"
+      },
+      {
+        "en": "ready",
+        "zh": "准备好的",
+        "sentenceEn": "Our table is ready now.",
+        "sentenceZh": "我们的餐桌准备好了。"
+      },
+      {
+        "en": "I believe that our table is ready now.",
+        "zh": "我相信，我们的餐桌准备好了。"
+      },
+      {
+        "en": "I think that our table is ready now.",
+        "zh": "我认为，我们的餐桌准备好了。"
+      },
+      {
+        "en": "bill",
+        "zh": "账单",
+        "sentenceEn": "Could we have the bill, please?",
+        "sentenceZh": "可以给我们账单吗？"
+      },
+      {
+        "en": "Let me ask: \"Could we have the bill, please?\"",
+        "zh": "让我问一下：“可以给我们账单吗？”"
+      },
+      {
+        "en": "Please answer this question: \"Could we have the bill, please?\"",
+        "zh": "请回答这个问题：“可以给我们账单吗？”"
+      },
+      {
+        "en": "card",
+        "zh": "卡",
+        "sentenceEn": "Can I pay by card?",
+        "sentenceZh": "我可以刷卡吗？"
+      },
+      {
+        "en": "Please answer this question: \"Can I pay by card?\"",
+        "zh": "请回答这个问题：“我可以刷卡吗？”"
+      },
+      {
+        "en": "I have a question: \"Can I pay by card?\"",
+        "zh": "我有个问题：“我可以刷卡吗？”"
+      },
+      {
+        "en": "reservation",
+        "zh": "预订",
+        "sentenceEn": "I would like to make a reservation for two.",
+        "sentenceZh": "我想预订两个人的座位。"
+      },
+      {
+        "en": "To be clear, I would like to make a reservation for two.",
+        "zh": "准确地说，我想预订两个人的座位。"
+      },
+      {
+        "en": "Let me put it this way: I would like to make a reservation for two.",
+        "zh": "让我这样说：我想预订两个人的座位。"
+      },
+      {
+        "en": "available",
+        "zh": "有空的",
+        "sentenceEn": "Are there any tables available at seven?",
+        "sentenceZh": "七点有空桌吗？"
+      },
+      {
+        "en": "I would like to ask: \"Are there any tables available at seven?\"",
+        "zh": "我想问一下：“七点有空桌吗？”"
+      },
+      {
+        "en": "Let me ask: \"Are there any tables available at seven?\"",
+        "zh": "让我问一下：“七点有空桌吗？”"
+      },
+      {
+        "en": "recommend",
+        "zh": "推荐",
+        "sentenceEn": "What dish would you recommend today?",
+        "sentenceZh": "您今天推荐哪道菜？"
+      },
+      {
+        "en": "Let me ask: \"What dish would you recommend today?\"",
+        "zh": "让我问一下：“您今天推荐哪道菜？”"
+      },
+      {
+        "en": "Please answer this question: \"What dish would you recommend today?\"",
+        "zh": "请回答这个问题：“您今天推荐哪道菜？”"
+      },
+      {
+        "en": "special",
+        "zh": "特色菜；特别的",
+        "sentenceEn": "The soup is today's special.",
+        "sentenceZh": "今天的特色菜是汤。"
+      },
+      {
+        "en": "I believe that the soup is today's special.",
+        "zh": "我相信，今天的特色菜是汤。"
+      },
+      {
+        "en": "I think that the soup is today's special.",
+        "zh": "我认为，今天的特色菜是汤。"
+      },
+      {
+        "en": "allergy",
+        "zh": "过敏",
+        "sentenceEn": "I have an allergy to nuts.",
+        "sentenceZh": "我对坚果过敏。"
+      },
+      {
+        "en": "To be clear, I have an allergy to nuts.",
+        "zh": "准确地说，我对坚果过敏。"
+      },
+      {
+        "en": "Let me put it this way: I have an allergy to nuts.",
+        "zh": "让我这样说：我对坚果过敏。"
+      },
+      {
+        "en": "without",
+        "zh": "没有；不含",
+        "sentenceEn": "Could I have the salad without cheese?",
+        "sentenceZh": "可以给我一份不加奶酪的沙拉吗？"
+      },
+      {
+        "en": "I would like to ask: \"Could I have the salad without cheese?\"",
+        "zh": "我想问一下：“可以给我一份不加奶酪的沙拉吗？”"
+      },
+      {
+        "en": "Let me ask: \"Could I have the salad without cheese?\"",
+        "zh": "让我问一下：“可以给我一份不加奶酪的沙拉吗？”"
+      },
+      {
+        "en": "split",
+        "zh": "分开；分摊",
+        "sentenceEn": "Could we split the bill, please?",
+        "sentenceZh": "我们可以分开付账吗？"
+      },
+      {
+        "en": "Let me ask: \"Could we split the bill, please?\"",
+        "zh": "让我问一下：“我们可以分开付账吗？”"
+      },
+      {
+        "en": "Please answer this question: \"Could we split the bill, please?\"",
+        "zh": "请回答这个问题：“我们可以分开付账吗？”"
+      },
+      {
+        "en": "card",
+        "zh": "卡",
+        "sentenceEn": "Can I pay by card here?",
+        "sentenceZh": "这里可以刷卡吗？"
+      },
+      {
+        "en": "Please answer this question: \"Can I pay by card here?\"",
+        "zh": "请回答这个问题：“这里可以刷卡吗？”"
+      },
+      {
+        "en": "I have a question: \"Can I pay by card here?\"",
+        "zh": "我有个问题：“这里可以刷卡吗？”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-restaurant-lesson-001",
+        "title": "入座点餐",
+        "description": "进入餐厅并开始点餐。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-002",
+        "title": "饮品与主食",
+        "description": "点饮料和主食。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-003",
+        "title": "服务员沟通",
+        "description": "与服务员确认菜品。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-004",
+        "title": "结账离开",
+        "description": "要求账单并付款。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-005",
+        "title": "预订座位",
+        "description": "电话预订餐厅座位。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-006",
+        "title": "询问推荐",
+        "description": "询问服务员推荐菜品。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-007",
+        "title": "饮食要求",
+        "description": "说明过敏和饮食限制。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-restaurant-lesson-008",
+        "title": "结账离开",
+        "description": "结账并询问能否刷卡。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-travel",
+    "category": "实用口语",
+    "title": "旅行出行",
+    "words": [
+      {
+        "en": "ticket",
+        "zh": "票",
+        "sentenceEn": "I bought a train ticket online.",
+        "sentenceZh": "我在网上买了一张火车票。"
+      },
+      {
+        "en": "To be clear, I bought a train ticket online.",
+        "zh": "准确地说，我在网上买了一张火车票。"
+      },
+      {
+        "en": "Let me put it this way: I bought a train ticket online.",
+        "zh": "让我这样说：我在网上买了一张火车票。"
+      },
+      {
+        "en": "passport",
+        "zh": "护照",
+        "sentenceEn": "Please keep your passport in a safe place.",
+        "sentenceZh": "请把护照放在安全的地方。"
+      },
+      {
+        "en": "It is important to keep your passport in a safe place.",
+        "zh": "重要的是要把护照放在安全的地方。"
+      },
+      {
+        "en": "Could you please keep your passport in a safe place?",
+        "zh": "你能把护照放在安全的地方吗？"
+      },
+      {
+        "en": "airport",
+        "zh": "机场",
+        "sentenceEn": "We arrived at the airport early.",
+        "sentenceZh": "我们提前到了机场。"
+      },
+      {
+        "en": "Do you agree that we arrived at the airport early?",
+        "zh": "你同意“我们提前到了机场”这个说法吗？"
+      },
+      {
+        "en": "It is clear that we arrived at the airport early.",
+        "zh": "很明显，我们提前到了机场。"
+      },
+      {
+        "en": "gate",
+        "zh": "登机口",
+        "sentenceEn": "The flight leaves from gate six.",
+        "sentenceZh": "航班从六号登机口出发。"
+      },
+      {
+        "en": "It is clear that the flight leaves from gate six.",
+        "zh": "很明显，航班从六号登机口出发。"
+      },
+      {
+        "en": "We can say that the flight leaves from gate six.",
+        "zh": "我们可以说，航班从六号登机口出发。"
+      },
+      {
+        "en": "hotel",
+        "zh": "酒店",
+        "sentenceEn": "Our hotel is near the station.",
+        "sentenceZh": "我们的酒店在车站附近。"
+      },
+      {
+        "en": "We can say that our hotel is near the station.",
+        "zh": "我们可以说，我们的酒店在车站附近。"
+      },
+      {
+        "en": "I believe that our hotel is near the station.",
+        "zh": "我相信，我们的酒店在车站附近。"
+      },
+      {
+        "en": "check in",
+        "zh": "办理入住",
+        "sentenceEn": "We would like to check in now.",
+        "sentenceZh": "我们现在想办理入住。"
+      },
+      {
+        "en": "I believe that we would like to check in now.",
+        "zh": "我相信，我们现在想办理入住。"
+      },
+      {
+        "en": "I think that we would like to check in now.",
+        "zh": "我认为，我们现在想办理入住。"
+      },
+      {
+        "en": "map",
+        "zh": "地图",
+        "sentenceEn": "Let us check the map first.",
+        "sentenceZh": "我们先看一下地图。"
+      },
+      {
+        "en": "Shall we check the map first?",
+        "zh": "这个建议如何：我们先看一下地图？"
+      },
+      {
+        "en": "I suggest that we check the map first.",
+        "zh": "我建议：我们先看一下地图。"
+      },
+      {
+        "en": "direction",
+        "zh": "方向",
+        "sentenceEn": "Could you tell me the direction to the museum?",
+        "sentenceZh": "你能告诉我博物馆的方向吗？"
+      },
+      {
+        "en": "Please answer this question: \"Could you tell me the direction to the museum?\"",
+        "zh": "请回答这个问题：“你能告诉我博物馆的方向吗？”"
+      },
+      {
+        "en": "I have a question: \"Could you tell me the direction to the museum?\"",
+        "zh": "我有个问题：“你能告诉我博物馆的方向吗？”"
+      },
+      {
+        "en": "boarding pass",
+        "zh": "登机牌",
+        "sentenceEn": "Please show your boarding pass at the gate.",
+        "sentenceZh": "请在登机口出示登机牌。"
+      },
+      {
+        "en": "Could you please show your boarding pass at the gate?",
+        "zh": "你能在登机口出示登机牌吗？"
+      },
+      {
+        "en": "It is important to show your boarding pass at the gate.",
+        "zh": "重要的是要在登机口出示登机牌。"
+      },
+      {
+        "en": "gate",
+        "zh": "登机口",
+        "sentenceEn": "Has the flight to Rome started boarding?",
+        "sentenceZh": "飞往罗马的航班开始登机了吗？"
+      },
+      {
+        "en": "I would like to ask: \"Has the flight to Rome started boarding?\"",
+        "zh": "我想问一下：“飞往罗马的航班开始登机了吗？”"
+      },
+      {
+        "en": "Let me ask: \"Has the flight to Rome started boarding?\"",
+        "zh": "让我问一下：“飞往罗马的航班开始登机了吗？”"
+      },
+      {
+        "en": "luggage",
+        "zh": "行李",
+        "sentenceEn": "How much luggage can I check in?",
+        "sentenceZh": "我可以托运多少行李？"
+      },
+      {
+        "en": "Let me ask: \"How much luggage can I check in?\"",
+        "zh": "让我问一下：“我可以托运多少行李？”"
+      },
+      {
+        "en": "Please answer this question: \"How much luggage can I check in?\"",
+        "zh": "请回答这个问题：“我可以托运多少行李？”"
+      },
+      {
+        "en": "overweight",
+        "zh": "超重的",
+        "sentenceEn": "My suitcase is overweight, so I need to repack.",
+        "sentenceZh": "我的箱子超重了，需要重新整理。"
+      },
+      {
+        "en": "I believe that my suitcase is overweight, so I need to repack.",
+        "zh": "我相信，我的箱子超重了，需要重新整理。"
+      },
+      {
+        "en": "I think that my suitcase is overweight, so I need to repack.",
+        "zh": "我认为，我的箱子超重了，需要重新整理。"
+      },
+      {
+        "en": "check in",
+        "zh": "办理入住",
+        "sentenceEn": "We would like to check in now.",
+        "sentenceZh": "我们现在想办理入住。"
+      },
+      {
+        "en": "I think that we would like to check in now.",
+        "zh": "我认为，我们现在想办理入住。"
+      },
+      {
+        "en": "Is it true that we would like to check in now?",
+        "zh": "“我们现在想办理入住”这个说法是真的吗？"
+      },
+      {
+        "en": "breakfast",
+        "zh": "早餐",
+        "sentenceEn": "Is breakfast included in the room price?",
+        "sentenceZh": "房价包含早餐吗？"
+      },
+      {
+        "en": "I would like to ask: \"Is breakfast included in the room price?\"",
+        "zh": "我想问一下：“房价包含早餐吗？”"
+      },
+      {
+        "en": "Let me ask: \"Is breakfast included in the room price?\"",
+        "zh": "让我问一下：“房价包含早餐吗？”"
+      },
+      {
+        "en": "lost",
+        "zh": "迷路的；丢失的",
+        "sentenceEn": "Excuse me, I think I am lost.",
+        "sentenceZh": "打扰一下，我想我迷路了。"
+      },
+      {
+        "en": "Try saying, \"Excuse me, I think I am lost.\"",
+        "zh": "试着说：“打扰一下，我想我迷路了。”"
+      },
+      {
+        "en": "Let's read this expression: \"Excuse me, I think I am lost.\"",
+        "zh": "我们来读一下这个表达：“打扰一下，我想我迷路了。”"
+      },
+      {
+        "en": "direction",
+        "zh": "方向",
+        "sentenceEn": "Could you tell me the direction to the station?",
+        "sentenceZh": "你能告诉我车站的方向吗？"
+      },
+      {
+        "en": "Please answer this question: \"Could you tell me the direction to the station?\"",
+        "zh": "请回答这个问题：“你能告诉我车站的方向吗？”"
+      },
+      {
+        "en": "I have a question: \"Could you tell me the direction to the station?\"",
+        "zh": "我有个问题：“你能告诉我车站的方向吗？”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-travel-lesson-001",
+        "title": "准备出行",
+        "description": "准备票和护照。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-002",
+        "title": "机场登机",
+        "description": "在机场寻找登机口。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-003",
+        "title": "酒店入住",
+        "description": "在酒店办理入住。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-004",
+        "title": "问路出行",
+        "description": "使用地图询问方向。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-005",
+        "title": "确认航班",
+        "description": "在机场确认航班和登机口。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-006",
+        "title": "行李托运",
+        "description": "办理行李托运并询问限额。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-007",
+        "title": "酒店入住",
+        "description": "在前台办理入住并询问早餐。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-travel-lesson-008",
+        "title": "旅途求助",
+        "description": "迷路或遇到问题时寻求帮助。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-shopping",
+    "category": "实用口语",
+    "title": "购物交流",
+    "words": [
+      {
+        "en": "price",
+        "zh": "价格",
+        "sentenceEn": "The price is on the label.",
+        "sentenceZh": "价格在标签上。"
+      },
+      {
+        "en": "I think that the price is on the label.",
+        "zh": "我认为，价格在标签上。"
+      },
+      {
+        "en": "Is it true that the price is on the label?",
+        "zh": "“价格在标签上”这个说法是真的吗？"
+      },
+      {
+        "en": "size",
+        "zh": "尺码",
+        "sentenceEn": "Do you have this in a larger size?",
+        "sentenceZh": "这个有大一点的尺码吗？"
+      },
+      {
+        "en": "I would like to ask: \"Do you have this in a larger size?\"",
+        "zh": "我想问一下：“这个有大一点的尺码吗？”"
+      },
+      {
+        "en": "Let me ask: \"Do you have this in a larger size?\"",
+        "zh": "让我问一下：“这个有大一点的尺码吗？”"
+      },
+      {
+        "en": "try on",
+        "zh": "试穿",
+        "sentenceEn": "May I try on this jacket?",
+        "sentenceZh": "我可以试穿这件夹克吗？"
+      },
+      {
+        "en": "Let me ask: \"May I try on this jacket?\"",
+        "zh": "让我问一下：“我可以试穿这件夹克吗？”"
+      },
+      {
+        "en": "Please answer this question: \"May I try on this jacket?\"",
+        "zh": "请回答这个问题：“我可以试穿这件夹克吗？”"
+      },
+      {
+        "en": "fit",
+        "zh": "合适",
+        "sentenceEn": "The shoes fit very well.",
+        "sentenceZh": "这双鞋很合脚。"
+      },
+      {
+        "en": "It is clear that the shoes fit very well.",
+        "zh": "很明显，这双鞋很合脚。"
+      },
+      {
+        "en": "We can say that the shoes fit very well.",
+        "zh": "我们可以说，这双鞋很合脚。"
+      },
+      {
+        "en": "discount",
+        "zh": "折扣",
+        "sentenceEn": "Is there a student discount?",
+        "sentenceZh": "有学生折扣吗？"
+      },
+      {
+        "en": "I have a question: \"Is there a student discount?\"",
+        "zh": "我有个问题：“有学生折扣吗？”"
+      },
+      {
+        "en": "I would like to ask: \"Is there a student discount?\"",
+        "zh": "我想问一下：“有学生折扣吗？”"
+      },
+      {
+        "en": "cash",
+        "zh": "现金",
+        "sentenceEn": "Do you accept cash?",
+        "sentenceZh": "你们收现金吗？"
+      },
+      {
+        "en": "I would like to ask: \"Do you accept cash?\"",
+        "zh": "我想问一下：“你们收现金吗？”"
+      },
+      {
+        "en": "Let me ask: \"Do you accept cash?\"",
+        "zh": "让我问一下：“你们收现金吗？”"
+      },
+      {
+        "en": "receipt",
+        "zh": "收据",
+        "sentenceEn": "Keep the receipt for returns.",
+        "sentenceZh": "保留收据以便退货。"
+      },
+      {
+        "en": "Please keep the receipt for returns.",
+        "zh": "请保留收据以便退货。"
+      },
+      {
+        "en": "It is important to keep the receipt for returns.",
+        "zh": "重要的是要保留收据以便退货。"
+      },
+      {
+        "en": "return",
+        "zh": "退货；归还",
+        "sentenceEn": "I would like to return this shirt.",
+        "sentenceZh": "我想退掉这件衬衫。"
+      },
+      {
+        "en": "For my part, I would like to return this shirt.",
+        "zh": "就我而言，我想退掉这件衬衫。"
+      },
+      {
+        "en": "To be clear, I would like to return this shirt.",
+        "zh": "准确地说，我想退掉这件衬衫。"
+      },
+      {
+        "en": "section",
+        "zh": "区域；部门",
+        "sentenceEn": "Which section has winter coats?",
+        "sentenceZh": "冬季外套在哪个区域？"
+      },
+      {
+        "en": "I have a question: \"Which section has winter coats?\"",
+        "zh": "我有个问题：“冬季外套在哪个区域？”"
+      },
+      {
+        "en": "I would like to ask: \"Which section has winter coats?\"",
+        "zh": "我想问一下：“冬季外套在哪个区域？”"
+      },
+      {
+        "en": "in stock",
+        "zh": "有现货",
+        "sentenceEn": "Do you have this size in stock?",
+        "sentenceZh": "这个尺码有现货吗？"
+      },
+      {
+        "en": "I would like to ask: \"Do you have this size in stock?\"",
+        "zh": "我想问一下：“这个尺码有现货吗？”"
+      },
+      {
+        "en": "Let me ask: \"Do you have this size in stock?\"",
+        "zh": "让我问一下：“这个尺码有现货吗？”"
+      },
+      {
+        "en": "quality",
+        "zh": "质量",
+        "sentenceEn": "This bag is more expensive but has better quality.",
+        "sentenceZh": "这个包更贵，但质量更好。"
+      },
+      {
+        "en": "We can say that this bag is more expensive but has better quality.",
+        "zh": "我们可以说，这个包更贵，但质量更好。"
+      },
+      {
+        "en": "I believe that this bag is more expensive but has better quality.",
+        "zh": "我相信，这个包更贵，但质量更好。"
+      },
+      {
+        "en": "style",
+        "zh": "款式",
+        "sentenceEn": "Do you have the same style in another color?",
+        "sentenceZh": "这款有别的颜色吗？"
+      },
+      {
+        "en": "Please answer this question: \"Do you have the same style in another color?\"",
+        "zh": "请回答这个问题：“这款有别的颜色吗？”"
+      },
+      {
+        "en": "I have a question: \"Do you have the same style in another color?\"",
+        "zh": "我有个问题：“这款有别的颜色吗？”"
+      },
+      {
+        "en": "return",
+        "zh": "退货；归还",
+        "sentenceEn": "I would like to return this shirt.",
+        "sentenceZh": "我想退掉这件衬衫。"
+      },
+      {
+        "en": "To be clear, I would like to return this shirt.",
+        "zh": "准确地说，我想退掉这件衬衫。"
+      },
+      {
+        "en": "Let me put it this way: I would like to return this shirt.",
+        "zh": "让我这样说：我想退掉这件衬衫。"
+      },
+      {
+        "en": "exchange",
+        "zh": "换货",
+        "sentenceEn": "Can I exchange it for a larger size?",
+        "sentenceZh": "我可以换大一号的吗？"
+      },
+      {
+        "en": "I would like to ask: \"Can I exchange it for a larger size?\"",
+        "zh": "我想问一下：“我可以换大一号的吗？”"
+      },
+      {
+        "en": "Let me ask: \"Can I exchange it for a larger size?\"",
+        "zh": "让我问一下：“我可以换大一号的吗？”"
+      },
+      {
+        "en": "discount",
+        "zh": "折扣",
+        "sentenceEn": "Is there a discount for students?",
+        "sentenceZh": "学生有折扣吗？"
+      },
+      {
+        "en": "Let me ask: \"Is there a discount for students?\"",
+        "zh": "让我问一下：“学生有折扣吗？”"
+      },
+      {
+        "en": "Please answer this question: \"Is there a discount for students?\"",
+        "zh": "请回答这个问题：“学生有折扣吗？”"
+      },
+      {
+        "en": "cash",
+        "zh": "现金",
+        "sentenceEn": "Do you accept cash or only cards?",
+        "sentenceZh": "你们收现金还是只收卡？"
+      },
+      {
+        "en": "Please answer this question: \"Do you accept cash or only cards?\"",
+        "zh": "请回答这个问题：“你们收现金还是只收卡？”"
+      },
+      {
+        "en": "I have a question: \"Do you accept cash or only cards?\"",
+        "zh": "我有个问题：“你们收现金还是只收卡？”"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-shopping-lesson-001",
+        "title": "询问价格",
+        "description": "询问商品价格和尺码。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-002",
+        "title": "试穿商品",
+        "description": "试穿服装并确认是否合适。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-003",
+        "title": "优惠与付款",
+        "description": "询问折扣和付款方式。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-004",
+        "title": "收据与退换",
+        "description": "保留收据并办理退换。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-005",
+        "title": "寻找商品",
+        "description": "询问商品位置和库存。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-006",
+        "title": "比较商品",
+        "description": "比较价格、质量和款式。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-007",
+        "title": "退换商品",
+        "description": "说明退货或换货原因。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-shopping-lesson-008",
+        "title": "付款方式",
+        "description": "询问折扣和付款方式。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-workplace",
+    "category": "实用口语",
+    "title": "职场沟通",
+    "words": [
+      {
+        "en": "meeting",
+        "zh": "会议",
+        "sentenceEn": "The meeting starts at nine.",
+        "sentenceZh": "会议九点开始。"
+      },
+      {
+        "en": "I think that the meeting starts at nine.",
+        "zh": "我认为，会议九点开始。"
+      },
+      {
+        "en": "Is it true that the meeting starts at nine?",
+        "zh": "“会议九点开始”这个说法是真的吗？"
+      },
+      {
+        "en": "agenda",
+        "zh": "议程",
+        "sentenceEn": "The agenda has three items.",
+        "sentenceZh": "议程有三项内容。"
+      },
+      {
+        "en": "Is it true that the agenda has three items?",
+        "zh": "“议程有三项内容”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that the agenda has three items?",
+        "zh": "你同意“议程有三项内容”这个说法吗？"
+      },
+      {
+        "en": "deadline",
+        "zh": "截止日期",
+        "sentenceEn": "The deadline is Friday afternoon.",
+        "sentenceZh": "截止日期是周五下午。"
+      },
+      {
+        "en": "Do you agree that the deadline is Friday afternoon?",
+        "zh": "你同意“截止日期是周五下午”这个说法吗？"
+      },
+      {
+        "en": "It is clear that the deadline is Friday afternoon.",
+        "zh": "很明显，截止日期是周五下午。"
+      },
+      {
+        "en": "task",
+        "zh": "任务",
+        "sentenceEn": "I finished my task before lunch.",
+        "sentenceZh": "我午饭前完成了任务。"
+      },
+      {
+        "en": "For my part, I finished my task before lunch.",
+        "zh": "就我而言，我午饭前完成了任务。"
+      },
+      {
+        "en": "To be clear, I finished my task before lunch.",
+        "zh": "准确地说，我午饭前完成了任务。"
+      },
+      {
+        "en": "report",
+        "zh": "报告",
+        "sentenceEn": "Please send the report before noon.",
+        "sentenceZh": "请在中午前发送报告。"
+      },
+      {
+        "en": "Could you please send the report before noon?",
+        "zh": "你能在中午前发送报告吗？"
+      },
+      {
+        "en": "It is important to send the report before noon.",
+        "zh": "重要的是要在中午前发送报告。"
+      },
+      {
+        "en": "manager",
+        "zh": "经理",
+        "sentenceEn": "The manager approved the plan.",
+        "sentenceZh": "经理批准了计划。"
+      },
+      {
+        "en": "I believe that the manager approved the plan.",
+        "zh": "我相信，经理批准了计划。"
+      },
+      {
+        "en": "I think that the manager approved the plan.",
+        "zh": "我认为，经理批准了计划。"
+      },
+      {
+        "en": "email",
+        "zh": "电子邮件",
+        "sentenceEn": "I sent the email this morning.",
+        "sentenceZh": "我今天早上发了邮件。"
+      },
+      {
+        "en": "I would put it this way: I sent the email this morning.",
+        "zh": "我会这样说：我今天早上发了邮件。"
+      },
+      {
+        "en": "For my part, I sent the email this morning.",
+        "zh": "就我而言，我今天早上发了邮件。"
+      },
+      {
+        "en": "reply",
+        "zh": "回复",
+        "sentenceEn": "Please reply by the end of the day.",
+        "sentenceZh": "请在今天结束前回复。"
+      },
+      {
+        "en": "It is important to reply by the end of the day.",
+        "zh": "重要的是要在今天结束前回复。"
+      },
+      {
+        "en": "Could you please reply by the end of the day?",
+        "zh": "你能在今天结束前回复吗？"
+      },
+      {
+        "en": "meeting",
+        "zh": "会议",
+        "sentenceEn": "Can we move the meeting to Thursday?",
+        "sentenceZh": "我们可以把会议改到周四吗？"
+      },
+      {
+        "en": "I have a question: \"Can we move the meeting to Thursday?\"",
+        "zh": "我有个问题：“我们可以把会议改到周四吗？”"
+      },
+      {
+        "en": "I would like to ask: \"Can we move the meeting to Thursday?\"",
+        "zh": "我想问一下：“我们可以把会议改到周四吗？”"
+      },
+      {
+        "en": "attend",
+        "zh": "参加",
+        "sentenceEn": "Who will attend the client call?",
+        "sentenceZh": "谁会参加客户电话会议？"
+      },
+      {
+        "en": "I would like to ask: \"Who will attend the client call?\"",
+        "zh": "我想问一下：“谁会参加客户电话会议？”"
+      },
+      {
+        "en": "Let me ask: \"Who will attend the client call?\"",
+        "zh": "让我问一下：“谁会参加客户电话会议？”"
+      },
+      {
+        "en": "update",
+        "zh": "更新；进展",
+        "sentenceEn": "Could you give us a quick update on the project?",
+        "sentenceZh": "你能简要汇报一下项目进展吗？"
+      },
+      {
+        "en": "Let me ask: \"Could you give us a quick update on the project?\"",
+        "zh": "让我问一下：“你能简要汇报一下项目进展吗？”"
+      },
+      {
+        "en": "Please answer this question: \"Could you give us a quick update on the project?\"",
+        "zh": "请回答这个问题：“你能简要汇报一下项目进展吗？”"
+      },
+      {
+        "en": "on track",
+        "zh": "进展顺利",
+        "sentenceEn": "The work is still on track for Friday.",
+        "sentenceZh": "工作仍按计划在周五前完成。"
+      },
+      {
+        "en": "I believe that the work is still on track for Friday.",
+        "zh": "我相信，工作仍按计划在周五前完成。"
+      },
+      {
+        "en": "I think that the work is still on track for Friday.",
+        "zh": "我认为，工作仍按计划在周五前完成。"
+      },
+      {
+        "en": "assist",
+        "zh": "协助",
+        "sentenceEn": "Could you assist me with the report?",
+        "sentenceZh": "你能帮我处理这份报告吗？"
+      },
+      {
+        "en": "I have a question: \"Could you assist me with the report?\"",
+        "zh": "我有个问题：“你能帮我处理这份报告吗？”"
+      },
+      {
+        "en": "I would like to ask: \"Could you assist me with the report?\"",
+        "zh": "我想问一下：“你能帮我处理这份报告吗？”"
+      },
+      {
+        "en": "share",
+        "zh": "分享",
+        "sentenceEn": "Please share the file with the team.",
+        "sentenceZh": "请把文件分享给团队。"
+      },
+      {
+        "en": "It is important to share the file with the team.",
+        "zh": "重要的是要把文件分享给团队。"
+      },
+      {
+        "en": "Could you please share the file with the team?",
+        "zh": "你能把文件分享给团队吗？"
+      },
+      {
+        "en": "feedback",
+        "zh": "反馈",
+        "sentenceEn": "I appreciate your feedback on the draft.",
+        "sentenceZh": "感谢你对草稿的反馈。"
+      },
+      {
+        "en": "I would put it this way: I appreciate your feedback on the draft.",
+        "zh": "我会这样说：感谢你对草稿的反馈。"
+      },
+      {
+        "en": "For my part, I appreciate your feedback on the draft.",
+        "zh": "就我而言，感谢你对草稿的反馈。"
+      },
+      {
+        "en": "improve",
+        "zh": "改进",
+        "sentenceEn": "We can improve the process by checking earlier.",
+        "sentenceZh": "我们可以通过更早检查来改进流程。"
+      },
+      {
+        "en": "It is clear that we can improve the process by checking earlier.",
+        "zh": "很明显，我们可以通过更早检查来改进流程。"
+      },
+      {
+        "en": "We can say that we can improve the process by checking earlier.",
+        "zh": "我们可以说，我们可以通过更早检查来改进流程。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-workplace-lesson-001",
+        "title": "会议安排",
+        "description": "确认会议时间和议程。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-002",
+        "title": "截止日期",
+        "description": "讨论任务和截止日期。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-003",
+        "title": "汇报工作",
+        "description": "向经理汇报进展。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-004",
+        "title": "邮件协作",
+        "description": "发送邮件并请求回复。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-005",
+        "title": "安排会议",
+        "description": "确认会议时间和参会人员。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-006",
+        "title": "汇报进度",
+        "description": "向同事汇报任务进度。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-007",
+        "title": "请求协作",
+        "description": "请求同事协助或提供资料。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-workplace-lesson-008",
+        "title": "反馈沟通",
+        "description": "提出建设性的工作反馈。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-health",
+    "category": "实用口语",
+    "title": "健康生活",
+    "words": [
+      {
+        "en": "exercise",
+        "zh": "运动",
+        "sentenceEn": "Regular exercise helps me sleep better.",
+        "sentenceZh": "规律运动让我睡得更好。"
+      },
+      {
+        "en": "I think that regular exercise helps me sleep better.",
+        "zh": "我认为，规律运动让我睡得更好。"
+      },
+      {
+        "en": "Is it true that regular exercise helps me sleep better?",
+        "zh": "“规律运动让我睡得更好”这个说法是真的吗？"
+      },
+      {
+        "en": "sleep",
+        "zh": "睡眠",
+        "sentenceEn": "I need at least seven hours of sleep.",
+        "sentenceZh": "我需要至少七小时睡眠。"
+      },
+      {
+        "en": "Let me put it this way: I need at least seven hours of sleep.",
+        "zh": "让我这样说：我需要至少七小时睡眠。"
+      },
+      {
+        "en": "I would put it this way: I need at least seven hours of sleep.",
+        "zh": "我会这样说：我需要至少七小时睡眠。"
+      },
+      {
+        "en": "healthy",
+        "zh": "健康的",
+        "sentenceEn": "A healthy diet includes fresh vegetables.",
+        "sentenceZh": "健康饮食包括新鲜蔬菜。"
+      },
+      {
+        "en": "Do you agree that a healthy diet includes fresh vegetables?",
+        "zh": "你同意“健康饮食包括新鲜蔬菜”这个说法吗？"
+      },
+      {
+        "en": "It is clear that a healthy diet includes fresh vegetables.",
+        "zh": "很明显，健康饮食包括新鲜蔬菜。"
+      },
+      {
+        "en": "diet",
+        "zh": "饮食",
+        "sentenceEn": "My diet has more fruit now.",
+        "sentenceZh": "我现在的饮食有更多水果。"
+      },
+      {
+        "en": "It is clear that my diet has more fruit now.",
+        "zh": "很明显，我现在的饮食有更多水果。"
+      },
+      {
+        "en": "We can say that my diet has more fruit now.",
+        "zh": "我们可以说，我现在的饮食有更多水果。"
+      },
+      {
+        "en": "doctor",
+        "zh": "医生",
+        "sentenceEn": "I have an appointment with the doctor.",
+        "sentenceZh": "我预约了医生。"
+      },
+      {
+        "en": "To be clear, I have an appointment with the doctor.",
+        "zh": "准确地说，我预约了医生。"
+      },
+      {
+        "en": "Let me put it this way: I have an appointment with the doctor.",
+        "zh": "让我这样说：我预约了医生。"
+      },
+      {
+        "en": "fever",
+        "zh": "发烧",
+        "sentenceEn": "The child has a slight fever.",
+        "sentenceZh": "这个孩子有点发烧。"
+      },
+      {
+        "en": "I believe that the child has a slight fever.",
+        "zh": "我相信，这个孩子有点发烧。"
+      },
+      {
+        "en": "I think that the child has a slight fever.",
+        "zh": "我认为，这个孩子有点发烧。"
+      },
+      {
+        "en": "medicine",
+        "zh": "药",
+        "sentenceEn": "Take the medicine after a meal.",
+        "sentenceZh": "饭后服药。"
+      },
+      {
+        "en": "Please take the medicine after a meal.",
+        "zh": "请饭后服药。"
+      },
+      {
+        "en": "It is important to take the medicine after a meal.",
+        "zh": "重要的是要饭后服药。"
+      },
+      {
+        "en": "rest",
+        "zh": "休息",
+        "sentenceEn": "You should rest for a few days.",
+        "sentenceZh": "你应该休息几天。"
+      },
+      {
+        "en": "To be clear, you should rest for a few days.",
+        "zh": "准确地说，你应该休息几天。"
+      },
+      {
+        "en": "I think that you should rest for a few days.",
+        "zh": "我认为，你应该休息几天。"
+      },
+      {
+        "en": "symptom",
+        "zh": "症状",
+        "sentenceEn": "My main symptom is a sore throat.",
+        "sentenceZh": "我的主要症状是喉咙痛。"
+      },
+      {
+        "en": "Do you agree that my main symptom is a sore throat?",
+        "zh": "你同意“我的主要症状是喉咙痛”这个说法吗？"
+      },
+      {
+        "en": "It is clear that my main symptom is a sore throat.",
+        "zh": "很明显，我的主要症状是喉咙痛。"
+      },
+      {
+        "en": "since",
+        "zh": "自从",
+        "sentenceEn": "I have had a headache since yesterday.",
+        "sentenceZh": "我从昨天开始头痛。"
+      },
+      {
+        "en": "Let me put it this way: I have had a headache since yesterday.",
+        "zh": "让我这样说：我从昨天开始头痛。"
+      },
+      {
+        "en": "I would put it this way: I have had a headache since yesterday.",
+        "zh": "我会这样说：我从昨天开始头痛。"
+      },
+      {
+        "en": "appointment",
+        "zh": "预约",
+        "sentenceEn": "I need an appointment with the doctor.",
+        "sentenceZh": "我需要预约医生。"
+      },
+      {
+        "en": "I would put it this way: I need an appointment with the doctor.",
+        "zh": "我会这样说：我需要预约医生。"
+      },
+      {
+        "en": "For my part, I need an appointment with the doctor.",
+        "zh": "就我而言，我需要预约医生。"
+      },
+      {
+        "en": "available",
+        "zh": "有空的",
+        "sentenceEn": "Is the doctor available tomorrow morning?",
+        "sentenceZh": "医生明天上午有空吗？"
+      },
+      {
+        "en": "Please answer this question: \"Is the doctor available tomorrow morning?\"",
+        "zh": "请回答这个问题：“医生明天上午有空吗？”"
+      },
+      {
+        "en": "I have a question: \"Is the doctor available tomorrow morning?\"",
+        "zh": "我有个问题：“医生明天上午有空吗？”"
+      },
+      {
+        "en": "advice",
+        "zh": "建议",
+        "sentenceEn": "The doctor gave me advice about sleep.",
+        "sentenceZh": "医生给了我关于睡眠的建议。"
+      },
+      {
+        "en": "I think that the doctor gave me advice about sleep.",
+        "zh": "我认为，医生给了我关于睡眠的建议。"
+      },
+      {
+        "en": "Is it true that the doctor gave me advice about sleep?",
+        "zh": "“医生给了我关于睡眠的建议”这个说法是真的吗？"
+      },
+      {
+        "en": "avoid",
+        "zh": "避免",
+        "sentenceEn": "Avoid heavy meals before bedtime.",
+        "sentenceZh": "睡前避免吃太多。"
+      },
+      {
+        "en": "It is important to avoid heavy meals before bedtime.",
+        "zh": "重要的是要睡前避免吃太多。"
+      },
+      {
+        "en": "Please avoid heavy meals before bedtime.",
+        "zh": "请睡前避免吃太多。"
+      },
+      {
+        "en": "recover",
+        "zh": "康复",
+        "sentenceEn": "It may take a week to recover fully.",
+        "sentenceZh": "完全康复可能需要一周。"
+      },
+      {
+        "en": "Do you agree that it may take a week to recover fully?",
+        "zh": "你同意“完全康复可能需要一周”这个说法吗？"
+      },
+      {
+        "en": "It is clear that it may take a week to recover fully.",
+        "zh": "很明显，完全康复可能需要一周。"
+      },
+      {
+        "en": "gentle",
+        "zh": "温和的；轻柔的",
+        "sentenceEn": "Start with gentle exercise after recovery.",
+        "sentenceZh": "康复后从温和的运动开始。"
+      },
+      {
+        "en": "It is important to start with gentle exercise after recovery.",
+        "zh": "重要的是要康复后从温和的运动开始。"
+      },
+      {
+        "en": "Please start with gentle exercise after recovery.",
+        "zh": "请康复后从温和的运动开始。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-health-lesson-001",
+        "title": "健康习惯",
+        "description": "谈论运动和睡眠。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-002",
+        "title": "健康饮食",
+        "description": "谈论饮食和健康。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-003",
+        "title": "身体不适",
+        "description": "向医生说明症状。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-004",
+        "title": "用药休息",
+        "description": "按说明服药并休息。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-005",
+        "title": "描述症状",
+        "description": "向医生说明身体不适。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-006",
+        "title": "预约就诊",
+        "description": "预约医生并确认时间。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-007",
+        "title": "健康建议",
+        "description": "理解并复述健康建议。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-health-lesson-008",
+        "title": "康复计划",
+        "description": "说明康复期间的生活方式。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-emotions",
+    "category": "实用口语",
+    "title": "情绪表达",
+    "words": [
+      {
+        "en": "excited",
+        "zh": "兴奋的",
+        "sentenceEn": "I am excited about the trip.",
+        "sentenceZh": "我对这次旅行很兴奋。"
+      },
+      {
+        "en": "To be clear, I am excited about the trip.",
+        "zh": "准确地说，我对这次旅行很兴奋。"
+      },
+      {
+        "en": "Let me put it this way: I am excited about the trip.",
+        "zh": "让我这样说：我对这次旅行很兴奋。"
+      },
+      {
+        "en": "happy",
+        "zh": "快乐的",
+        "sentenceEn": "She felt happy after the good news.",
+        "sentenceZh": "听到好消息后她很快乐。"
+      },
+      {
+        "en": "Is it true that she felt happy after the good news?",
+        "zh": "“听到好消息后她很快乐”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that she felt happy after the good news?",
+        "zh": "你同意“听到好消息后她很快乐”这个说法吗？"
+      },
+      {
+        "en": "worried",
+        "zh": "担心的",
+        "sentenceEn": "I am worried about the result.",
+        "sentenceZh": "我担心结果。"
+      },
+      {
+        "en": "I would put it this way: I am worried about the result.",
+        "zh": "我会这样说：我担心结果。"
+      },
+      {
+        "en": "For my part, I am worried about the result.",
+        "zh": "就我而言，我担心结果。"
+      },
+      {
+        "en": "nervous",
+        "zh": "紧张的",
+        "sentenceEn": "He felt nervous before the interview.",
+        "sentenceZh": "面试前他感到紧张。"
+      },
+      {
+        "en": "It is clear that he felt nervous before the interview.",
+        "zh": "很明显，面试前他感到紧张。"
+      },
+      {
+        "en": "We can say that he felt nervous before the interview.",
+        "zh": "我们可以说，面试前他感到紧张。"
+      },
+      {
+        "en": "relaxed",
+        "zh": "放松的",
+        "sentenceEn": "I feel relaxed after a walk.",
+        "sentenceZh": "散步后我感到放松。"
+      },
+      {
+        "en": "To be clear, I feel relaxed after a walk.",
+        "zh": "准确地说，散步后我感到放松。"
+      },
+      {
+        "en": "Let me put it this way: I feel relaxed after a walk.",
+        "zh": "让我这样说：散步后我感到放松。"
+      },
+      {
+        "en": "calm",
+        "zh": "平静的",
+        "sentenceEn": "Try to stay calm and breathe slowly.",
+        "sentenceZh": "试着保持平静，慢慢呼吸。"
+      },
+      {
+        "en": "It is important to try to stay calm and breathe slowly.",
+        "zh": "重要的是要试着保持平静，慢慢呼吸。"
+      },
+      {
+        "en": "Please try to stay calm and breathe slowly.",
+        "zh": "请试着保持平静，慢慢呼吸。"
+      },
+      {
+        "en": "tired",
+        "zh": "疲惫的",
+        "sentenceEn": "I am too tired to go out tonight.",
+        "sentenceZh": "我太累了，今晚不想出去。"
+      },
+      {
+        "en": "I would put it this way: I am too tired to go out tonight.",
+        "zh": "我会这样说：我太累了，今晚不想出去。"
+      },
+      {
+        "en": "For my part, I am too tired to go out tonight.",
+        "zh": "就我而言，我太累了，今晚不想出去。"
+      },
+      {
+        "en": "stress",
+        "zh": "压力",
+        "sentenceEn": "Too much stress can affect sleep.",
+        "sentenceZh": "压力过大会影响睡眠。"
+      },
+      {
+        "en": "Is it true that too much stress can affect sleep?",
+        "zh": "“压力过大会影响睡眠”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that too much stress can affect sleep?",
+        "zh": "你同意“压力过大会影响睡眠”这个说法吗？"
+      },
+      {
+        "en": "thrilled",
+        "zh": "非常兴奋的",
+        "sentenceEn": "I am thrilled to hear the good news.",
+        "sentenceZh": "听到这个好消息我非常兴奋。"
+      },
+      {
+        "en": "To be clear, I am thrilled to hear the good news.",
+        "zh": "准确地说，听到这个好消息我非常兴奋。"
+      },
+      {
+        "en": "Let me put it this way: I am thrilled to hear the good news.",
+        "zh": "让我这样说：听到这个好消息我非常兴奋。"
+      },
+      {
+        "en": "proud",
+        "zh": "自豪的",
+        "sentenceEn": "She felt proud of what the team had achieved.",
+        "sentenceZh": "她为团队取得的成果感到自豪。"
+      },
+      {
+        "en": "It is clear that she felt proud of what the team had achieved.",
+        "zh": "很明显，她为团队取得的成果感到自豪。"
+      },
+      {
+        "en": "We can say that she felt proud of what the team had achieved.",
+        "zh": "我们可以说，她为团队取得的成果感到自豪。"
+      },
+      {
+        "en": "anxious",
+        "zh": "焦虑的",
+        "sentenceEn": "I feel anxious about the interview.",
+        "sentenceZh": "我对面试感到焦虑。"
+      },
+      {
+        "en": "I would put it this way: I feel anxious about the interview.",
+        "zh": "我会这样说：我对面试感到焦虑。"
+      },
+      {
+        "en": "For my part, I feel anxious about the interview.",
+        "zh": "就我而言，我对面试感到焦虑。"
+      },
+      {
+        "en": "calm down",
+        "zh": "冷静下来",
+        "sentenceEn": "Take a breath and try to calm down.",
+        "sentenceZh": "深呼吸，试着冷静下来。"
+      },
+      {
+        "en": "It is important to take a breath and try to calm down.",
+        "zh": "重要的是要深呼吸，试着冷静下来。"
+      },
+      {
+        "en": "Please take a breath and try to calm down.",
+        "zh": "请深呼吸，试着冷静下来。"
+      },
+      {
+        "en": "disappointed",
+        "zh": "失望的",
+        "sentenceEn": "We were disappointed by the sudden change.",
+        "sentenceZh": "我们对突然的变化感到失望。"
+      },
+      {
+        "en": "I think that we were disappointed by the sudden change.",
+        "zh": "我认为，我们对突然的变化感到失望。"
+      },
+      {
+        "en": "Is it true that we were disappointed by the sudden change?",
+        "zh": "“我们对突然的变化感到失望”这个说法是真的吗？"
+      },
+      {
+        "en": "expectation",
+        "zh": "期望",
+        "sentenceEn": "The result did not meet our expectation.",
+        "sentenceZh": "结果没有达到我们的期望。"
+      },
+      {
+        "en": "Is it true that the result did not meet our expectation?",
+        "zh": "“结果没有达到我们的期望”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that the result did not meet our expectation?",
+        "zh": "你同意“结果没有达到我们的期望”这个说法吗？"
+      },
+      {
+        "en": "comfort",
+        "zh": "安慰",
+        "sentenceEn": "A few kind words can comfort a worried friend.",
+        "sentenceZh": "几句暖心的话能安慰忧虑的朋友。"
+      },
+      {
+        "en": "Do you agree that a few kind words can comfort a worried friend?",
+        "zh": "你同意“几句暖心的话能安慰忧虑的朋友”这个说法吗？"
+      },
+      {
+        "en": "It is clear that a few kind words can comfort a worried friend.",
+        "zh": "很明显，几句暖心的话能安慰忧虑的朋友。"
+      },
+      {
+        "en": "support",
+        "zh": "支持",
+        "sentenceEn": "I am here to support you through this.",
+        "sentenceZh": "我会在这里支持你度过难关。"
+      },
+      {
+        "en": "For my part, I am here to support you through this.",
+        "zh": "就我而言，我会在这里支持你度过难关。"
+      },
+      {
+        "en": "To be clear, I am here to support you through this.",
+        "zh": "准确地说，我会在这里支持你度过难关。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-emotions-lesson-001",
+        "title": "开心与兴奋",
+        "description": "表达高兴和兴奋。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-002",
+        "title": "担心与紧张",
+        "description": "表达担忧和紧张。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-003",
+        "title": "放松与平静",
+        "description": "描述放松和平静的状态。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-004",
+        "title": "疲惫与压力",
+        "description": "表达疲惫和压力。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-005",
+        "title": "表达开心",
+        "description": "表达兴奋和高兴的情绪。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-006",
+        "title": "表达担忧",
+        "description": "说明担心和紧张的原因。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-007",
+        "title": "表达失望",
+        "description": "说明失望并寻找解决办法。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-emotions-lesson-008",
+        "title": "安慰他人",
+        "description": "安慰朋友并表达支持。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-school",
+    "category": "实用口语",
+    "title": "校园学习",
+    "words": [
+      {
+        "en": "lesson",
+        "zh": "课程",
+        "sentenceEn": "Today's lesson is about daily routines.",
+        "sentenceZh": "今天的课讲日常作息。"
+      },
+      {
+        "en": "I think that today's lesson is about daily routines.",
+        "zh": "我认为，今天的课讲日常作息。"
+      },
+      {
+        "en": "Is it true that today's lesson is about daily routines?",
+        "zh": "“今天的课讲日常作息”这个说法是真的吗？"
+      },
+      {
+        "en": "homework",
+        "zh": "家庭作业",
+        "sentenceEn": "I finish my homework before dinner.",
+        "sentenceZh": "我在晚饭前完成作业。"
+      },
+      {
+        "en": "Let me put it this way: I finish my homework before dinner.",
+        "zh": "让我这样说：我在晚饭前完成作业。"
+      },
+      {
+        "en": "I would put it this way: I finish my homework before dinner.",
+        "zh": "我会这样说：我在晚饭前完成作业。"
+      },
+      {
+        "en": "question",
+        "zh": "问题",
+        "sentenceEn": "I have a question about the text.",
+        "sentenceZh": "我对课文有一个问题。"
+      },
+      {
+        "en": "I would put it this way: I have a question about the text.",
+        "zh": "我会这样说：我对课文有一个问题。"
+      },
+      {
+        "en": "For my part, I have a question about the text.",
+        "zh": "就我而言，我对课文有一个问题。"
+      },
+      {
+        "en": "answer",
+        "zh": "回答",
+        "sentenceEn": "Please answer in a complete sentence.",
+        "sentenceZh": "请用完整句子回答。"
+      },
+      {
+        "en": "It is important to answer in a complete sentence.",
+        "zh": "重要的是要用完整句子回答。"
+      },
+      {
+        "en": "Could you please answer in a complete sentence?",
+        "zh": "你能用完整句子回答吗？"
+      },
+      {
+        "en": "teacher",
+        "zh": "教师",
+        "sentenceEn": "Our teacher explains every step clearly.",
+        "sentenceZh": "我们的老师把每一步都讲得很清楚。"
+      },
+      {
+        "en": "We can say that our teacher explains every step clearly.",
+        "zh": "我们可以说，我们的老师把每一步都讲得很清楚。"
+      },
+      {
+        "en": "I believe that our teacher explains every step clearly.",
+        "zh": "我相信，我们的老师把每一步都讲得很清楚。"
+      },
+      {
+        "en": "classroom",
+        "zh": "教室",
+        "sentenceEn": "The classroom is bright and quiet.",
+        "sentenceZh": "教室明亮又安静。"
+      },
+      {
+        "en": "I believe that the classroom is bright and quiet.",
+        "zh": "我相信，教室明亮又安静。"
+      },
+      {
+        "en": "I think that the classroom is bright and quiet.",
+        "zh": "我认为，教室明亮又安静。"
+      },
+      {
+        "en": "exam",
+        "zh": "考试",
+        "sentenceEn": "The exam covers six units.",
+        "sentenceZh": "考试涵盖六个单元。"
+      },
+      {
+        "en": "I think that the exam covers six units.",
+        "zh": "我认为，考试涵盖六个单元。"
+      },
+      {
+        "en": "Is it true that the exam covers six units?",
+        "zh": "“考试涵盖六个单元”这个说法是真的吗？"
+      },
+      {
+        "en": "review",
+        "zh": "复习",
+        "sentenceEn": "We review the key points together.",
+        "sentenceZh": "我们一起复习重点。"
+      },
+      {
+        "en": "Is it true that we review the key points together?",
+        "zh": "“我们一起复习重点”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that we review the key points together?",
+        "zh": "你同意“我们一起复习重点”这个说法吗？"
+      },
+      {
+        "en": "question",
+        "zh": "问题",
+        "sentenceEn": "I have a question about the second part.",
+        "sentenceZh": "我对第二部分有一个问题。"
+      },
+      {
+        "en": "To be clear, I have a question about the second part.",
+        "zh": "准确地说，我对第二部分有一个问题。"
+      },
+      {
+        "en": "Let me put it this way: I have a question about the second part.",
+        "zh": "让我这样说：我对第二部分有一个问题。"
+      },
+      {
+        "en": "explain",
+        "zh": "解释",
+        "sentenceEn": "Could you explain that example again?",
+        "sentenceZh": "你能再解释一下那个例子吗？"
+      },
+      {
+        "en": "I would like to ask: \"Could you explain that example again?\"",
+        "zh": "我想问一下：“你能再解释一下那个例子吗？”"
+      },
+      {
+        "en": "Let me ask: \"Could you explain that example again?\"",
+        "zh": "让我问一下：“你能再解释一下那个例子吗？”"
+      },
+      {
+        "en": "task",
+        "zh": "任务",
+        "sentenceEn": "Each member is responsible for one task.",
+        "sentenceZh": "每个成员负责一项任务。"
+      },
+      {
+        "en": "We can say that each member is responsible for one task.",
+        "zh": "我们可以说，每个成员负责一项任务。"
+      },
+      {
+        "en": "I believe that each member is responsible for one task.",
+        "zh": "我相信，每个成员负责一项任务。"
+      },
+      {
+        "en": "deadline",
+        "zh": "截止日期",
+        "sentenceEn": "Let us finish the draft before the deadline.",
+        "sentenceZh": "我们在截止日期前完成草稿吧。"
+      },
+      {
+        "en": "I suggest that we finish the draft before the deadline.",
+        "zh": "我建议：我们在截止日期前完成草稿吧。"
+      },
+      {
+        "en": "Shall we finish the draft before the deadline?",
+        "zh": "这个建议如何：我们在截止日期前完成草稿吧？"
+      },
+      {
+        "en": "borrow",
+        "zh": "借阅",
+        "sentenceEn": "I borrowed two books for the essay.",
+        "sentenceZh": "我为论文借了两本书。"
+      },
+      {
+        "en": "To be clear, I borrowed two books for the essay.",
+        "zh": "准确地说，我为论文借了两本书。"
+      },
+      {
+        "en": "Let me put it this way: I borrowed two books for the essay.",
+        "zh": "让我这样说：我为论文借了两本书。"
+      },
+      {
+        "en": "quiet",
+        "zh": "安静的",
+        "sentenceEn": "The study room is quiet in the morning.",
+        "sentenceZh": "自习室早上很安静。"
+      },
+      {
+        "en": "Is it true that the study room is quiet in the morning?",
+        "zh": "“自习室早上很安静”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that the study room is quiet in the morning?",
+        "zh": "你同意“自习室早上很安静”这个说法吗？"
+      },
+      {
+        "en": "revise",
+        "zh": "复习",
+        "sentenceEn": "We revise the key points together before the test.",
+        "sentenceZh": "考试前我们一起复习重点。"
+      },
+      {
+        "en": "Do you agree that we revise the key points together before the test?",
+        "zh": "你同意“考试前我们一起复习重点”这个说法吗？"
+      },
+      {
+        "en": "It is clear that we revise the key points together before the test.",
+        "zh": "很明显，考试前我们一起复习重点。"
+      },
+      {
+        "en": "focus",
+        "zh": "专注",
+        "sentenceEn": "Short breaks can help you focus longer.",
+        "sentenceZh": "短暂休息能帮助你更长时间保持专注。"
+      },
+      {
+        "en": "It is clear that short breaks can help you focus longer.",
+        "zh": "很明显，短暂休息能帮助你更长时间保持专注。"
+      },
+      {
+        "en": "We can say that short breaks can help you focus longer.",
+        "zh": "我们可以说，短暂休息能帮助你更长时间保持专注。"
+      },
+      {
+        "en": "club",
+        "zh": "社团",
+        "sentenceEn": "The photography club meets every Wednesday.",
+        "sentenceZh": "摄影社团每周三活动。"
+      },
+      {
+        "en": "We can say that the photography club meets every Wednesday.",
+        "zh": "我们可以说，摄影社团每周三活动。"
+      },
+      {
+        "en": "I believe that the photography club meets every Wednesday.",
+        "zh": "我相信，摄影社团每周三活动。"
+      },
+      {
+        "en": "sign up",
+        "zh": "报名",
+        "sentenceEn": "You can sign up for the trip online.",
+        "sentenceZh": "你可以在网上报名参加这次旅行。"
+      },
+      {
+        "en": "It is clear that you can sign up for the trip online.",
+        "zh": "很明显，你可以在网上报名参加这次旅行。"
+      },
+      {
+        "en": "In practice, you can sign up for the trip online.",
+        "zh": "在实际中，你可以在网上报名参加这次旅行。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-school-lesson-001",
+        "title": "课堂学习",
+        "description": "讨论课程和作业。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-002",
+        "title": "提问与回答",
+        "description": "在课堂上提问和回答。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-003",
+        "title": "老师与教室",
+        "description": "描述课堂环境。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-004",
+        "title": "考试复习",
+        "description": "准备考试并复习重点。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-005",
+        "title": "课堂提问",
+        "description": "在课堂上礼貌提问。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-006",
+        "title": "小组作业",
+        "description": "分工完成小组项目。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-007",
+        "title": "图书馆学习",
+        "description": "在图书馆查找资料和自习。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-008",
+        "title": "考试复习",
+        "description": "制定复习计划并保持专注。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-school-lesson-009",
+        "title": "校园活动",
+        "description": "询问并参加校园活动。",
+        "order": 9,
+        "wordStart": 48,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-technology",
+    "category": "实用口语",
+    "title": "科技生活",
+    "words": [
+      {
+        "en": "device",
+        "zh": "设备",
+        "sentenceEn": "Please turn off the device before restarting it.",
+        "sentenceZh": "重启前请先关闭设备。"
+      },
+      {
+        "en": "Could you please turn off the device before restarting it?",
+        "zh": "你能重启前请先关闭设备吗？"
+      },
+      {
+        "en": "It is important to turn off the device before restarting it.",
+        "zh": "重要的是要重启前请先关闭设备。"
+      },
+      {
+        "en": "screen",
+        "zh": "屏幕",
+        "sentenceEn": "The screen is too bright at night.",
+        "sentenceZh": "晚上屏幕太亮了。"
+      },
+      {
+        "en": "Is it true that the screen is too bright at night?",
+        "zh": "“晚上屏幕太亮了”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that the screen is too bright at night?",
+        "zh": "你同意“晚上屏幕太亮了”这个说法吗？"
+      },
+      {
+        "en": "password",
+        "zh": "密码",
+        "sentenceEn": "Use a strong password for every account.",
+        "sentenceZh": "每个账户都使用强密码。"
+      },
+      {
+        "en": "Please use a strong password for every account.",
+        "zh": "请每个账户都使用强密码。"
+      },
+      {
+        "en": "It is important to use a strong password for every account.",
+        "zh": "重要的是要每个账户都使用强密码。"
+      },
+      {
+        "en": "account",
+        "zh": "账户",
+        "sentenceEn": "I cannot sign in to my account.",
+        "sentenceZh": "我无法登录账户。"
+      },
+      {
+        "en": "For my part, I cannot sign in to my account.",
+        "zh": "就我而言，我无法登录账户。"
+      },
+      {
+        "en": "To be clear, I cannot sign in to my account.",
+        "zh": "准确地说，我无法登录账户。"
+      },
+      {
+        "en": "online",
+        "zh": "在线的",
+        "sentenceEn": "The course is available online for free.",
+        "sentenceZh": "这门课程可以免费在线学习。"
+      },
+      {
+        "en": "We can say that the course is available online for free.",
+        "zh": "我们可以说，这门课程可以免费在线学习。"
+      },
+      {
+        "en": "I believe that the course is available online for free.",
+        "zh": "我相信，这门课程可以免费在线学习。"
+      },
+      {
+        "en": "download",
+        "zh": "下载",
+        "sentenceEn": "You can download the notes for offline study.",
+        "sentenceZh": "你可以下载笔记离线学习。"
+      },
+      {
+        "en": "It is clear that you can download the notes for offline study.",
+        "zh": "很明显，你可以下载笔记离线学习。"
+      },
+      {
+        "en": "In practice, you can download the notes for offline study.",
+        "zh": "在实际中，你可以下载笔记离线学习。"
+      },
+      {
+        "en": "update",
+        "zh": "更新",
+        "sentenceEn": "Install the latest update before trying again.",
+        "sentenceZh": "再次尝试前先安装最新更新。"
+      },
+      {
+        "en": "Please install the latest update before trying again.",
+        "zh": "请再次尝试前先安装最新更新。"
+      },
+      {
+        "en": "It is important to install the latest update before trying again.",
+        "zh": "重要的是要再次尝试前先安装最新更新。"
+      },
+      {
+        "en": "restart",
+        "zh": "重启",
+        "sentenceEn": "Try to restart the computer first.",
+        "sentenceZh": "先试着重启电脑。"
+      },
+      {
+        "en": "It is important to try to restart the computer first.",
+        "zh": "重要的是要先试着重启电脑。"
+      },
+      {
+        "en": "Please try to restart the computer first.",
+        "zh": "请先试着重启电脑。"
+      },
+      {
+        "en": "restart",
+        "zh": "重启",
+        "sentenceEn": "Try to restart the device before calling support.",
+        "sentenceZh": "联系客服前先试着重启设备。"
+      },
+      {
+        "en": "Please try to restart the device before calling support.",
+        "zh": "请联系客服前先试着重启设备。"
+      },
+      {
+        "en": "It is important to try to restart the device before calling support.",
+        "zh": "重要的是要联系客服前先试着重启设备。"
+      },
+      {
+        "en": "connection",
+        "zh": "连接",
+        "sentenceEn": "The internet connection keeps dropping.",
+        "sentenceZh": "网络连接不断中断。"
+      },
+      {
+        "en": "It is clear that the internet connection keeps dropping.",
+        "zh": "很明显，网络连接不断中断。"
+      },
+      {
+        "en": "We can say that the internet connection keeps dropping.",
+        "zh": "我们可以说，网络连接不断中断。"
+      },
+      {
+        "en": "account",
+        "zh": "账户",
+        "sentenceEn": "Use a different password for each account.",
+        "sentenceZh": "每个账户使用不同密码。"
+      },
+      {
+        "en": "Please use a different password for each account.",
+        "zh": "请每个账户使用不同密码。"
+      },
+      {
+        "en": "It is important to use a different password for each account.",
+        "zh": "重要的是要每个账户使用不同密码。"
+      },
+      {
+        "en": "verify",
+        "zh": "验证",
+        "sentenceEn": "The system sent a code to verify your identity.",
+        "sentenceZh": "系统发送了验证身份的代码。"
+      },
+      {
+        "en": "I believe that the system sent a code to verify your identity.",
+        "zh": "我相信，系统发送了验证身份的代码。"
+      },
+      {
+        "en": "I think that the system sent a code to verify your identity.",
+        "zh": "我认为，系统发送了验证身份的代码。"
+      },
+      {
+        "en": "platform",
+        "zh": "平台",
+        "sentenceEn": "The course platform saves your progress automatically.",
+        "sentenceZh": "课程平台会自动保存进度。"
+      },
+      {
+        "en": "I think that the course platform saves your progress automatically.",
+        "zh": "我认为，课程平台会自动保存进度。"
+      },
+      {
+        "en": "Is it true that the course platform saves your progress automatically?",
+        "zh": "“课程平台会自动保存进度”这个说法是真的吗？"
+      },
+      {
+        "en": "download",
+        "zh": "下载",
+        "sentenceEn": "You can download the notes for offline study.",
+        "sentenceZh": "你可以下载笔记离线学习。"
+      },
+      {
+        "en": "It is clear that you can download the notes for offline study.",
+        "zh": "很明显，你可以下载笔记离线学习。"
+      },
+      {
+        "en": "In practice, you can download the notes for offline study.",
+        "zh": "在实际中，你可以下载笔记离线学习。"
+      },
+      {
+        "en": "support",
+        "zh": "技术支持",
+        "sentenceEn": "Contact support if the problem continues.",
+        "sentenceZh": "如果问题持续，请联系技术支持。"
+      },
+      {
+        "en": "Please contact support if the problem continues.",
+        "zh": "请如果问题持续，请联系技术支持。"
+      },
+      {
+        "en": "It is important to contact support if the problem continues.",
+        "zh": "重要的是要如果问题持续，请联系技术支持。"
+      },
+      {
+        "en": "update",
+        "zh": "更新",
+        "sentenceEn": "Install the latest update before trying again.",
+        "sentenceZh": "再次尝试前先安装最新更新。"
+      },
+      {
+        "en": "It is important to install the latest update before trying again.",
+        "zh": "重要的是要再次尝试前先安装最新更新。"
+      },
+      {
+        "en": "Please install the latest update before trying again.",
+        "zh": "请再次尝试前先安装最新更新。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-technology-lesson-001",
+        "title": "使用设备",
+        "description": "描述设备和屏幕问题。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-002",
+        "title": "账户安全",
+        "description": "保护账户和密码。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-003",
+        "title": "线上学习",
+        "description": "使用在线课程和下载资料。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-004",
+        "title": "更新与重启",
+        "description": "安装更新并重启设备。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-005",
+        "title": "设备问题",
+        "description": "描述设备故障并请求帮助。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-006",
+        "title": "账户安全",
+        "description": "保护账户并设置强密码。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-007",
+        "title": "线上学习",
+        "description": "使用在线课程和资料。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-technology-lesson-008",
+        "title": "技术求助",
+        "description": "清楚描述问题并寻求支持。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-nature",
+    "category": "实用口语",
+    "title": "天气与自然",
+    "words": [
+      {
+        "en": "sunny",
+        "zh": "晴朗的",
+        "sentenceEn": "It is sunny but not too hot today.",
+        "sentenceZh": "今天晴朗但不太热。"
+      },
+      {
+        "en": "I think that it is sunny but not too hot today.",
+        "zh": "我认为，今天晴朗但不太热。"
+      },
+      {
+        "en": "Is it true that it is sunny but not too hot today?",
+        "zh": "“今天晴朗但不太热”这个说法是真的吗？"
+      },
+      {
+        "en": "cloudy",
+        "zh": "多云的",
+        "sentenceEn": "The sky becomes cloudy in the afternoon.",
+        "sentenceZh": "下午天空变得多云。"
+      },
+      {
+        "en": "Is it true that the sky becomes cloudy in the afternoon?",
+        "zh": "“下午天空变得多云”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that the sky becomes cloudy in the afternoon?",
+        "zh": "你同意“下午天空变得多云”这个说法吗？"
+      },
+      {
+        "en": "rainy",
+        "zh": "下雨的",
+        "sentenceEn": "It is rainy, so take an umbrella.",
+        "sentenceZh": "下雨了，带把伞吧。"
+      },
+      {
+        "en": "Do you agree that it is rainy, so take an umbrella?",
+        "zh": "你同意“下雨了，带把伞吧”这个说法吗？"
+      },
+      {
+        "en": "It is clear that it is rainy, so take an umbrella.",
+        "zh": "很明显，下雨了，带把伞吧。"
+      },
+      {
+        "en": "wind",
+        "zh": "风",
+        "sentenceEn": "The wind is strong near the river.",
+        "sentenceZh": "河边风很大。"
+      },
+      {
+        "en": "It is clear that the wind is strong near the river.",
+        "zh": "很明显，河边风很大。"
+      },
+      {
+        "en": "We can say that the wind is strong near the river.",
+        "zh": "我们可以说，河边风很大。"
+      },
+      {
+        "en": "season",
+        "zh": "季节",
+        "sentenceEn": "Spring is my favorite season.",
+        "sentenceZh": "春天是我最喜欢的季节。"
+      },
+      {
+        "en": "We can say that spring is my favorite season.",
+        "zh": "我们可以说，春天是我最喜欢的季节。"
+      },
+      {
+        "en": "I believe that spring is my favorite season.",
+        "zh": "我相信，春天是我最喜欢的季节。"
+      },
+      {
+        "en": "spring",
+        "zh": "春天",
+        "sentenceEn": "Flowers open everywhere in spring.",
+        "sentenceZh": "春天到处都开着花。"
+      },
+      {
+        "en": "I believe that flowers open everywhere in spring.",
+        "zh": "我相信，春天到处都开着花。"
+      },
+      {
+        "en": "I think that flowers open everywhere in spring.",
+        "zh": "我认为，春天到处都开着花。"
+      },
+      {
+        "en": "river",
+        "zh": "河流",
+        "sentenceEn": "We walked along the river after lunch.",
+        "sentenceZh": "午饭后我们沿着河边散步。"
+      },
+      {
+        "en": "I think that we walked along the river after lunch.",
+        "zh": "我认为，午饭后我们沿着河边散步。"
+      },
+      {
+        "en": "Is it true that we walked along the river after lunch?",
+        "zh": "“午饭后我们沿着河边散步”这个说法是真的吗？"
+      },
+      {
+        "en": "mountain",
+        "zh": "山",
+        "sentenceEn": "The mountain looks beautiful in the morning.",
+        "sentenceZh": "早晨的山看起来很美。"
+      },
+      {
+        "en": "Is it true that the mountain looks beautiful in the morning?",
+        "zh": "“早晨的山看起来很美”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that the mountain looks beautiful in the morning?",
+        "zh": "你同意“早晨的山看起来很美”这个说法吗？"
+      },
+      {
+        "en": "forecast",
+        "zh": "预报",
+        "sentenceEn": "The forecast says it will clear up by noon.",
+        "sentenceZh": "预报说中午前会转晴。"
+      },
+      {
+        "en": "Do you agree that the forecast says it will clear up by noon?",
+        "zh": "你同意“预报说中午前会转晴”这个说法吗？"
+      },
+      {
+        "en": "It is clear that the forecast says it will clear up by noon.",
+        "zh": "很明显，预报说中午前会转晴。"
+      },
+      {
+        "en": "shower",
+        "zh": "阵雨",
+        "sentenceEn": "Take an umbrella in case of a shower.",
+        "sentenceZh": "带把伞以防阵雨。"
+      },
+      {
+        "en": "It is important to take an umbrella in case of a shower.",
+        "zh": "重要的是要带把伞以防阵雨。"
+      },
+      {
+        "en": "Please take an umbrella in case of a shower.",
+        "zh": "请带把伞以防阵雨。"
+      },
+      {
+        "en": "trail",
+        "zh": "小路；步道",
+        "sentenceEn": "The trail follows the river for three kilometers.",
+        "sentenceZh": "这条步道沿着河延伸三公里。"
+      },
+      {
+        "en": "We can say that the trail follows the river for three kilometers.",
+        "zh": "我们可以说，这条步道沿着河延伸三公里。"
+      },
+      {
+        "en": "I believe that the trail follows the river for three kilometers.",
+        "zh": "我相信，这条步道沿着河延伸三公里。"
+      },
+      {
+        "en": "wildlife",
+        "zh": "野生动物",
+        "sentenceEn": "We saw local wildlife near the lake.",
+        "sentenceZh": "我们在湖边看到了当地野生动物。"
+      },
+      {
+        "en": "I believe that we saw local wildlife near the lake.",
+        "zh": "我相信，我们在湖边看到了当地野生动物。"
+      },
+      {
+        "en": "I think that we saw local wildlife near the lake.",
+        "zh": "我认为，我们在湖边看到了当地野生动物。"
+      },
+      {
+        "en": "blossom",
+        "zh": "花朵；开花",
+        "sentenceEn": "The trees are in blossom across the park.",
+        "sentenceZh": "公园里的树开满了花。"
+      },
+      {
+        "en": "I think that the trees are in blossom across the park.",
+        "zh": "我认为，公园里的树开满了花。"
+      },
+      {
+        "en": "Is it true that the trees are in blossom across the park?",
+        "zh": "“公园里的树开满了花”这个说法是真的吗？"
+      },
+      {
+        "en": "harvest",
+        "zh": "收获",
+        "sentenceEn": "Farmers prepare for the autumn harvest.",
+        "sentenceZh": "农民们为秋收做准备。"
+      },
+      {
+        "en": "Is it true that farmers prepare for the autumn harvest?",
+        "zh": "“农民们为秋收做准备”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that farmers prepare for the autumn harvest?",
+        "zh": "你同意“农民们为秋收做准备”这个说法吗？"
+      },
+      {
+        "en": "litter",
+        "zh": "垃圾",
+        "sentenceEn": "Please take your litter with you.",
+        "sentenceZh": "请把垃圾带走。"
+      },
+      {
+        "en": "Could you please take your litter with you?",
+        "zh": "你能把垃圾带走吗？"
+      },
+      {
+        "en": "It is important to take your litter with you.",
+        "zh": "重要的是要把垃圾带走。"
+      },
+      {
+        "en": "protect",
+        "zh": "保护",
+        "sentenceEn": "We can protect nature by using less plastic.",
+        "sentenceZh": "我们可以通过少用塑料来保护自然。"
+      },
+      {
+        "en": "It is clear that we can protect nature by using less plastic.",
+        "zh": "很明显，我们可以通过少用塑料来保护自然。"
+      },
+      {
+        "en": "We can say that we can protect nature by using less plastic.",
+        "zh": "我们可以说，我们可以通过少用塑料来保护自然。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-nature-lesson-001",
+        "title": "天气描述",
+        "description": "描述晴天和多云天气。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-002",
+        "title": "雨天与风",
+        "description": "描述下雨和有风的天气。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-003",
+        "title": "季节景色",
+        "description": "描述春季和自然景物。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-004",
+        "title": "山川自然",
+        "description": "描述河流和山脉。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-005",
+        "title": "天气变化",
+        "description": "描述天气变化和出行准备。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-006",
+        "title": "户外活动",
+        "description": "计划徒步和观察自然。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-007",
+        "title": "季节景色",
+        "description": "描述季节带来的自然变化。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-nature-lesson-008",
+        "title": "环保行动",
+        "description": "说明保护自然的日常行动。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-home",
+    "category": "实用口语",
+    "title": "家居生活",
+    "words": [
+      {
+        "en": "kitchen",
+        "zh": "厨房",
+        "sentenceEn": "The kitchen is bright in the morning.",
+        "sentenceZh": "厨房在早晨很明亮。"
+      },
+      {
+        "en": "I think that the kitchen is bright in the morning.",
+        "zh": "我认为，厨房在早晨很明亮。"
+      },
+      {
+        "en": "Is it true that the kitchen is bright in the morning?",
+        "zh": "“厨房在早晨很明亮”这个说法是真的吗？"
+      },
+      {
+        "en": "bedroom",
+        "zh": "卧室",
+        "sentenceEn": "Her bedroom has a large window.",
+        "sentenceZh": "她的卧室有一扇大窗户。"
+      },
+      {
+        "en": "Is it true that her bedroom has a large window?",
+        "zh": "“她的卧室有一扇大窗户”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that her bedroom has a large window?",
+        "zh": "你同意“她的卧室有一扇大窗户”这个说法吗？"
+      },
+      {
+        "en": "furniture",
+        "zh": "家具",
+        "sentenceEn": "The furniture in the room is simple and useful.",
+        "sentenceZh": "房间里的家具简单又实用。"
+      },
+      {
+        "en": "Do you agree that the furniture in the room is simple and useful?",
+        "zh": "你同意“房间里的家具简单又实用”这个说法吗？"
+      },
+      {
+        "en": "It is clear that the furniture in the room is simple and useful.",
+        "zh": "很明显，房间里的家具简单又实用。"
+      },
+      {
+        "en": "sofa",
+        "zh": "沙发",
+        "sentenceEn": "The cat is sleeping on the sofa.",
+        "sentenceZh": "猫正在沙发上睡觉。"
+      },
+      {
+        "en": "It is clear that the cat is sleeping on the sofa.",
+        "zh": "很明显，猫正在沙发上睡觉。"
+      },
+      {
+        "en": "We can say that the cat is sleeping on the sofa.",
+        "zh": "我们可以说，猫正在沙发上睡觉。"
+      },
+      {
+        "en": "clean",
+        "zh": "打扫；干净的",
+        "sentenceEn": "We clean the house every Saturday.",
+        "sentenceZh": "我们每周六打扫房子。"
+      },
+      {
+        "en": "We can say that we clean the house every Saturday.",
+        "zh": "我们可以说，我们每周六打扫房子。"
+      },
+      {
+        "en": "I believe that we clean the house every Saturday.",
+        "zh": "我相信，我们每周六打扫房子。"
+      },
+      {
+        "en": "tidy",
+        "zh": "整洁的；整理",
+        "sentenceEn": "Please keep your room tidy.",
+        "sentenceZh": "请保持房间整洁。"
+      },
+      {
+        "en": "It is important to keep your room tidy.",
+        "zh": "重要的是要保持房间整洁。"
+      },
+      {
+        "en": "Could you please keep your room tidy?",
+        "zh": "你能保持房间整洁吗？"
+      },
+      {
+        "en": "repair",
+        "zh": "修理",
+        "sentenceEn": "The landlord will repair the door tomorrow.",
+        "sentenceZh": "房东明天会来修门。"
+      },
+      {
+        "en": "I think that the landlord will repair the door tomorrow.",
+        "zh": "我认为，房东明天会来修门。"
+      },
+      {
+        "en": "Is it true that the landlord will repair the door tomorrow?",
+        "zh": "“房东明天会来修门”这个说法是真的吗？"
+      },
+      {
+        "en": "door",
+        "zh": "门",
+        "sentenceEn": "Please close the door quietly.",
+        "sentenceZh": "请轻轻关门。"
+      },
+      {
+        "en": "It is important to close the door quietly.",
+        "zh": "重要的是要轻轻关门。"
+      },
+      {
+        "en": "Could you please close the door quietly?",
+        "zh": "你能轻轻关门吗？"
+      },
+      {
+        "en": "leak",
+        "zh": "漏水",
+        "sentenceEn": "There is a leak under the kitchen sink.",
+        "sentenceZh": "厨房水槽下面漏水了。"
+      },
+      {
+        "en": "Do you agree that there is a leak under the kitchen sink?",
+        "zh": "你同意“厨房水槽下面漏水了”这个说法吗？"
+      },
+      {
+        "en": "It is clear that there is a leak under the kitchen sink.",
+        "zh": "很明显，厨房水槽下面漏水了。"
+      },
+      {
+        "en": "repair",
+        "zh": "修理",
+        "sentenceEn": "The landlord will send someone to repair it.",
+        "sentenceZh": "房东会派人来修理。"
+      },
+      {
+        "en": "It is clear that the landlord will send someone to repair it.",
+        "zh": "很明显，房东会派人来修理。"
+      },
+      {
+        "en": "We can say that the landlord will send someone to repair it.",
+        "zh": "我们可以说，房东会派人来修理。"
+      },
+      {
+        "en": "tidy",
+        "zh": "整理；整洁的",
+        "sentenceEn": "Please tidy your room before guests arrive.",
+        "sentenceZh": "客人来之前请整理好房间。"
+      },
+      {
+        "en": "Could you please tidy your room before guests arrive?",
+        "zh": "你能客人来之前请整理好房间吗？"
+      },
+      {
+        "en": "It is important to tidy your room before guests arrive.",
+        "zh": "重要的是要客人来之前请整理好房间。"
+      },
+      {
+        "en": "drawer",
+        "zh": "抽屉",
+        "sentenceEn": "The keys are in the top drawer.",
+        "sentenceZh": "钥匙在最上面的抽屉里。"
+      },
+      {
+        "en": "I believe that the keys are in the top drawer.",
+        "zh": "我相信，钥匙在最上面的抽屉里。"
+      },
+      {
+        "en": "I think that the keys are in the top drawer.",
+        "zh": "我认为，钥匙在最上面的抽屉里。"
+      },
+      {
+        "en": "appliance",
+        "zh": "家电",
+        "sentenceEn": "Turn off the appliance when it is not in use.",
+        "sentenceZh": "不使用时请关闭电器。"
+      },
+      {
+        "en": "Please turn off the appliance when it is not in use.",
+        "zh": "请不使用时请关闭电器。"
+      },
+      {
+        "en": "It is important to turn off the appliance when it is not in use.",
+        "zh": "重要的是要不使用时请关闭电器。"
+      },
+      {
+        "en": "energy",
+        "zh": "能源",
+        "sentenceEn": "New appliances can use less energy.",
+        "sentenceZh": "新家电可以更省电。"
+      },
+      {
+        "en": "Is it true that new appliances can use less energy?",
+        "zh": "“新家电可以更省电”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that new appliances can use less energy?",
+        "zh": "你同意“新家电可以更省电”这个说法吗？"
+      },
+      {
+        "en": "smoke alarm",
+        "zh": "烟雾报警器",
+        "sentenceEn": "Check the smoke alarm once a month.",
+        "sentenceZh": "每月检查一次烟雾报警器。"
+      },
+      {
+        "en": "Please check the smoke alarm once a month.",
+        "zh": "请每月检查一次烟雾报警器。"
+      },
+      {
+        "en": "It is important to check the smoke alarm once a month.",
+        "zh": "重要的是要每月检查一次烟雾报警器。"
+      },
+      {
+        "en": "emergency",
+        "zh": "紧急情况",
+        "sentenceEn": "Keep an emergency number near the phone.",
+        "sentenceZh": "把紧急号码放在电话旁。"
+      },
+      {
+        "en": "It is important to keep an emergency number near the phone.",
+        "zh": "重要的是要把紧急号码放在电话旁。"
+      },
+      {
+        "en": "Please keep an emergency number near the phone.",
+        "zh": "请把紧急号码放在电话旁。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-home-lesson-001",
+        "title": "家中空间",
+        "description": "介绍厨房和卧室。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-002",
+        "title": "家具摆设",
+        "description": "描述家具和摆放位置。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-003",
+        "title": "打扫整理",
+        "description": "整理房间并保持整洁。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-004",
+        "title": "家居维修",
+        "description": "报告问题并安排维修。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-005",
+        "title": "家居维修",
+        "description": "报告家中设施问题并安排维修。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-006",
+        "title": "整理房间",
+        "description": "整理和清洁房间。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-007",
+        "title": "家电使用",
+        "description": "说明家电使用和节能。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-home-lesson-008",
+        "title": "居家安全",
+        "description": "提醒居家安全和应急事项。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  },
+  {
+    "id": "practical-social",
+    "category": "实用口语",
+    "title": "社交邀约",
+    "words": [
+      {
+        "en": "invite",
+        "zh": "邀请",
+        "sentenceEn": "I want to invite you to dinner.",
+        "sentenceZh": "我想邀请你吃晚饭。"
+      },
+      {
+        "en": "To be clear, I want to invite you to dinner.",
+        "zh": "准确地说，我想邀请你吃晚饭。"
+      },
+      {
+        "en": "Let me put it this way: I want to invite you to dinner.",
+        "zh": "让我这样说：我想邀请你吃晚饭。"
+      },
+      {
+        "en": "weekend",
+        "zh": "周末",
+        "sentenceEn": "Are you free this weekend?",
+        "sentenceZh": "这个周末你有空吗？"
+      },
+      {
+        "en": "I would like to ask: \"Are you free this weekend?\"",
+        "zh": "我想问一下：“这个周末你有空吗？”"
+      },
+      {
+        "en": "Let me ask: \"Are you free this weekend?\"",
+        "zh": "让我问一下：“这个周末你有空吗？”"
+      },
+      {
+        "en": "plan",
+        "zh": "计划",
+        "sentenceEn": "Let us make a plan for Saturday.",
+        "sentenceZh": "我们为周六做个计划吧。"
+      },
+      {
+        "en": "Shall we make a plan for Saturday?",
+        "zh": "这个建议如何：我们为周六做个计划吧？"
+      },
+      {
+        "en": "I suggest that we make a plan for Saturday.",
+        "zh": "我建议：我们为周六做个计划吧。"
+      },
+      {
+        "en": "meet",
+        "zh": "见面",
+        "sentenceEn": "We can meet outside the cinema.",
+        "sentenceZh": "我们可以在电影院外见面。"
+      },
+      {
+        "en": "It is clear that we can meet outside the cinema.",
+        "zh": "很明显，我们可以在电影院外见面。"
+      },
+      {
+        "en": "We can say that we can meet outside the cinema.",
+        "zh": "我们可以说，我们可以在电影院外见面。"
+      },
+      {
+        "en": "free",
+        "zh": "有空的",
+        "sentenceEn": "I am free on Friday evening.",
+        "sentenceZh": "我周五晚上有空。"
+      },
+      {
+        "en": "To be clear, I am free on Friday evening.",
+        "zh": "准确地说，我周五晚上有空。"
+      },
+      {
+        "en": "Let me put it this way: I am free on Friday evening.",
+        "zh": "让我这样说：我周五晚上有空。"
+      },
+      {
+        "en": "join",
+        "zh": "加入；参加",
+        "sentenceEn": "Would you like to join us?",
+        "sentenceZh": "你愿意加入我们吗？"
+      },
+      {
+        "en": "I would like to ask: \"Would you like to join us?\"",
+        "zh": "我想问一下：“你愿意加入我们吗？”"
+      },
+      {
+        "en": "Let me ask: \"Would you like to join us?\"",
+        "zh": "让我问一下：“你愿意加入我们吗？”"
+      },
+      {
+        "en": "thank",
+        "zh": "感谢",
+        "sentenceEn": "Thank you for inviting me.",
+        "sentenceZh": "谢谢你邀请我。"
+      },
+      {
+        "en": "Try saying, \"Thank you for inviting me.\"",
+        "zh": "试着说：“谢谢你邀请我。”"
+      },
+      {
+        "en": "Let's read this expression: \"Thank you for inviting me.\"",
+        "zh": "我们来读一下这个表达：“谢谢你邀请我。”"
+      },
+      {
+        "en": "appreciate",
+        "zh": "感激",
+        "sentenceEn": "I really appreciate your kindness.",
+        "sentenceZh": "我非常感激你的好意。"
+      },
+      {
+        "en": "For my part, I really appreciate your kindness.",
+        "zh": "就我而言，我非常感激你的好意。"
+      },
+      {
+        "en": "To be clear, I really appreciate your kindness.",
+        "zh": "准确地说，我非常感激你的好意。"
+      },
+      {
+        "en": "invite",
+        "zh": "邀请",
+        "sentenceEn": "Would you like to join us for dinner on Saturday?",
+        "sentenceZh": "周六你愿意和我们一起吃晚饭吗？"
+      },
+      {
+        "en": "I have a question: \"Would you like to join us for dinner on Saturday?\"",
+        "zh": "我有个问题：“周六你愿意和我们一起吃晚饭吗？”"
+      },
+      {
+        "en": "I would like to ask: \"Would you like to join us for dinner on Saturday?\"",
+        "zh": "我想问一下：“周六你愿意和我们一起吃晚饭吗？”"
+      },
+      {
+        "en": "free",
+        "zh": "有空的",
+        "sentenceEn": "Are you free on Friday evening?",
+        "sentenceZh": "你周五晚上有空吗？"
+      },
+      {
+        "en": "I would like to ask: \"Are you free on Friday evening?\"",
+        "zh": "我想问一下：“你周五晚上有空吗？”"
+      },
+      {
+        "en": "Let me ask: \"Are you free on Friday evening?\"",
+        "zh": "让我问一下：“你周五晚上有空吗？”"
+      },
+      {
+        "en": "accept",
+        "zh": "接受",
+        "sentenceEn": "I would love to accept your invitation.",
+        "sentenceZh": "我很乐意接受你的邀请。"
+      },
+      {
+        "en": "I would put it this way: I would love to accept your invitation.",
+        "zh": "我会这样说：我很乐意接受你的邀请。"
+      },
+      {
+        "en": "For my part, I would love to accept your invitation.",
+        "zh": "就我而言，我很乐意接受你的邀请。"
+      },
+      {
+        "en": "another time",
+        "zh": "下次",
+        "sentenceEn": "I cannot make it today; perhaps another time.",
+        "sentenceZh": "我今天去不了，下次吧。"
+      },
+      {
+        "en": "For my part, I cannot make it today; perhaps another time.",
+        "zh": "就我而言，我今天去不了，下次吧。"
+      },
+      {
+        "en": "To be clear, I cannot make it today; perhaps another time.",
+        "zh": "准确地说，我今天去不了，下次吧。"
+      },
+      {
+        "en": "meet up",
+        "zh": "见面",
+        "sentenceEn": "Let us meet up outside the cinema.",
+        "sentenceZh": "我们在电影院外见面吧。"
+      },
+      {
+        "en": "Shall we meet up outside the cinema?",
+        "zh": "这个建议如何：我们在电影院外见面吧？"
+      },
+      {
+        "en": "I suggest that we meet up outside the cinema.",
+        "zh": "我建议：我们在电影院外见面吧。"
+      },
+      {
+        "en": "arrange",
+        "zh": "安排",
+        "sentenceEn": "We can arrange the time by message.",
+        "sentenceZh": "我们可以通过消息安排时间。"
+      },
+      {
+        "en": "Is it true that we can arrange the time by message?",
+        "zh": "“我们可以通过消息安排时间”这个说法是真的吗？"
+      },
+      {
+        "en": "Do you agree that we can arrange the time by message?",
+        "zh": "你同意“我们可以通过消息安排时间”这个说法吗？"
+      },
+      {
+        "en": "appreciate",
+        "zh": "感激",
+        "sentenceEn": "I really appreciate the evening we spent together.",
+        "sentenceZh": "我很感激我们一起度过的那个晚上。"
+      },
+      {
+        "en": "I would put it this way: I really appreciate the evening we spent together.",
+        "zh": "我会这样说：我很感激我们一起度过的那个晚上。"
+      },
+      {
+        "en": "For my part, I really appreciate the evening we spent together.",
+        "zh": "就我而言，我很感激我们一起度过的那个晚上。"
+      },
+      {
+        "en": "look forward to",
+        "zh": "期待",
+        "sentenceEn": "I look forward to seeing you again.",
+        "sentenceZh": "我期待再次见到你。"
+      },
+      {
+        "en": "For my part, I look forward to seeing you again.",
+        "zh": "就我而言，我期待再次见到你。"
+      },
+      {
+        "en": "To be clear, I look forward to seeing you again.",
+        "zh": "准确地说，我期待再次见到你。"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "practical-social-lesson-001",
+        "title": "发出邀请",
+        "description": "邀请朋友参加活动。",
+        "order": 1,
+        "wordStart": 0,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-002",
+        "title": "商量计划",
+        "description": "商量见面的时间和地点。",
+        "order": 2,
+        "wordStart": 6,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-003",
+        "title": "接受或拒绝",
+        "description": "礼貌接受或拒绝邀请。",
+        "order": 3,
+        "wordStart": 12,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-004",
+        "title": "感谢与期待",
+        "description": "感谢邀请并表达期待。",
+        "order": 4,
+        "wordStart": 18,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-005",
+        "title": "发出邀请",
+        "description": "邀请朋友参加聚会或活动。",
+        "order": 5,
+        "wordStart": 24,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-006",
+        "title": "接受与拒绝",
+        "description": "礼貌接受或拒绝邀约。",
+        "order": 6,
+        "wordStart": 30,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-007",
+        "title": "商量计划",
+        "description": "与朋友商量时间和地点。",
+        "order": 7,
+        "wordStart": 36,
+        "wordCount": 6
+      },
+      {
+        "id": "practical-social-lesson-008",
+        "title": "表达感谢",
+        "description": "活动结束后表达感谢。",
+        "order": 8,
+        "wordStart": 42,
+        "wordCount": 6
+      }
+    ]
+  }
+]

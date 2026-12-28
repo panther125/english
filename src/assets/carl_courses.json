@@ -1,7 +1,7 @@
 [
   {
-    "id": "xingrong-01",
-    "category": "星荣课程",
+    "id": "carl-01",
+    "category": "Carl课程",
     "title": "第 1 课",
     "words": [
       {
@@ -1097,8 +1097,8 @@
     ]
   },
   {
-    "id": "xingrong-02",
-    "category": "星荣课程",
+    "id": "carl-02",
+    "category": "Carl课程",
     "title": "第 2 课",
     "words": [
       {
@@ -1227,13 +1227,13 @@
         "ipa": "/aɪ/ /æm/"
       },
       {
-        "en": "Xingrong",
-        "zh": "星荣",
-        "ipa": "/Xingrong/"
+        "en": "carl",
+        "zh": "Carl",
+        "ipa": "/kɑːrl/"
       },
       {
-        "en": "I am Xingrong",
-        "zh": "我是星荣",
+        "en": "I am carl",
+        "zh": "我是Carl",
         "ipa": "/aɪ/ /æm/"
       },
       {
@@ -1929,8 +1929,8 @@
     ]
   },
   {
-    "id": "xingrong-03",
-    "category": "星荣课程",
+    "id": "carl-03",
+    "category": "Carl课程",
     "title": "第 3 课",
     "words": [
       {
@@ -2084,8 +2084,8 @@
         "ipa": "/ɪt/ /nidz/ /tə/ /slip/"
       },
       {
-        "en": "Xingrong needs",
-        "zh": "星荣需要",
+        "en": "carl needs",
+        "zh": "Carl需要",
         "ipa": "/nidz/"
       },
       {
@@ -2094,8 +2094,8 @@
         "ipa": "/tə/ /slip/"
       },
       {
-        "en": "Xingrong needs to sleep",
-        "zh": "星荣需要睡觉",
+        "en": "carl needs to sleep",
+        "zh": "Carl需要睡觉",
         "ipa": "/nidz/ /tə/ /slip/"
       },
       {
@@ -2299,13 +2299,13 @@
         "ipa": "/ðə/ /bɝd/ /wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
       },
       {
-        "en": "Xingrong wants",
-        "zh": "星荣想要",
+        "en": "carl wants",
+        "zh": "Carl想要",
         "ipa": "/wɑnts/"
       },
       {
-        "en": "Xingrong wants to fly in the sky",
-        "zh": "星荣想要在天空中飞翔",
+        "en": "carl wants to fly in the sky",
+        "zh": "Carl想要在天空中飞翔",
         "ipa": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
       },
       {
@@ -2324,8 +2324,8 @@
         "ipa": "/ɪt/ /ɪz/ /ɪm'pɑsəbl/"
       },
       {
-        "en": "Xingrong wants to fly in the sky but it is impossible",
-        "zh": "星荣想要在天空中飞翔但是它是不可能的",
+        "en": "carl wants to fly in the sky but it is impossible",
+        "zh": "Carl想要在天空中飞翔但是它是不可能的",
         "ipa": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/ /bət/ /ɪt/ /ɪz/ /ɪm'pɑsəbl/"
       },
       {
@@ -2444,13 +2444,13 @@
         "ipa": "/hi/ /laɪks/ /tə/ /slip/ /ɑn/ /ðə/ /bɛd/"
       },
       {
-        "en": "Xingrong likes",
-        "zh": "星荣喜欢",
+        "en": "carl likes",
+        "zh": "Carl喜欢",
         "ipa": "/laɪks/"
       },
       {
-        "en": "Xingrong likes to sleep on the bed",
-        "zh": "星荣喜欢在床上睡觉",
+        "en": "carl likes to sleep on the bed",
+        "zh": "Carl喜欢在床上睡觉",
         "ipa": "/laɪks/ /tə/ /slip/ /ɑn/ /ðə/ /bɛd/"
       },
       {
@@ -2579,8 +2579,8 @@
         "ipa": "/ɪt/ /hæz/ /tə/ /slip/ /naʊ/"
       },
       {
-        "en": "Xingrong has to sleep now",
-        "zh": "星荣现在必须睡觉",
+        "en": "carl has to sleep now",
+        "zh": "Carl现在必须睡觉",
         "ipa": "/hæz/ /tə/ /slip/ /naʊ/"
       },
       {
@@ -2619,8 +2619,8 @@
         "ipa": "/bɪ'kɔz/ /hi/ /ɪz/ /ˈvɛri/ /taɪrd/"
       },
       {
-        "en": "Xingrong has to sleep now because he is very tired",
-        "zh": "星荣现在必须睡觉因为他是非常劳累的",
+        "en": "carl has to sleep now because he is very tired",
+        "zh": "Carl现在必须睡觉因为他是非常劳累的",
         "ipa": "/hæz/ /tə/ /slip/ /naʊ/ /bɪ'kɔz/ /hi/ /ɪz/ /ˈvɛri/ /taɪrd/"
       },
       {
@@ -2794,8 +2794,8 @@
         "ipa": "/ɪt/ /wɑnts/ /tə/ /du/ /ɪt/"
       },
       {
-        "en": "Xingrong has to do it",
-        "zh": "星荣必须做这件事",
+        "en": "carl has to do it",
+        "zh": "Carl必须做这件事",
         "ipa": "/hæz/ /tə/ /du/ /ɪt/"
       },
       {
@@ -2851,8 +2851,8 @@
     ]
   },
   {
-    "id": "xingrong-04",
-    "category": "星荣课程",
+    "id": "carl-04",
+    "category": "Carl课程",
     "title": "第 4 课",
     "words": [
       {
@@ -2986,8 +2986,8 @@
         "ipa": "/ɪt/ /ˈdʌznt/ /nid/ /tə/ /du/ /ɪt/"
       },
       {
-        "en": "Xingrong doesn't need to do it",
-        "zh": "星荣不需要做这件事情",
+        "en": "carl doesn't need to do it",
+        "zh": "Carl不需要做这件事情",
         "ipa": "/ˈdʌznt/ /nid/ /tə/ /du/ /ɪt/"
       },
       {
@@ -3241,8 +3241,8 @@
         "ipa": "/ɪt/ /ˈdʌznt/ /nid/ /tə/ /it/ /ðə/ /fud/ /naʊ/"
       },
       {
-        "en": "Xingrong needs",
-        "zh": "星荣需要",
+        "en": "carl needs",
+        "zh": "Carl需要",
         "ipa": "/nidz/"
       },
       {
@@ -3251,18 +3251,18 @@
         "ipa": "/tə/ /rɛst/"
       },
       {
-        "en": "Xingrong needs to rest",
-        "zh": "星荣需要休息",
+        "en": "carl needs to rest",
+        "zh": "Carl需要休息",
         "ipa": "/nidz/ /tə/ /rɛst/"
       },
       {
-        "en": "Xingrong doesn't need",
-        "zh": "星荣不需要",
+        "en": "carl doesn't need",
+        "zh": "Carl不需要",
         "ipa": "/ˈdʌznt/ /nid/"
       },
       {
-        "en": "Xingrong doesn't need to rest",
-        "zh": "星荣不需要休息",
+        "en": "carl doesn't need to rest",
+        "zh": "Carl不需要休息",
         "ipa": "/ˈdʌznt/ /nid/ /tə/ /rɛst/"
       },
       {
@@ -3588,8 +3588,8 @@
     ]
   },
   {
-    "id": "xingrong-05",
-    "category": "星荣课程",
+    "id": "carl-05",
+    "category": "Carl课程",
     "title": "第 5 课",
     "words": [
       {
@@ -4018,8 +4018,8 @@
         "ipa": "/ɪt/ /kæn/ /nɑt/ /ɪk'splen/ /ðə/ /ˈrizən/"
       },
       {
-        "en": "Xingrong can",
-        "zh": "星荣可以",
+        "en": "carl can",
+        "zh": "Carl可以",
         "ipa": "/kæn/"
       },
       {
@@ -4038,13 +4038,13 @@
         "ipa": "/wɔk/ /ɪn/ /ðə/ /pɑrk/"
       },
       {
-        "en": "Xingrong can walk in the park",
-        "zh": "星荣可以在公园里散步",
+        "en": "carl can walk in the park",
+        "zh": "Carl可以在公园里散步",
         "ipa": "/kæn/ /wɔk/ /ɪn/ /ðə/ /pɑrk/"
       },
       {
-        "en": "Xingrong can not walk in the park",
-        "zh": "星荣不可以在公园里散步",
+        "en": "carl can not walk in the park",
+        "zh": "Carl不可以在公园里散步",
         "ipa": "/kæn/ /nɑt/ /wɔk/ /ɪn/ /ðə/ /pɑrk/"
       },
       {
@@ -4283,13 +4283,13 @@
         "ipa": "/ɪt/ /ʃʊd/ /nɑt/ /bi/ /hɪr/"
       },
       {
-        "en": "Xingrong should be here",
-        "zh": "星荣应该在这里",
+        "en": "carl should be here",
+        "zh": "Carl应该在这里",
         "ipa": "/ʃʊd/ /bi/ /hɪr/"
       },
       {
-        "en": "Xingrong should not be here",
-        "zh": "星荣不应该在这里",
+        "en": "carl should not be here",
+        "zh": "Carl不应该在这里",
         "ipa": "/ʃʊd/ /nɑt/ /bi/ /hɪr/"
       },
       {
@@ -4620,8 +4620,8 @@
     ]
   },
   {
-    "id": "xingrong-06",
-    "category": "星荣课程",
+    "id": "carl-06",
+    "category": "Carl课程",
     "title": "第 6 课",
     "words": [
       {
@@ -5270,13 +5270,13 @@
         "ipa": "/ðə/ /bɝd/ /wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
       },
       {
-        "en": "Xingrong wants",
-        "zh": "星荣想要",
+        "en": "carl wants",
+        "zh": "Carl想要",
         "ipa": "/wɑnts/"
       },
       {
-        "en": "Xingrong wants to fly in the sky",
-        "zh": "星荣想要在天空中飞翔",
+        "en": "carl wants to fly in the sky",
+        "zh": "Carl想要在天空中飞翔",
         "ipa": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
       },
       {
@@ -5295,8 +5295,8 @@
         "ipa": "/ɪt/ /ɪz/ /ɪm'pɑsəbl/"
       },
       {
-        "en": "Xingrong wants to fly in the sky but it is impossible",
-        "zh": "星荣想要在天空中飞翔但是这件事是不可能的",
+        "en": "carl wants to fly in the sky but it is impossible",
+        "zh": "Carl想要在天空中飞翔但是这件事是不可能的",
         "ipa": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/ /bət/ /ɪt/ /ɪz/ /ɪm'pɑsəbl/"
       },
       {
@@ -5687,8 +5687,8 @@
     ]
   },
   {
-    "id": "xingrong-07",
-    "category": "星荣课程",
+    "id": "carl-07",
+    "category": "Carl课程",
     "title": "第 7 课",
     "words": [
       {
@@ -6604,8 +6604,8 @@
     ]
   },
   {
-    "id": "xingrong-08",
-    "category": "星荣课程",
+    "id": "carl-08",
+    "category": "Carl课程",
     "title": "第 8 课",
     "words": [
       {
@@ -6864,13 +6864,13 @@
         "ipa": "/ʃi/ /ˈdʌznt/ /plæn/ /tə/ /ste/ /hɪr/ /wɪð/ /ðəm/"
       },
       {
-        "en": "Xingrong plans",
-        "zh": "星荣打算",
+        "en": "carl plans",
+        "zh": "Carl打算",
         "ipa": "/plænz/"
       },
       {
-        "en": "Xingrong plans to stay here with Xiaoyueliang",
-        "zh": "星荣打算和小月亮待在这里",
+        "en": "carl plans to stay here with Xiaoyueliang",
+        "zh": "Carl打算和小月亮待在这里",
         "ipa": "/plænz/ /tə/ /ste/ /hɪr/ /wɪð/"
       },
       {
@@ -7711,8 +7711,8 @@
     ]
   },
   {
-    "id": "xingrong-09",
-    "category": "星荣课程",
+    "id": "carl-09",
+    "category": "Carl课程",
     "title": "第 9 课",
     "words": [
       {
@@ -8803,8 +8803,8 @@
     ]
   },
   {
-    "id": "xingrong-10",
-    "category": "星荣课程",
+    "id": "carl-10",
+    "category": "Carl课程",
     "title": "第 10 课",
     "words": [
       {
@@ -9660,8 +9660,8 @@
     ]
   },
   {
-    "id": "xingrong-11",
-    "category": "星荣课程",
+    "id": "carl-11",
+    "category": "Carl课程",
     "title": "第 11 课",
     "words": [
       {
@@ -10622,8 +10622,8 @@
     ]
   },
   {
-    "id": "xingrong-12",
-    "category": "星荣课程",
+    "id": "carl-12",
+    "category": "Carl课程",
     "title": "第 12 课",
     "words": [
       {
@@ -11332,13 +11332,13 @@
         "ipa": "/ðə/ /bɝd/ /wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
       },
       {
-        "en": "Xingrong wants",
-        "zh": "星荣想要",
+        "en": "carl wants",
+        "zh": "Carl想要",
         "ipa": "/wɑnts/"
       },
       {
-        "en": "Xingrong wants to fly in the sky",
-        "zh": "星荣想要在天空中飞翔",
+        "en": "carl wants to fly in the sky",
+        "zh": "Carl想要在天空中飞翔",
         "ipa": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/"
       },
       {
@@ -11357,8 +11357,8 @@
         "ipa": "/ɪt/ /ɪz/ /ɪm'pɑsəbl/"
       },
       {
-        "en": "Xingrong wants to fly in the sky but it is impossible",
-        "zh": "星荣想要在天空中飞翔但是它是不可能的",
+        "en": "carl wants to fly in the sky but it is impossible",
+        "zh": "Carl想要在天空中飞翔但是它是不可能的",
         "ipa": "/wɑnts/ /tə/ /flaɪ/ /ɪn/ /ðə/ /skaɪ/ /bət/ /ɪt/ /ɪz/ /ɪm'pɑsəbl/"
       },
       {
@@ -13459,8 +13459,8 @@
     ]
   },
   {
-    "id": "xingrong-13",
-    "category": "星荣课程",
+    "id": "carl-13",
+    "category": "Carl课程",
     "title": "第 13 课",
     "words": [
       {
@@ -14151,8 +14151,8 @@
     ]
   },
   {
-    "id": "xingrong-14",
-    "category": "星荣课程",
+    "id": "carl-14",
+    "category": "Carl课程",
     "title": "第 14 课",
     "words": [
       {
@@ -14973,8 +14973,8 @@
     ]
   },
   {
-    "id": "xingrong-15",
-    "category": "星荣课程",
+    "id": "carl-15",
+    "category": "Carl课程",
     "title": "第 15 课",
     "words": [
       {
@@ -15605,8 +15605,8 @@
     ]
   },
   {
-    "id": "xingrong-16",
-    "category": "星荣课程",
+    "id": "carl-16",
+    "category": "Carl课程",
     "title": "第 16 课",
     "words": [
       {
@@ -16287,8 +16287,8 @@
     ]
   },
   {
-    "id": "xingrong-17",
-    "category": "星荣课程",
+    "id": "carl-17",
+    "category": "Carl课程",
     "title": "第 17 课",
     "words": [
       {
@@ -16984,8 +16984,8 @@
     ]
   },
   {
-    "id": "xingrong-18",
-    "category": "星荣课程",
+    "id": "carl-18",
+    "category": "Carl课程",
     "title": "第 18 课",
     "words": [
       {
@@ -17019,8 +17019,8 @@
         "ipa": "/aɪ/ /æm/"
       },
       {
-        "en": "I am Xingrong",
-        "zh": "我是星荣",
+        "en": "I am carl",
+        "zh": "我是Carl",
         "ipa": "/aɪ/ /æm/"
       },
       {
@@ -17209,13 +17209,13 @@
         "ipa": "/'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
       },
       {
-        "en": "Xingrong is teaching us how to speak English",
-        "zh": "星荣正在教我们如何说英语",
+        "en": "carl is teaching us how to speak English",
+        "zh": "Carl正在教我们如何说英语",
         "ipa": "/ɪz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
       },
       {
-        "en": "Xingrong was teaching us how to speak English",
-        "zh": "星荣（过去）正在教我们如何说英语",
+        "en": "carl was teaching us how to speak English",
+        "zh": "Carl（过去）正在教我们如何说英语",
         "ipa": "/wəz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
       },
       {
@@ -17309,8 +17309,8 @@
         "ipa": "/aɪ/ /wəz/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/ /baɪ/ /'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
       },
       {
-        "en": "Xingrong was teaching us how to speak English",
-        "zh": "星荣（过去）正在教我们如何说英语",
+        "en": "carl was teaching us how to speak English",
+        "zh": "Carl（过去）正在教我们如何说英语",
         "ipa": "/wəz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/"
       },
       {
@@ -17319,8 +17319,8 @@
         "ipa": "/waɪl/"
       },
       {
-        "en": "Xingrong was teaching us how to speak English while I was learning English by watching his videos",
-        "zh": "星荣（过去）正在教我们如何说英语与此同时我（过去）正在通过观看他的视频的方式学习英语",
+        "en": "carl was teaching us how to speak English while I was learning English by watching his videos",
+        "zh": "Carl（过去）正在教我们如何说英语与此同时我（过去）正在通过观看他的视频的方式学习英语",
         "ipa": "/wəz/ /'titʃɪŋ/ /ʌs/ /haʊ/ /tə/ /spik/ /ˈɪŋɡlɪʃ/ /waɪl/ /aɪ/ /wəz/ /'lɝnɪŋ/ /ˈɪŋɡlɪʃ/ /baɪ/ /'wɑtʃɪŋ/ /hɪz/ /'vɪdɪoz/"
       },
       {
@@ -17571,8 +17571,8 @@
     ]
   },
   {
-    "id": "xingrong-19",
-    "category": "星荣课程",
+    "id": "carl-19",
+    "category": "Carl课程",
     "title": "第 19 课",
     "words": [
       {
@@ -18308,8 +18308,8 @@
     ]
   },
   {
-    "id": "xingrong-20",
-    "category": "星荣课程",
+    "id": "carl-20",
+    "category": "Carl课程",
     "title": "第 20 课",
     "words": [
       {
@@ -18980,8 +18980,8 @@
     ]
   },
   {
-    "id": "xingrong-21",
-    "category": "星荣课程",
+    "id": "carl-21",
+    "category": "Carl课程",
     "title": "第 21 课",
     "words": [
       {
@@ -19662,8 +19662,8 @@
     ]
   },
   {
-    "id": "xingrong-22",
-    "category": "星荣课程",
+    "id": "carl-22",
+    "category": "Carl课程",
     "title": "第 22 课",
     "words": [
       {
@@ -20369,8 +20369,8 @@
     ]
   },
   {
-    "id": "xingrong-23",
-    "category": "星荣课程",
+    "id": "carl-23",
+    "category": "Carl课程",
     "title": "第 23 课",
     "words": [
       {
@@ -21021,8 +21021,8 @@
     ]
   },
   {
-    "id": "xingrong-24",
-    "category": "星荣课程",
+    "id": "carl-24",
+    "category": "Carl课程",
     "title": "第 24 课",
     "words": [
       {
@@ -21573,8 +21573,8 @@
     ]
   },
   {
-    "id": "xingrong-25",
-    "category": "星荣课程",
+    "id": "carl-25",
+    "category": "Carl课程",
     "title": "第 25 课",
     "words": [
       {
@@ -22340,8 +22340,8 @@
     ]
   },
   {
-    "id": "xingrong-26",
-    "category": "星荣课程",
+    "id": "carl-26",
+    "category": "Carl课程",
     "title": "第 26 课",
     "words": [
       {
@@ -23112,8 +23112,8 @@
     ]
   },
   {
-    "id": "xingrong-27",
-    "category": "星荣课程",
+    "id": "carl-27",
+    "category": "Carl课程",
     "title": "第 27 课",
     "words": [
       {
@@ -23764,8 +23764,8 @@
     ]
   },
   {
-    "id": "xingrong-28",
-    "category": "星荣课程",
+    "id": "carl-28",
+    "category": "Carl课程",
     "title": "第 28 课",
     "words": [
       {
@@ -24521,8 +24521,8 @@
     ]
   },
   {
-    "id": "xingrong-29",
-    "category": "星荣课程",
+    "id": "carl-29",
+    "category": "Carl课程",
     "title": "第 29 课",
     "words": [
       {
@@ -25163,8 +25163,8 @@
     ]
   },
   {
-    "id": "xingrong-30",
-    "category": "星荣课程",
+    "id": "carl-30",
+    "category": "Carl课程",
     "title": "第 30 课",
     "words": [
       {
@@ -26040,8 +26040,8 @@
     ]
   },
   {
-    "id": "xingrong-31",
-    "category": "星荣课程",
+    "id": "carl-31",
+    "category": "Carl课程",
     "title": "第 31 课",
     "words": [
       {
@@ -26817,8 +26817,8 @@
     ]
   },
   {
-    "id": "xingrong-32",
-    "category": "星荣课程",
+    "id": "carl-32",
+    "category": "Carl课程",
     "title": "第 32 课",
     "words": [
       {
@@ -27609,8 +27609,8 @@
     ]
   },
   {
-    "id": "xingrong-33",
-    "category": "星荣课程",
+    "id": "carl-33",
+    "category": "Carl课程",
     "title": "第 33 课",
     "words": [
       {
@@ -28306,8 +28306,8 @@
     ]
   },
   {
-    "id": "xingrong-34",
-    "category": "星荣课程",
+    "id": "carl-34",
+    "category": "Carl课程",
     "title": "第 34 课",
     "words": [
       {
@@ -28978,8 +28978,8 @@
     ]
   },
   {
-    "id": "xingrong-35",
-    "category": "星荣课程",
+    "id": "carl-35",
+    "category": "Carl课程",
     "title": "第 35 课",
     "words": [
       {
@@ -29590,8 +29590,8 @@
     ]
   },
   {
-    "id": "xingrong-36",
-    "category": "星荣课程",
+    "id": "carl-36",
+    "category": "Carl课程",
     "title": "第 36 课",
     "words": [
       {
@@ -30292,8 +30292,8 @@
     ]
   },
   {
-    "id": "xingrong-37",
-    "category": "星荣课程",
+    "id": "carl-37",
+    "category": "Carl课程",
     "title": "第 37 课",
     "words": [
       {
@@ -30969,8 +30969,8 @@
     ]
   },
   {
-    "id": "xingrong-38",
-    "category": "星荣课程",
+    "id": "carl-38",
+    "category": "Carl课程",
     "title": "第 38 课",
     "words": [
       {
@@ -31986,8 +31986,8 @@
     ]
   },
   {
-    "id": "xingrong-39",
-    "category": "星荣课程",
+    "id": "carl-39",
+    "category": "Carl课程",
     "title": "第 39 课",
     "words": [
       {
@@ -32908,8 +32908,8 @@
     ]
   },
   {
-    "id": "xingrong-40",
-    "category": "星荣课程",
+    "id": "carl-40",
+    "category": "Carl课程",
     "title": "第 40 课",
     "words": [
       {
@@ -33645,8 +33645,8 @@
     ]
   },
   {
-    "id": "xingrong-41",
-    "category": "星荣课程",
+    "id": "carl-41",
+    "category": "Carl课程",
     "title": "第 41 课",
     "words": [
       {
@@ -34427,8 +34427,8 @@
     ]
   },
   {
-    "id": "xingrong-42",
-    "category": "星荣课程",
+    "id": "carl-42",
+    "category": "Carl课程",
     "title": "第 42 课",
     "words": [
       {
@@ -35174,8 +35174,8 @@
     ]
   },
   {
-    "id": "xingrong-43",
-    "category": "星荣课程",
+    "id": "carl-43",
+    "category": "Carl课程",
     "title": "第 43 课",
     "words": [
       {
@@ -35891,8 +35891,8 @@
     ]
   },
   {
-    "id": "xingrong-44",
-    "category": "星荣课程",
+    "id": "carl-44",
+    "category": "Carl课程",
     "title": "第 44 课",
     "words": [
       {
@@ -36783,8 +36783,8 @@
     ]
   },
   {
-    "id": "xingrong-45",
-    "category": "星荣课程",
+    "id": "carl-45",
+    "category": "Carl课程",
     "title": "第 45 课",
     "words": [
       {
@@ -37410,8 +37410,8 @@
     ]
   },
   {
-    "id": "xingrong-46",
-    "category": "星荣课程",
+    "id": "carl-46",
+    "category": "Carl课程",
     "title": "第 46 课",
     "words": [
       {
@@ -38057,8 +38057,8 @@
     ]
   },
   {
-    "id": "xingrong-47",
-    "category": "星荣课程",
+    "id": "carl-47",
+    "category": "Carl课程",
     "title": "第 47 课",
     "words": [
       {
@@ -38709,8 +38709,8 @@
     ]
   },
   {
-    "id": "xingrong-48",
-    "category": "星荣课程",
+    "id": "carl-48",
+    "category": "Carl课程",
     "title": "第 48 课",
     "words": [
       {
@@ -39381,8 +39381,8 @@
     ]
   },
   {
-    "id": "xingrong-49",
-    "category": "星荣课程",
+    "id": "carl-49",
+    "category": "Carl课程",
     "title": "第 49 课",
     "words": [
       {
@@ -40253,8 +40253,8 @@
     ]
   },
   {
-    "id": "xingrong-50",
-    "category": "星荣课程",
+    "id": "carl-50",
+    "category": "Carl课程",
     "title": "第 50 课",
     "words": [
       {
@@ -41040,8 +41040,8 @@
     ]
   },
   {
-    "id": "xingrong-51",
-    "category": "星荣课程",
+    "id": "carl-51",
+    "category": "Carl课程",
     "title": "第 51 课",
     "words": [
       {
@@ -41772,8 +41772,8 @@
     ]
   },
   {
-    "id": "xingrong-52",
-    "category": "星荣课程",
+    "id": "carl-52",
+    "category": "Carl课程",
     "title": "第 52 课",
     "words": [
       {
@@ -41992,8 +41992,8 @@
         "ipa": "/ʃi/ /hæz/ /'ɛvɚ/"
       },
       {
-        "en": "Xingrong has ever",
-        "zh": "星荣曾经...",
+        "en": "carl has ever",
+        "zh": "Carl曾经...",
         "ipa": "/hæz/ /'ɛvɚ/"
       },
       {
@@ -42007,8 +42007,8 @@
         "ipa": "/dɪˈzaɪnd/"
       },
       {
-        "en": "Xingrong has ever designed",
-        "zh": "星荣曾经设计",
+        "en": "carl has ever designed",
+        "zh": "Carl曾经设计",
         "ipa": "/hæz/ /'ɛvɚ/ /dɪˈzaɪnd/"
       },
       {
@@ -42042,13 +42042,13 @@
         "ipa": "/ðə/ /most/ /ˈtʃælɪndʒɪŋ/ /kɔrs/"
       },
       {
-        "en": "Xingrong has ever designed",
-        "zh": "星荣曾经设计",
+        "en": "carl has ever designed",
+        "zh": "Carl曾经设计",
         "ipa": "/hæz/ /'ɛvɚ/ /dɪˈzaɪnd/"
       },
       {
-        "en": "the most challenging course Xingrong has ever designed",
-        "zh": "星荣曾经设计的最有挑战性的课程",
+        "en": "the most challenging course carl has ever designed",
+        "zh": "Carl曾经设计的最有挑战性的课程",
         "ipa": "/ðə/ /most/ /ˈtʃælɪndʒɪŋ/ /kɔrs/ /hæz/ /'ɛvɚ/ /dɪˈzaɪnd/"
       },
       {
@@ -42057,13 +42057,13 @@
         "ipa": "/ðɪs/ /ɪz/"
       },
       {
-        "en": "this is the most challenging course Xingrong has ever designed",
-        "zh": "这是星荣曾经设计的最有挑战性的课程",
+        "en": "this is the most challenging course carl has ever designed",
+        "zh": "这是Carl曾经设计的最有挑战性的课程",
         "ipa": "/ðɪs/ /ɪz/ /ðə/ /most/ /ˈtʃælɪndʒɪŋ/ /kɔrs/ /hæz/ /'ɛvɚ/ /dɪˈzaɪnd/"
       },
       {
-        "en": "Xingrong has designed",
-        "zh": "星荣(已经)设计",
+        "en": "carl has designed",
+        "zh": "Carl(已经)设计",
         "ipa": "/hæz/ /dɪˈzaɪnd/"
       },
       {
@@ -42092,8 +42092,8 @@
         "ipa": "/'sɛvrəl/ /ˈɪŋɡlɪʃ/ /kɔrsɪz/"
       },
       {
-        "en": "Xingrong has designed several English courses",
-        "zh": "星荣(已经)设计了多个英文课程",
+        "en": "carl has designed several English courses",
+        "zh": "Carl(已经)设计了多个英文课程",
         "ipa": "/hæz/ /dɪˈzaɪnd/ /'sɛvrəl/ /ˈɪŋɡlɪʃ/ /kɔrsɪz/"
       },
       {
@@ -42197,8 +42197,8 @@
         "ipa": "/ʃi/ /hæz/ /'fɪnɪʃt/ /hɚ/ /ˈprɑdʒɛkt/"
       },
       {
-        "en": "Xingrong has finished his project",
-        "zh": "星荣(已经)完成了他的项目",
+        "en": "carl has finished his project",
+        "zh": "Carl(已经)完成了他的项目",
         "ipa": "/hæz/ /'fɪnɪʃt/ /hɪz/ /ˈprɑdʒɛkt/"
       },
       {
@@ -42499,8 +42499,8 @@
     ]
   },
   {
-    "id": "xingrong-53",
-    "category": "星荣课程",
+    "id": "carl-53",
+    "category": "Carl课程",
     "title": "第 53 课",
     "words": [
       {
@@ -43281,8 +43281,8 @@
     ]
   },
   {
-    "id": "xingrong-54",
-    "category": "星荣课程",
+    "id": "carl-54",
+    "category": "Carl课程",
     "title": "第 54 课",
     "words": [
       {
@@ -44068,8 +44068,8 @@
     ]
   },
   {
-    "id": "xingrong-55",
-    "category": "星荣课程",
+    "id": "carl-55",
+    "category": "Carl课程",
     "title": "第 55 课",
     "words": [
       {
