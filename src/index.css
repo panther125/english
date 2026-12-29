@@ -3651,19 +3651,6 @@ html[data-theme='dark'] .jlb-mobile-coupon span {
   background: hsl(var(--primary));
 }
 
-.jlb-buddy-card {
-  padding: 14px;
-  border: 1px solid hsl(var(--border));
-  border-radius: var(--radius);
-  background: hsl(var(--card));
-}
-
-.jlb-buddy-card__heading {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
 .jlb-section-icon {
   display: inline-flex;
   align-items: center;
@@ -3692,76 +3679,6 @@ html[data-theme='dark'] .jlb-mobile-coupon span {
 .jlb-section-icon--orange {
   background: hsl(25 95% 53% / 0.11);
   color: hsl(25 86% 50%);
-}
-
-.jlb-buddy-card__heading h2 {
-  font-size: 0.875rem;
-  font-weight: 650;
-}
-
-.jlb-buddy-card__heading p {
-  margin-top: 1px;
-  color: hsl(var(--muted-foreground));
-  font-size: 0.75rem;
-}
-
-.jlb-buddy-card__body {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-top: 12px;
-  padding-top: 12px;
-  border-top: 1px solid hsl(var(--border));
-}
-
-.jlb-buddy-avatars {
-  display: flex;
-  align-items: center;
-  flex: 0 0 auto;
-}
-
-.jlb-buddy-avatar {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 2px solid hsl(var(--card));
-  font-size: 0.6875rem;
-  font-weight: 700;
-}
-
-.jlb-buddy-avatar--me {
-  z-index: 1;
-  background: hsl(var(--primary));
-  color: #fff;
-}
-
-.jlb-buddy-avatar--friend {
-  margin-left: -8px;
-  background: hsl(var(--muted));
-  color: hsl(var(--muted-foreground));
-}
-
-.jlb-buddy-card__progress {
-  min-width: 0;
-  flex: 1;
-}
-
-.jlb-buddy-card__progress > div:first-child {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 5px;
-  color: hsl(var(--muted-foreground));
-  font-size: 0.6875rem;
-}
-
-.jlb-buddy-card__progress strong {
-  color: hsl(var(--foreground));
-  font-size: 0.6875rem;
-  font-variant-numeric: tabular-nums;
 }
 
 .jlb-panel {
@@ -7146,18 +7063,6 @@ html[data-theme='dark'] .jlb-voice-error {
 
   .jlb-milestone-card .jlb-button {
     margin-left: 54px;
-  }
-
-  .jlb-buddy-card__body {
-    flex-wrap: wrap;
-  }
-
-  .jlb-buddy-card__progress {
-    min-width: 120px;
-  }
-
-  .jlb-buddy-card__body .jlb-button {
-    width: 100%;
   }
 
   .jlb-profile-card__content {

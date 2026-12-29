@@ -1,0 +1,329 @@
+/* =========================================================
+   句乐部 · 紫色精修 Purple Refined
+   保留品牌紫与全部 DOM / 布局 / 交互；仅精修色彩层级、
+   卡片质感、课程封面语言与排版密度。
+   ========================================================= */
+
+:root {
+  /* 品牌紫从荧光 273 100% 60% 收敛为有层次的紫墨体系 */
+  --primary: 266 64% 50%;
+  --primary-hover: 266 68% 42%;
+  --primary-foreground: 0 0% 100%;
+  --primary-soft: 266 76% 97.5%;
+  --primary-border: 266 46% 88%;
+
+  --background: 258 28% 98.6%;
+  --foreground: 260 22% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 260 22% 12%;
+  --foreground-strong: 260 28% 13%;
+  --foreground-deep: 260 14% 34%;
+  --muted-foreground: 258 10% 44%;
+  --secondary: 258 20% 96.5%;
+  --muted: 258 20% 96.5%;
+  --accent: 266 76% 97.5%;
+  --accent-foreground: 260 22% 14%;
+
+  --border: 260 17% 90%;
+  --input: 260 17% 88%;
+  --ring: 266 64% 50%;
+  --coin: 37 90% 48%;
+
+  --radius: 0.5rem;
+  --shadow-card: 0 1px 2px rgba(45, 24, 88, 0.035), 0 5px 18px rgba(45, 24, 88, 0.035);
+  --shadow-raised: 0 2px 5px rgba(45, 24, 88, 0.05), 0 10px 26px rgba(45, 24, 88, 0.06);
+}
+
+/* ---------- 全局字体与层级 ---------- */
+body {
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+.jlb-page-heading h1,
+.jlb-page-heading h2,
+.jlb-panel__header h2,
+.jlb-section-header h2,
+.jlb-course-detail__section-heading,
+.jlb-library-card__body h2,
+.jlb-course-pack__title-row h3 {
+  color: hsl(var(--foreground-strong));
+  font-weight: 700;
+  letter-spacing: -0.022em;
+}
+.jlb-page-heading p,
+.jlb-panel__header p,
+.jlb-section-header p,
+.jlb-library-card__description {
+  color: hsl(var(--muted-foreground));
+}
+
+/* ---------- 侧栏：发丝边界 + 紫墨激活条 ---------- */
+.jlb-sidebar {
+  background: hsl(258 26% 98.8%);
+  border-right-color: hsl(var(--border));
+}
+.jlb-sidebar__brand strong,
+.jlb-sidebar__brand span {
+  color: hsl(var(--foreground-strong));
+}
+.jlb-sidebar__group-label {
+  color: hsl(258 10% 52%);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+.jlb-sidebar__item {
+  color: hsl(var(--foreground-deep));
+  font-size: 0.84375rem;
+  border-radius: 8px;
+}
+.jlb-sidebar__item:hover {
+  background: hsl(var(--primary) / 0.055);
+}
+.jlb-sidebar__item.is-active {
+  background: hsl(var(--primary) / 0.07);
+  color: hsl(var(--primary));
+  font-weight: 650;
+  box-shadow: inset 3px 0 0 hsl(var(--primary));
+}
+.jlb-sidebar__item.is-active svg {
+  color: hsl(var(--primary));
+}
+.jlb-avatar {
+  background: linear-gradient(145deg, #4f2b96, #8246e0);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+.jlb-sidebar__footer {
+  border-top-color: hsl(var(--border));
+}
+
+/* ---------- 按钮：沉稳紫 + 细高光 ---------- */
+.jlb-button {
+  border-radius: 8px;
+}
+.jlb-button--primary {
+  background: linear-gradient(180deg, hsl(266 64% 53%), hsl(266 66% 47%));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 2px rgba(64, 30, 130, 0.16),
+    0 4px 10px rgba(64, 30, 130, 0.1);
+  letter-spacing: 0.005em;
+  font-weight: 600;
+}
+.jlb-button--primary:hover:not(:disabled) {
+  background: linear-gradient(180deg, hsl(266 66% 47%), hsl(266 68% 41%));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 3px 10px rgba(64, 30, 130, 0.2);
+}
+.jlb-button--outline,
+.jlb-icon-button {
+  border-color: hsl(var(--border));
+  box-shadow: 0 1px 2px rgba(45, 24, 88, 0.025);
+}
+
+/* ---------- 卡片：统一发丝边框与柔影 ---------- */
+.jlb-panel,
+.jlb-review-entry,
+.jlb-course-pack,
+.jlb-library-card,
+.jlb-course-detail__hero,
+.jlb-stat-card,
+.jlb-settings-card,
+.jlb-word-tile,
+.jlb-editor-card,
+.jlb-reader-panel {
+  border-color: hsl(var(--border));
+  box-shadow: var(--shadow-card);
+  border-radius: 12px;
+}
+.jlb-course-pack:hover,
+.jlb-library-card:hover {
+  box-shadow: var(--shadow-raised);
+}
+.jlb-muted-card,
+.jlb-task,
+.jlb-heatmap__body,
+.jlb-today-goal {
+  background: hsl(258 24% 97.5%);
+  border: 1px solid hsl(260 15% 91.5%);
+  border-radius: 10px;
+}
+.jlb-today-goal {
+  background: hsl(var(--primary-soft));
+  border-color: hsl(var(--primary-border));
+}
+
+/* ---------- 图标底：四色收敛为紫系两档，金币暖黄保留 ---------- */
+.jlb-section-icon--purple,
+.jlb-section-icon--blue,
+.jlb-section-icon--green,
+.jlb-section-icon--orange,
+.jlb-muted-card__icon--orange,
+.jlb-muted-card__icon--purple,
+.jlb-task__icon--purple,
+.jlb-task__icon--blue,
+.jlb-task__icon--orange,
+.jlb-task__icon--green,
+.jlb-review-entry__icon,
+.jlb-notice-list__icon--green,
+.jlb-notice-list__icon--purple {
+  background: hsl(var(--primary) / 0.1);
+  color: hsl(var(--primary));
+}
+.jlb-task__icon--blue,
+.jlb-task__icon--green,
+.jlb-section-icon--blue,
+.jlb-section-icon--green {
+  background: hsl(var(--primary) / 0.14);
+}
+.jlb-wallet__icon,
+.jlb-task-center__badge,
+.jlb-task__title span,
+.jlb-special-task__icon {
+  background: hsl(var(--coin) / 0.12);
+  color: hsl(32 78% 38%);
+}
+.jlb-action-banner__icon,
+.jlb-course-chapter__icon,
+.jlb-empty-state__icon {
+  color: hsl(var(--primary));
+}
+
+/* ---------- 里程碑 / 邀请卡：一淡一深，建立首页节奏 ---------- */
+.jlb-milestone-card {
+  background: linear-gradient(105deg, hsl(var(--primary) / 0.085), hsl(var(--card)) 68%);
+  border: 1px solid hsl(var(--primary-border));
+  box-shadow: var(--shadow-card);
+}
+.jlb-milestone-card__icon {
+  box-shadow: none;
+}
+.jlb-milestone-card__track {
+  background: hsl(var(--primary) / 0.12);
+}
+.jlb-invite-card {
+  background: linear-gradient(140deg, #2f1f55 0%, #54309e 56%, #7d4bd8 100%);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(52, 26, 108, 0.16);
+}
+.jlb-invite-card h2 {
+  color: #fff;
+}
+.jlb-invite-card p {
+  color: rgba(255, 255, 255, 0.78);
+}
+.jlb-invite-card button {
+  color: #fff;
+}
+.jlb-invite-card__glow {
+  background: radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.24), transparent 60%);
+}
+.jlb-invite-card__icon,
+.jlb-mobile-coupon__icon {
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+.jlb-share-card,
+.jlb-mobile-coupon {
+  background: hsl(var(--primary-soft));
+  border: 1px solid hsl(var(--primary-border));
+  box-shadow: none;
+}
+.jlb-course-pack--add {
+  background: hsl(258 24% 98.8%);
+  border: 1px dashed hsl(var(--primary-border));
+  box-shadow: none;
+}
+
+/* ---------- 课程封面：8 色糖果渐变 → 统一紫墨书封 ---------- */
+.course-cover {
+  /* 借原分类色的淡色相暗示，整体锁在紫墨家族，保留课程辨识度 */
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--cover-from) 24%, #342058) 0%,
+    color-mix(in srgb, var(--cover-to) 28%, #6c40c6) 100%
+  );
+  color: #fff;
+  border-radius: 8px;
+  aspect-ratio: 16 / 8.4;
+  padding: 13px 15px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.course-cover__orb,
+.course-cover__grid {
+  display: none;
+}
+/* 克制的书封纹样：右上柔光 + 斜向发丝线 + 底部细分隔 */
+.course-cover::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -45%;
+  right: -16%;
+  width: 74%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.26), transparent 66%);
+}
+.course-cover::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 15%;
+  width: 1px;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent 90%);
+  transform: rotate(24deg);
+  transform-origin: top center;
+}
+.course-cover__label {
+  padding: 3px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.625rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  backdrop-filter: none;
+}
+.course-cover__title {
+  font-size: clamp(0.75rem, 1.3vw, 0.97rem);
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  text-shadow: none;
+}
+.course-cover__meta {
+  margin-top: 4px;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.5625rem;
+  letter-spacing: 0.1em;
+}
+.course-cover--compact {
+  aspect-ratio: auto;
+  padding: 9px 11px;
+}
+
+/* ---------- 进度 / 打卡 / 热力 ---------- */
+.jlb-progress > span,
+.jlb-milestone-card__track span,
+.jlb-week-day__box.is-checked,
+.jlb-calendar-day.is-checked,
+.jlb-today-goal__icon {
+  background: hsl(var(--primary));
+}
+.jlb-week-day__box,
+.jlb-heat-cell {
+  border: 1px solid hsl(var(--border));
+}
+.jlb-heat-cell--low { background: hsl(var(--primary) / 0.12); }
+.jlb-heat-cell--moderate { background: hsl(var(--primary) / 0.28); }
+.jlb-heat-cell--high { background: hsl(var(--primary) / 0.52); }
+.jlb-heat-cell--higher { background: hsl(var(--primary) / 0.78); }
+.jlb-today-goal__done {
+  color: hsl(var(--primary));
+}
+
+/* ---------- 练习舞台：词性功能色不动，仅 HUD 轻微呼应 ---------- */
+.stage-progress__fill {
+  background: #a78bfa;
+}

@@ -403,46 +403,6 @@ export const HomeDashboard: React.FC<Props> = ({
             </button>
           </section>
 
-          <section className="jlb-buddy-card">
-            <div className="jlb-buddy-card__heading">
-              <span className="jlb-section-icon jlb-section-icon--blue">
-                <Icon name="users" size={18} />
-              </span>
-              <div>
-                <h2>学习搭子</h2>
-                <p>和同桌一起完成本周学习计划</p>
-              </div>
-            </div>
-            <div className="jlb-buddy-card__body">
-              <div className="jlb-buddy-avatars">
-                <span className="jlb-buddy-avatar jlb-buddy-avatar--me">我</span>
-                <span className="jlb-buddy-avatar jlb-buddy-avatar--friend">
-                  <Icon name="plus" size={17} />
-                </span>
-              </div>
-              <div className="jlb-buddy-card__progress">
-                <div>
-                  <span>本周学习</span>
-                  <strong>{Math.min(weekDays.filter((day) => day.checked).length, 7)} / 7 天</strong>
-                </div>
-                <div className="jlb-progress">
-                  <span
-                    style={{
-                      width: `${(weekDays.filter((day) => day.checked).length / 7) * 100}%`,
-                    }}
-                  />
-                </div>
-              </div>
-              <button
-                type="button"
-                className="jlb-button jlb-button--outline jlb-button--small"
-                onClick={() => onNavigate('invite')}
-              >
-                邀请同桌
-              </button>
-            </div>
-          </section>
-
           <div className="jlb-home__two-column">
             <section className="jlb-panel jlb-checkin">
               <header className="jlb-panel__header">

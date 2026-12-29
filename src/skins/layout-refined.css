@@ -1,0 +1,328 @@
+/* =========================================================
+   句乐部 · 排版精修 Layout Refined
+   叠加于 skin-purple-refined.css 之上；本文件只改版式：
+   8px 间距刻度 / 版心 / 字体比例阶梯 / 栅格比例 / 卡片呼吸
+   不新增功能、不改 DOM、不改任何颜色值。
+   ========================================================= */
+
+/* ---------- 1. 版心：给页面真正的页边距 ---------- */
+.jlb-home {
+  padding: 20px;
+}
+@media (min-width: 1024px) {
+  .jlb-home {
+    padding: 26px 30px 48px;
+  }
+}
+.jlb-home__grid {
+  gap: 20px;
+  grid-template-columns: minmax(0, 1fr) 288px;
+}
+.jlb-home__main,
+.jlb-home__side {
+  gap: 16px;
+}
+.jlb-home__two-column {
+  gap: 18px;
+}
+.jlb-library,
+.jlb-secondary-page {
+  max-width: 1320px;
+  padding: 26px 24px 48px;
+}
+@media (min-width: 1280px) {
+  .jlb-library,
+  .jlb-secondary-page {
+    padding: 30px 34px 60px;
+  }
+}
+.jlb-course-detail {
+  max-width: 1240px;
+  padding: 24px 24px 56px;
+}
+@media (min-width: 1280px) {
+  .jlb-course-detail {
+    padding: 30px 34px 64px;
+  }
+}
+
+/* ---------- 2. 侧栏：舒展的行高与分组节奏 ---------- */
+.jlb-sidebar {
+  width: 248px;
+  flex-basis: 248px;
+}
+.jlb-sidebar__brand {
+  height: 64px;
+  padding: 0 14px 0 18px;
+}
+.jlb-sidebar__nav {
+  padding: 10px 12px 18px;
+}
+.jlb-sidebar__group {
+  gap: 4px;
+  margin-top: 20px;
+}
+.jlb-sidebar__group--primary {
+  margin-top: 6px;
+}
+.jlb-sidebar__group-label {
+  padding: 0 10px 8px;
+  letter-spacing: 0.08em;
+}
+.jlb-sidebar__item {
+  height: 38px;
+  gap: 11px;
+  padding: 0 11px;
+  font-size: 0.85rem;
+}
+.jlb-sidebar__footer {
+  padding: 12px;
+}
+
+/* ---------- 3. 字体比例阶梯：H1 / H2 / 正文 / 辅助 ---------- */
+.jlb-page-heading {
+  margin-bottom: 26px;
+  gap: 20px;
+}
+.jlb-page-heading__eyebrow {
+  margin-bottom: 8px;
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+}
+.jlb-page-heading h1 {
+  font-size: clamp(1.5rem, 2.1vw, 1.8rem);
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.jlb-page-heading p {
+  margin-top: 7px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.jlb-panel {
+  padding: 20px 22px;
+  border-radius: 14px;
+}
+@media (max-width: 767px) {
+  .jlb-home {
+    padding: 12px;
+  }
+  .jlb-panel {
+    padding: 16px;
+  }
+}
+.jlb-panel__header {
+  margin-bottom: 16px;
+  gap: 14px;
+}
+.jlb-panel__header h2,
+.jlb-section-header h2,
+.jlb-milestone-card h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+.jlb-panel__header p,
+.jlb-section-header p {
+  margin-top: 4px;
+  font-size: 0.75rem;
+  line-height: 1.5;
+}
+.jlb-section-header {
+  margin-bottom: 16px;
+  align-items: flex-end;
+}
+.jlb-course-detail__section-heading {
+  margin-bottom: 16px;
+}
+.jlb-course-detail__section-heading h2 {
+  font-size: 1.125rem;
+}
+.jlb-course-detail__section-heading p {
+  margin-top: 4px;
+  font-size: 0.75rem;
+}
+
+/* ---------- 4. 首页组件内部节奏 ---------- */
+.jlb-milestone-card {
+  padding: 16px 18px;
+}
+.jlb-muted-card {
+  gap: 12px;
+  padding: 12px 14px;
+}
+.jlb-task {
+  gap: 12px;
+  min-height: 64px;
+  padding: 10px 12px;
+}
+.jlb-task__icon {
+  width: 38px;
+  height: 38px;
+}
+.jlb-task-list {
+  gap: 8px;
+}
+.jlb-checkin__stats {
+  gap: 10px;
+}
+.jlb-today-goal {
+  margin-top: 12px;
+  padding: 12px 14px;
+}
+.jlb-button {
+  min-height: 36px;
+  padding: 0 16px;
+}
+.jlb-button--small {
+  min-height: 30px;
+  padding: 0 11px;
+}
+
+/* ---------- 5. 课程库：收矮封面、放大文字、拉开栅格 ---------- */
+.jlb-library-grid {
+  gap: 20px;
+}
+/* 1440 宽保持 3 列大卡，避免 4 列过窄 */
+@media (min-width: 1440px) {
+  .jlb-library-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1680px) {
+  .jlb-library-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.jlb-library-card {
+  border-radius: 14px;
+}
+.jlb-library-card__cover {
+  aspect-ratio: 16 / 7.4;
+}
+/* 封面容器比例由外层决定，内层 100% 填满，避免自身比例导致右侧露白 */
+.jlb-library-card__cover .course-cover,
+.jlb-course-pack__cover .course-cover,
+.jlb-course-detail__cover .course-cover {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+.jlb-library-card__body {
+  padding: 16px 18px 18px;
+}
+.jlb-library-card__meta {
+  font-size: 0.6875rem;
+}
+.jlb-library-card h2 {
+  margin-top: 8px;
+  font-size: 0.96875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.015em;
+}
+.jlb-library-card__description {
+  margin-top: 6px;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+.jlb-library-card__progress-label {
+  margin: 16px 0 7px;
+  font-size: 0.6875rem;
+}
+.jlb-library-card .jlb-button {
+  min-height: 38px;
+}
+.jlb-library__toolbar {
+  margin-bottom: 18px;
+  gap: 12px;
+}
+.jlb-library__tabs {
+  gap: 6px;
+}
+.jlb-library__tabs button {
+  padding: 0 12px;
+  font-size: 0.8125rem;
+}
+
+/* 首页「我的课程包」四列栅格同样收紧密度 */
+.jlb-course-grid {
+  gap: 16px;
+}
+.jlb-course-pack__body {
+  padding: 14px 16px 16px;
+}
+.jlb-course-pack__title-row h3 {
+  font-size: 0.9375rem;
+}
+.jlb-course-pack__meta {
+  margin-top: 5px;
+  font-size: 0.6875rem;
+}
+
+/* ---------- 6. 课程详情：封面与信息栏比例重排 ---------- */
+.jlb-course-detail__breadcrumb {
+  margin-bottom: 20px;
+  font-size: 0.75rem;
+}
+@media (min-width: 820px) {
+  .jlb-course-detail__hero {
+    grid-template-columns: minmax(280px, 0.86fr) minmax(0, 1.14fr);
+    align-items: center;
+    gap: 36px;
+    padding: 28px 30px;
+    border-radius: 16px;
+  }
+}
+.jlb-course-detail__cover {
+  border-radius: 10px;
+}
+.jlb-course-detail__eyebrow {
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+.jlb-course-detail__summary h1 {
+  margin-top: 8px;
+  font-size: clamp(1.45rem, 2.2vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+.jlb-course-detail__summary > p {
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+}
+.jlb-course-detail__stats {
+  margin-top: 16px;
+  gap: 16px;
+}
+.jlb-course-detail__progress {
+  margin-top: 20px;
+}
+.jlb-course-detail__progress-label {
+  margin-bottom: 8px;
+}
+.jlb-course-detail__section {
+  margin-top: 32px;
+}
+.jlb-course-detail__samples {
+  border-radius: 14px;
+}
+.jlb-course-detail__samples > div {
+  padding: 15px 20px;
+}
+.jlb-course-detail__samples strong {
+  font-size: 0.875rem;
+  font-weight: 650;
+  line-height: 1.5;
+}
+.jlb-course-detail__samples span {
+  margin-top: 4px;
+  font-size: 0.75rem;
+  line-height: 1.55;
+}
+.jlb-course-chapter {
+  padding: 13px 16px;
+}

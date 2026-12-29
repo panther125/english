@@ -31,9 +31,6 @@ const CourseDetail = lazy(() =>
 const Playground = lazy(() =>
   import('./components/Playground').then((module) => ({ default: module.Playground }))
 );
-const WordDashboard = lazy(() =>
-  import('./components/WordDashboard').then((module) => ({ default: module.WordDashboard }))
-);
 const ReaderView = lazy(() =>
   import('./components/ReaderView').then((module) => ({ default: module.ReaderView }))
 );
@@ -98,6 +95,7 @@ const MOVIE_COURSES_MIGRATION_KEY = 'julebu_movie_courses_added_v1';
 const HIGH_FREQUENCY_MIGRATION_KEY = 'julebu_high_frequency_course_added_v1';
 const EXAM_ESSAY_MIGRATION_KEY = 'julebu_exam_essay_courses_added_v1';
 const SCENARIO_MERGE_MIGRATION_KEY = 'julebu_scenario_courses_merged_v1';
+const EXTRA_COURSES_MIGRATION_KEY = 'julebu_extra_courses_added_v1';
 const HIGH_FREQUENCY_COURSE_ID = 'high-frequency-function-words';
 
 function mergeUnique(base: string[], extra: string[]): string[] {
@@ -152,6 +150,10 @@ function resolveMyCourseIds(catalog: CourseSummary[]): string[] {
       .map((course) => course.id);
     ids = mergeUnique(ids, scenarioIds);
     localStorage.setItem(SCENARIO_MERGE_MIGRATION_KEY, '1');
+  }
+  if (!localStorage.getItem(EXTRA_COURSES_MIGRATION_KEY)) {
+    ids = mergeUnique(ids, collectionIds('extra'));
+    localStorage.setItem(EXTRA_COURSES_MIGRATION_KEY, '1');
   }
   return mergeUnique(ids, customIds);
 }
@@ -494,28 +496,14 @@ function App() {
       : activeState.course;
     const practiceStartIndex = activeState.startIndex;
 
-    if (activeState.mode === 'themes' || activeState.mode === 'movie') {
-      return (
-        <div className="app-shell">
-          <Suspense fallback={<PageLoading label="正在加载练习页面…" />}>
-            <Playground
-              course={practiceCourse}
-              mode={activeState.mode}
-              onBack={handleBack}
-              onFinish={handleFinish}
-              startIndex={practiceStartIndex}
-              onProgressUpdate={handleProgressUpdate}
-            />
-          </Suspense>
-        </div>
-      );
-    }
     return (
       <div className="app-shell">
-        <Suspense fallback={<PageLoading label="正在加载听写页面…" />}>
-          <WordDashboard
+        <Suspense fallback={<PageLoading label="正在加载练习页面…" />}>
+          <Playground
             course={practiceCourse}
+            mode={activeState.mode}
             onBack={handleBack}
+            onFinish={handleFinish}
             startIndex={practiceStartIndex}
             onProgressUpdate={handleProgressUpdate}
           />
