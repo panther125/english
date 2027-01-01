@@ -862,9 +862,9 @@ const GenericPage: React.FC<{
             <button
               type="button"
               className="jlb-button jlb-button--primary"
-              onClick={() => onNavigate('mall')}
+              onClick={() => onNavigate('courses')}
             >
-              浏览全部课程
+              前往学习中心
             </button>
           )}
         </section>
@@ -944,7 +944,7 @@ export const SecondaryView: React.FC<Props> = ({
   const startLearning = () => {
     const first = courseEntries.find((entry) => myCourseIds.includes(entry.id)) ?? courseEntries[0];
     if (first) onSelectCourse(first, first.mode);
-    else onNavigate('mall');
+    else onNavigate('courses');
   };
 
   return (

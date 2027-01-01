@@ -349,8 +349,18 @@ export const Playground: React.FC<Props> = ({
         spellCheck={false}
         value=""
         onChange={(e) => {
-          const char = e.target.value.slice(-1);
-          if (char) handleInputChar(char);
+          const value = e.target.value;
+          if (value) {
+            for (const rawChar of value) {
+              const char =
+                rawChar === '\n' || rawChar === '\r'
+                  ? 'Enter'
+                  : rawChar === '\t'
+                    ? ' '
+                    : rawChar;
+              handleInputChar(char);
+            }
+          }
           e.target.value = '';
         }}
       />

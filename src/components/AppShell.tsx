@@ -12,7 +12,7 @@ export type AppView =
   | 'home'
   | 'courses'
   | 'analytics'
-  | 'mall'
+  | 'essays'
   | 'reader'
   | 'review'
   | 'wordbook'
@@ -22,7 +22,8 @@ export type AppView =
   | 'settings'
   | 'invite'
   | 'redeem'
-  | 'help';
+  | 'help'
+  | 'admin';
 
 interface NavItem {
   view: AppView;
@@ -34,7 +35,7 @@ const PRIMARY_NAV: NavItem[] = [
   { view: 'home', label: '主页', icon: 'home' },
   { view: 'courses', label: '我的课程包', icon: 'bookOpen' },
   { view: 'analytics', label: '成长分析', icon: 'chart' },
-  { view: 'mall', label: '课程包商城', icon: 'store' },
+  { view: 'essays', label: '作文赏析', icon: 'edit' },
   { view: 'reader', label: '阅读端', icon: 'book' },
 ];
 
@@ -45,10 +46,14 @@ const STUDY_NAV: NavItem[] = [
   { view: 'muted', label: '免练词句', icon: 'eyeOff' },
 ];
 
+const ADMIN_NAV: NavItem[] = [
+  { view: 'admin', label: '上传句子', icon: 'upload' },
+];
+
 const MOBILE_NAV: NavItem[] = [
   { view: 'home', label: '主页', icon: 'home' },
   { view: 'courses', label: '课程', icon: 'bookOpen' },
-  { view: 'mall', label: '课程包商城', icon: 'store' },
+  { view: 'essays', label: '作文赏析', icon: 'edit' },
   { view: 'analytics', label: '成长', icon: 'chart' },
   { view: 'profile', label: '我的', icon: 'user' },
 ];
@@ -57,7 +62,7 @@ const PAGE_TITLES: Record<AppView, string> = {
   home: '主页',
   courses: '我的课程包',
   analytics: '成长分析',
-  mall: '课程包商城',
+  essays: '作文赏析',
   reader: '阅读端',
   review: '复习本',
   wordbook: '生词本',
@@ -68,6 +73,7 @@ const PAGE_TITLES: Record<AppView, string> = {
   invite: '邀请好友',
   redeem: '兑换码',
   help: '帮助与反馈',
+  admin: '管理员上传',
 };
 
 interface Props {
@@ -180,6 +186,7 @@ export const AppShell: React.FC<Props> = ({ currentView, onNavigate, coins, chil
             ))}
           </div>
           {renderNavGroup('学习积累', STUDY_NAV)}
+          {renderNavGroup('管理', ADMIN_NAV)}
         </nav>
 
         <div className="jlb-sidebar__footer">

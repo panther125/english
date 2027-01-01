@@ -3,12 +3,12 @@ import type { CourseSummary } from '../types';
 import type { AppView } from './AppShell';
 import type { PracticeMode } from '../hooks/useLearningActivity';
 import { CUSTOM_COURSE_CATEGORY } from '../hooks/useCustomCourses';
+import { ADMIN_SENTENCE_CATEGORY } from '../hooks/useAdminSentenceCourses';
 import { getCourseProgressStats, type CourseProgress } from '../hooks/useLocalProgress';
 import { CourseCover } from './CourseCover';
 import { Icon, type IconName } from './Icon';
 
 interface Props {
-  variant: 'courses' | 'mall';
   courseEntries: CourseSummary[];
   myCourseIds: string[];
   progress: Record<string, CourseProgress>;
@@ -18,7 +18,14 @@ interface Props {
   onNavigate: (view: AppView) => void;
 }
 
-type CourseFilter = 'all' | 'university' | 'literature' | 'movies' | 'exam' | PracticeMode;
+type CourseFilter =
+  | 'all'
+  | 'university'
+  | 'literature'
+  | 'movies'
+  | 'exam'
+  | PracticeMode
+  | 'admin';
 
 const MODE_TABS: Array<{ key: CourseFilter; label: string; icon: IconName }> = [
   { key: 'all', label: '全部', icon: 'bookOpen' },
@@ -28,12 +35,12 @@ const MODE_TABS: Array<{ key: CourseFilter; label: string; icon: IconName }> = [
   { key: 'exam', label: '考试作文', icon: 'edit' },
   { key: 'themes', label: '主题句式', icon: 'sparkles' },
   { key: 'dictation', label: '场景单词', icon: 'book' },
+  { key: 'admin', label: ADMIN_SENTENCE_CATEGORY, icon: 'upload' },
 ];
 
 const PAGE_SIZE = 12;
 
 export const CourseLibrary: React.FC<Props> = ({
-  variant,
   courseEntries,
   myCourseIds,
   progress,
@@ -49,8 +56,14 @@ export const CourseLibrary: React.FC<Props> = ({
   const filteredEntries = useMemo(() => {
     const keyword = search.trim().toLowerCase();
     return courseEntries.filter((entry) => {
-      if (variant === 'mall' && entry.category === CUSTOM_COURSE_CATEGORY) return false;
-      if (variant === 'courses' && !myCourseIds.includes(entry.id)) return false;
+      const isAdminEntry =
+        entry.collection === 'admin' ||
+        entry.category === ADMIN_SENTENCE_CATEGORY;
+      if (mode === 'admin') {
+        if (!isAdminEntry) return false;
+      } else if (!myCourseIds.includes(entry.id)) {
+        return false;
+      }
       if (mode === 'university' && entry.category !== '大学英语') return false;
       if (mode === 'literature' && entry.category !== '文学经典') return false;
       if (mode === 'movies' && entry.category !== '影视英语') return false;
@@ -61,6 +74,7 @@ export const CourseLibrary: React.FC<Props> = ({
         mode !== 'literature' &&
         mode !== 'movies' &&
         mode !== 'exam' &&
+        mode !== 'admin' &&
         entry.mode !== mode
       ) {
         return false;
@@ -71,12 +85,9 @@ export const CourseLibrary: React.FC<Props> = ({
         entry.category.toLowerCase().includes(keyword)
       );
     });
-  }, [courseEntries, mode, myCourseIds, search, variant]);
+  }, [courseEntries, mode, myCourseIds, search]);
   const visibleEntries = filteredEntries.slice(0, visibleCount);
   const hasMore = filteredEntries.length > visibleEntries.length;
-  const catalogCount = courseEntries.filter(
-    (entry) => entry.category !== CUSTOM_COURSE_CATEGORY
-  ).length;
 
   const completedCount = courseEntries.filter(
     (entry) => myCourseIds.includes(entry.id) && progress[entry.id]?.completed
@@ -87,15 +98,11 @@ export const CourseLibrary: React.FC<Props> = ({
       <header className="jlb-page-heading">
         <div>
           <span className="jlb-page-heading__eyebrow">
-            <Icon name={variant === 'mall' ? 'store' : 'bookOpen'} size={15} />
-            {variant === 'mall' ? '课程包商城' : '学习中心'}
+            <Icon name="bookOpen" size={15} />
+            学习中心
           </span>
-          <h1>{variant === 'mall' ? '发现适合你的课程包' : '我的课程包'}</h1>
-          <p>
-            {variant === 'mall'
-              ? `共 ${catalogCount} 个课程包，全部开放且支持本地离线学习。`
-              : `已加入 ${myCourseIds.length} 个课程包，已完成 ${completedCount} 个，数量不限。`}
-          </p>
+          <h1>我的课程包</h1>
+          <p>已加入 {myCourseIds.length} 个课程包，已完成 {completedCount} 个，数量不限。</p>
         </div>
         <div className="jlb-page-heading__actions">
           <button
@@ -106,25 +113,14 @@ export const CourseLibrary: React.FC<Props> = ({
             <Icon name="settings" size={16} />
             发音设置
           </button>
-          {variant === 'courses' ? (
-            <button
-              type="button"
-              className="jlb-button jlb-button--primary"
-              onClick={() => onNavigate('mall')}
-            >
-              <Icon name="cart" size={16} />
-              课程包商城
-            </button>
-          ) : (
-            <button
-              type="button"
-              className="jlb-button jlb-button--primary"
-              onClick={() => onNavigate('courses')}
-            >
-              <Icon name="play" size={16} />
-              开始学习
-            </button>
-          )}
+          <button
+            type="button"
+            className="jlb-button jlb-button--primary"
+            onClick={() => onNavigate('essays')}
+          >
+            <Icon name="edit" size={16} />
+            作文赏析
+          </button>
         </div>
       </header>
 
@@ -159,19 +155,19 @@ export const CourseLibrary: React.FC<Props> = ({
         </label>
       </div>
 
-      {variant === 'courses' && myCourseIds.length === 0 ? (
+      {myCourseIds.length === 0 ? (
         <div className="jlb-empty-state">
           <span className="jlb-empty-state__icon">
             <Icon name="bookOpen" size={30} />
           </span>
           <h2>还没有添加课程包</h2>
-          <p>课程库中的全部课程均已开放，可随时加入并开始学习。</p>
+          <p>可以先到作文赏析阅读双语范文，课程包会默认加入学习中心。</p>
           <button
             type="button"
             className="jlb-button jlb-button--primary"
-            onClick={() => onNavigate('mall')}
+            onClick={() => onNavigate('essays')}
           >
-            前往课程包商城
+            浏览作文赏析
             <Icon name="arrowRight" size={15} />
           </button>
         </div>
@@ -189,14 +185,17 @@ export const CourseLibrary: React.FC<Props> = ({
             const total = entry.wordCount;
             const stats = progress[entry.id];
             const { done, percent, completed } = getCourseProgressStats(stats, total);
-            const added = myCourseIds.includes(entry.id);
+            const isAdminEntry =
+              entry.collection === 'admin' ||
+              entry.category === ADMIN_SENTENCE_CATEGORY;
+            const added = isAdminEntry || myCourseIds.includes(entry.id);
 
             return (
               <article className="jlb-library-card" key={entry.id}>
                 <div
                   className="jlb-library-card__cover"
                   onClick={() => {
-                    if (added || variant === 'mall') onSelectCourse(entry, entry.mode);
+                    if (added) onSelectCourse(entry, entry.mode);
                   }}
                 >
                   <CourseCover course={entry} />
@@ -206,7 +205,7 @@ export const CourseLibrary: React.FC<Props> = ({
                       已完成
                     </span>
                   )}
-                  {variant === 'courses' && (
+                  {entry.category !== ADMIN_SENTENCE_CATEGORY && (
                     <button
                       type="button"
                       className="jlb-library-card__remove"
@@ -251,9 +250,11 @@ export const CourseLibrary: React.FC<Props> = ({
                       <p className="jlb-library-card__description">
                         {entry.category === '考试作文'
                           ? '按小学、初中、高中、大学分阶段选编范文，逐句练习考试写作表达。'
-                          : entry.category === CUSTOM_COURSE_CATEGORY
-                            ? '从阅读端收藏的句子组成，按自定义课程逐句拼写练习。'
-                            : entry.mode === 'themes'
+                          : entry.category === ADMIN_SENTENCE_CATEGORY
+                            ? '由管理员上传的句子组成，逐句练习拼写、听写与整句输入。'
+                            : entry.category === CUSTOM_COURSE_CATEGORY
+                              ? '从阅读端收藏的句子组成，按自定义课程逐句拼写练习。'
+                              : entry.mode === 'themes'
                               ? '从核心词汇过渡到整句输入，练习真实表达。'
                               : entry.mode === 'dictation'
                                 ? '按学习阶段和场景分类，先认词再听写。'

@@ -45,6 +45,8 @@ export type IconName =
   | 'compass'
   | 'arrowRight'
   | 'arrowUpRight'
+  | 'upload'
+  | 'lock'
   | 'more';
 
 interface IconProps {
@@ -390,6 +392,22 @@ export const Icon: React.FC<IconProps> = ({
       return (
         <svg {...common}>
           <path d="M7 17 17 7M8 7h9v9" />
+        </svg>
+      );
+    case 'lock':
+      return (
+        <svg {...common}>
+          <rect x="4" y="10" width="16" height="11" rx="2" />
+          <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+          <path d="M12 14v3" />
+        </svg>
+      );
+    case 'upload':
+      return (
+        <svg {...common}>
+          <path d="M12 16V4" />
+          <path d="m7 9 5-5 5 5" />
+          <path d="M4 20h16" />
         </svg>
       );
     case 'more':

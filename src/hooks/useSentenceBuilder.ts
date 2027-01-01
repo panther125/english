@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { useVoiceSettings } from './useVoiceSettings';
 import type { WordItem } from '../types';
 
@@ -18,6 +18,19 @@ export interface SentenceGameState {
   maxCombo: number;
   status: 'idle' | 'playing' | 'finished';
   showHint: boolean;
+}
+
+function tokenizeTypingWords(text: string): string[] {
+  const normalized = text
+    .replace(/[\u2018\u2019\u201A\u201B\u2032\u02BC]/g, "'")
+    .replace(/[\u201C\u201D\u201E\u201F\u2033]/g, ' ')
+    .replace(/[\u2013\u2014\u2015\u2212]/g, ' ');
+
+  return normalized
+    .replace(/[^\p{L}\p{N}'\-\s]/gu, ' ')
+    .split(/\s+/)
+    .map((word) => word.replace(/^['-]+|['-]+$/g, ''))
+    .filter((word) => word.length > 0);
 }
 
 function generateSentenceSteps(words: string[]): string[][] {
@@ -89,9 +102,7 @@ function initGameState(
     return initGameState(words, index + 1, 'word');
   }
 
-  textToType = textToType.replace(/[.,?!;:"]/g, '');
-
-  const fullSentenceWords = textToType.split(' ').filter(w => w);
+  const fullSentenceWords = tokenizeTypingWords(textToType);
 
   let steps: string[][] = [];
   if (phase === 'word') {
@@ -132,14 +143,26 @@ export function useSentenceBuilder(
     initGameState(words, startIndex, 'word')
   );
   const [typedInput, setTypedInput] = useState('');
+  const gameStateRef = useRef(gameState);
+  const typedInputRef = useRef(typedInput);
   const { speak, speakParts, stop: stopSpeech } = useVoiceSettings();
+
+  const applyGameState = useCallback((next: SentenceGameState) => {
+    gameStateRef.current = next;
+    setGameState(next);
+  }, []);
+
+  const applyTypedInput = useCallback((next: string) => {
+    typedInputRef.current = next;
+    setTypedInput(next);
+  }, []);
 
   const jumpToIndex = useCallback((index: number) => {
     if (index >= 0 && index < words.length) {
-       setGameState(initGameState(words, index, 'word'));
-       setTypedInput('');
+       applyGameState(initGameState(words, index, 'word'));
+       applyTypedInput('');
     }
-  }, [words]);
+  }, [applyGameState, applyTypedInput, words]);
 
   const resetGame = useCallback(() => {
     jumpToIndex(startIndex);
@@ -199,49 +222,51 @@ export function useSentenceBuilder(
   }, [gameState.targetWords, playAudio]);
 
   const toggleHint = useCallback(() => {
-    setGameState(prev => ({ ...prev, showHint: !prev.showHint }));
-  }, []);
+    const current = gameStateRef.current;
+    applyGameState({ ...current, showHint: !current.showHint });
+  }, [applyGameState]);
 
   const processCharacter = useCallback((key: string) => {
-      if (gameState.status === 'finished' || !currentRecord) return;
+      const state = gameStateRef.current;
+      const record = words[state.currentRecordIndex] as WordItem | undefined;
+      if (state.status === 'finished' || !record) return;
 
-      if (gameState.status === 'idle') {
-        setGameState((prev) => ({ ...prev, status: 'playing' }));
-      }
-
-      const isLastWordInTarget = gameState.currentWordIndex === gameState.targetWords.length - 1;
+      const baseState =
+        state.status === 'idle' ? { ...state, status: 'playing' as const } : state;
+      const typed = typedInputRef.current;
+      const targetWords = baseState.targetWords;
+      const wordTarget = targetWords[baseState.currentWordIndex] || '';
+      const isLastWordInTarget = baseState.currentWordIndex === targetWords.length - 1;
 
       if (key === ' ' || key === 'Enter') {
-        const isWordMatch = typedInput.toLowerCase() === currentWordTarget.toLowerCase();
+        const isWordMatch = typed.toLowerCase() === wordTarget.toLowerCase();
 
         if (key === ' ' && !isLastWordInTarget) {
            if (!isWordMatch) {
              onTypeError?.();
-             setTypedInput('');
-             setGameState(prev => ({
-               ...prev,
+             applyTypedInput('');
+             applyGameState({
+               ...baseState,
                currentCharIndex: 0,
                hasMistakeOnCurrentWord: true
-             }));
+             });
              return;
            }
            onTypeSuccess?.();
-           setGameState(prev => {
-               const nextCombo = prev.hasMistakeOnCurrentWord ? 0 : prev.combo + 1;
-               const points = prev.hasMistakeOnCurrentWord ? 50 : 100 * (1 + nextCombo * 0.1);
-               return {
-                  ...prev,
-                  completedWords: [...prev.completedWords, currentWordTarget],
-                  currentWordIndex: prev.currentWordIndex + 1,
-                  currentCharIndex: 0,
-                  hasMistakeOnCurrentWord: false,
-                  combo: nextCombo,
-                  maxCombo: Math.max(prev.maxCombo, nextCombo),
-                  totalScore: prev.totalScore + Math.floor(points),
-                  showHint: false
-               };
+           const nextCombo = baseState.hasMistakeOnCurrentWord ? 0 : baseState.combo + 1;
+           const points = baseState.hasMistakeOnCurrentWord ? 50 : 100 * (1 + nextCombo * 0.1);
+           applyGameState({
+              ...baseState,
+              completedWords: [...baseState.completedWords, wordTarget],
+              currentWordIndex: baseState.currentWordIndex + 1,
+              currentCharIndex: 0,
+              hasMistakeOnCurrentWord: false,
+              combo: nextCombo,
+              maxCombo: Math.max(baseState.maxCombo, nextCombo),
+              totalScore: baseState.totalScore + Math.floor(points),
+              showHint: false
            });
-           setTypedInput('');
+           applyTypedInput('');
            return;
         }
         
@@ -249,136 +274,144 @@ export function useSentenceBuilder(
            if (!isWordMatch) {
                // Wrong — silently reset input for this word
                onTypeError?.();
-               setTypedInput('');
-               setGameState(prev => ({
-                 ...prev,
+               applyTypedInput('');
+               applyGameState({
+                 ...baseState,
                  currentCharIndex: 0,
                  hasMistakeOnCurrentWord: true
-               }));
+               });
                return;
            }
 
            // If Enter on non-last word, advance to next word (same as Space)
            if (!isLastWordInTarget) {
               onTypeSuccess?.();
-              setGameState(prev => {
-                  const nextCombo = prev.hasMistakeOnCurrentWord ? 0 : prev.combo + 1;
-                  const points = prev.hasMistakeOnCurrentWord ? 50 : 100 * (1 + nextCombo * 0.1);
-                  return {
-                     ...prev,
-                     completedWords: [...prev.completedWords, currentWordTarget],
-                     currentWordIndex: prev.currentWordIndex + 1,
-                     currentCharIndex: 0,
-                     hasMistakeOnCurrentWord: false,
-                     combo: nextCombo,
-                     maxCombo: Math.max(prev.maxCombo, nextCombo),
-                     totalScore: prev.totalScore + Math.floor(points),
-                     showHint: false
-                  };
+              const nextCombo = baseState.hasMistakeOnCurrentWord ? 0 : baseState.combo + 1;
+              const points = baseState.hasMistakeOnCurrentWord ? 50 : 100 * (1 + nextCombo * 0.1);
+              applyGameState({
+                 ...baseState,
+                 completedWords: [...baseState.completedWords, wordTarget],
+                 currentWordIndex: baseState.currentWordIndex + 1,
+                 currentCharIndex: 0,
+                 hasMistakeOnCurrentWord: false,
+                 combo: nextCombo,
+                 maxCombo: Math.max(baseState.maxCombo, nextCombo),
+                 totalScore: baseState.totalScore + Math.floor(points),
+                 showHint: false
               });
-              setTypedInput('');
+              applyTypedInput('');
               return;
            }
 
            onStepComplete?.(); 
-           setTypedInput('');
-           setGameState((prev) => {
-              const nextCombo = prev.hasMistakeOnCurrentWord ? 0 : prev.combo + 1;
-              const points = prev.hasMistakeOnCurrentWord ? 50 : 100 * (1 + nextCombo * 0.1);
-              
-              if (prev.sentenceStepIndex < prev.sentenceSteps.length - 1) {
-                const nextStep = prev.sentenceStepIndex + 1;
-                return {
-                  ...prev,
-                  sentenceStepIndex: nextStep,
-                  targetWords: prev.sentenceSteps[nextStep],
-                  completedWords: [],
-                  currentWordIndex: 0,
-                  currentCharIndex: 0,
-                  status: 'idle',
-                  combo: nextCombo,
-                  maxCombo: Math.max(prev.maxCombo, nextCombo),
-                  totalScore: prev.totalScore + Math.floor(points),
-                  showHint: false
-                };
-              } else {
-                if (prev.phase === 'sentence') {
-                  const nextRecordIdx = prev.currentRecordIndex + 1;
-                  if (nextRecordIdx >= words.length) {
-                    return { ...prev, status: 'finished', totalScore: prev.totalScore + Math.floor(points), showHint: false };
-                  }
-                  const nextState = initGameState(words, nextRecordIdx, 'word');
-                  nextState.combo = nextCombo;
-                  nextState.maxCombo = Math.max(prev.maxCombo, nextCombo);
-                  nextState.totalScore = prev.totalScore + Math.floor(points);
-                  return nextState;
-                } else {
-                  const hasSentence = !!currentRecord.sentenceEn;
-                  if (hasSentence) {
-                    const nextState = initGameState(words, prev.currentRecordIndex, 'sentence');
-                    nextState.combo = nextCombo;
-                    nextState.maxCombo = Math.max(prev.maxCombo, nextCombo);
-                    nextState.totalScore = prev.totalScore + Math.floor(points);
-                    return nextState;
-                  } else {
-                    const nextRecordIdx = prev.currentRecordIndex + 1;
-                    if (nextRecordIdx >= words.length) {
-                       return { ...prev, status: 'finished', totalScore: prev.totalScore + Math.floor(points), showHint: false };
-                    }
-                    const nextState = initGameState(words, nextRecordIdx, 'word');
-                    nextState.combo = nextCombo;
-                    nextState.maxCombo = Math.max(prev.maxCombo, nextCombo);
-                    nextState.totalScore = prev.totalScore + Math.floor(points);
-                    return nextState;
-                  }
-                }
-              }
-           });
+           applyTypedInput('');
+           const nextCombo = baseState.hasMistakeOnCurrentWord ? 0 : baseState.combo + 1;
+           const points = baseState.hasMistakeOnCurrentWord ? 50 : 100 * (1 + nextCombo * 0.1);
+           const updatedScore = baseState.totalScore + Math.floor(points);
+           if (baseState.sentenceStepIndex < baseState.sentenceSteps.length - 1) {
+             const nextStep = baseState.sentenceStepIndex + 1;
+             applyGameState({
+               ...baseState,
+               sentenceStepIndex: nextStep,
+               targetWords: baseState.sentenceSteps[nextStep],
+               completedWords: [],
+               currentWordIndex: 0,
+               currentCharIndex: 0,
+               status: 'idle',
+               combo: nextCombo,
+               maxCombo: Math.max(baseState.maxCombo, nextCombo),
+               totalScore: updatedScore,
+               showHint: false
+             });
+             return;
+           }
+           if (baseState.phase === 'sentence') {
+             const nextRecordIdx = baseState.currentRecordIndex + 1;
+             if (nextRecordIdx >= words.length) {
+               applyGameState({
+                 ...baseState,
+                 status: 'finished',
+                 totalScore: updatedScore,
+                 showHint: false
+               });
+               return;
+             }
+             const nextState = initGameState(words, nextRecordIdx, 'word');
+             nextState.combo = nextCombo;
+             nextState.maxCombo = Math.max(baseState.maxCombo, nextCombo);
+             nextState.totalScore = updatedScore;
+             applyGameState(nextState);
+             return;
+           }
+           const hasSentence = !!record.sentenceEn;
+           if (hasSentence) {
+             const nextState = initGameState(words, baseState.currentRecordIndex, 'sentence');
+             nextState.combo = nextCombo;
+             nextState.maxCombo = Math.max(baseState.maxCombo, nextCombo);
+             nextState.totalScore = updatedScore;
+             applyGameState(nextState);
+             return;
+           }
+           const nextRecordIdx = baseState.currentRecordIndex + 1;
+           if (nextRecordIdx >= words.length) {
+             applyGameState({
+               ...baseState,
+               status: 'finished',
+               totalScore: updatedScore,
+               showHint: false
+             });
+             return;
+           }
+           const nextState = initGameState(words, nextRecordIdx, 'word');
+           nextState.combo = nextCombo;
+           nextState.maxCombo = Math.max(baseState.maxCombo, nextCombo);
+           nextState.totalScore = updatedScore;
+           applyGameState(nextState);
            return;
         }
         return;
       }
 
       // Block input if already at target word length
-      if (typedInput.length >= currentWordTarget.length) {
+      if (typed.length >= wordTarget.length) {
         return;
       }
 
       onTypeSuccess?.();
-      setTypedInput((prev) => prev + key);
-      setGameState((prev) => {
-        return {
-          ...prev,
-          currentCharIndex: prev.currentCharIndex + 1,
-        };
+      applyTypedInput(typed + key);
+      applyGameState({
+        ...baseState,
+        currentCharIndex: baseState.currentCharIndex + 1,
       });
-  }, [gameState, currentRecord, currentWordTarget, typedInput, words, onTypeSuccess, onTypeError, onStepComplete]);
+  }, [applyGameState, applyTypedInput, words, onTypeSuccess, onTypeError, onStepComplete]);
 
   const handleKeyDown = useCallback(
     (e: KeyboardEvent) => {
-      if (gameState.status === 'finished') return;
-      if (!currentRecord) return;
+      const state = gameStateRef.current;
+      if (state.status === 'finished') return;
+      const record = words[state.currentRecordIndex];
+      if (!record) return;
 
       if (e.ctrlKey || e.altKey || e.metaKey || e.key.length > 1) {
         if (e.key === 'Backspace') {
           e.preventDefault();
           onTypeSuccess?.();
-          setTypedInput((prev) => prev.slice(0, -1));
-          setGameState((prev) => {
-            const newCharIdx = Math.max(0, prev.currentCharIndex - 1);
-            const isMatch = currentWordTarget.toLowerCase().startsWith(typedInput.slice(0, -1).toLowerCase());
-            return {
-              ...prev,
-              currentCharIndex: newCharIdx,
-              hasMistakeOnCurrentWord: !isMatch && newCharIdx > 0
-            };
+          const nextTyped = typedInputRef.current.slice(0, -1);
+          applyTypedInput(nextTyped);
+          const wordTarget = state.targetWords[state.currentWordIndex] || '';
+          const newCharIdx = Math.max(0, state.currentCharIndex - 1);
+          const isMatch = wordTarget.toLowerCase().startsWith(nextTyped.toLowerCase());
+          applyGameState({
+            ...state,
+            currentCharIndex: newCharIdx,
+            hasMistakeOnCurrentWord: !isMatch && newCharIdx > 0
           });
         } else if (e.ctrlKey && (e.key === "'" || e.code === 'Quote')) {
             e.preventDefault();
-            playAudio(gameState.targetWords.join(' '));
+            playAudio(state.targetWords.join(' '));
         } else if (e.ctrlKey && (e.key === ';' || e.code === 'Semicolon')) {
             e.preventDefault();
-            setGameState(prev => ({ ...prev, showHint: !prev.showHint }));
+            applyGameState({ ...state, showHint: !state.showHint });
         }
         
         if (e.key !== 'Enter') return;
@@ -390,7 +423,7 @@ export function useSentenceBuilder(
       e.preventDefault();
       processCharacter(e.key);
     },
-    [gameState, currentRecord, currentWordTarget, typedInput, playAudio, onTypeSuccess, processCharacter]
+    [applyGameState, applyTypedInput, playAudio, onTypeSuccess, processCharacter, words]
   );
 
   useEffect(() => {

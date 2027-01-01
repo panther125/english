@@ -338,7 +338,7 @@ export const HomeDashboard: React.FC<Props> = ({
       onSelectCourse(preferred, preferred.mode);
       return;
     }
-    onNavigate(action === 'dictation' ? 'courses' : 'mall');
+    onNavigate('courses');
   };
 
   const changeMonth = (

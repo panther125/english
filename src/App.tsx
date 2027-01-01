@@ -17,6 +17,15 @@ import {
   type AddToCustomCourseInput,
   type CustomCourse,
 } from './hooks/useCustomCourses';
+import {
+  loadStoredAdminSentenceCourseIds,
+  useAdminSentenceCourses,
+  type AdminSentenceCourse,
+  type PublishAdminSentenceInput,
+  type PublishAdminSentenceResult,
+  type UpdateAdminSentenceCourseInput,
+  type UpdateAdminSentenceCourseResult,
+} from './hooks/useAdminSentenceCourses';
 import { loadCourse, loadCourseIndex, loadReaderBooks } from './lib/courseCatalog';
 
 const HomeDashboard = lazy(() =>
@@ -34,8 +43,16 @@ const Playground = lazy(() =>
 const ReaderView = lazy(() =>
   import('./components/ReaderView').then((module) => ({ default: module.ReaderView }))
 );
+const EssayGallery = lazy(() =>
+  import('./components/EssayGallery').then((module) => ({ default: module.EssayGallery }))
+);
 const SecondaryView = lazy(() =>
   import('./components/SecondaryView').then((module) => ({ default: module.SecondaryView }))
+);
+const AdminSentenceUpload = lazy(() =>
+  import('./components/AdminSentenceUpload').then((module) => ({
+    default: module.AdminSentenceUpload,
+  }))
 );
 
 function getCourseChapterIds(course: CourseGroup): string[] {
@@ -75,18 +92,39 @@ function createChunkChapters(
   return chapters;
 }
 
-function buildCustomCourse(course: CustomCourse): CourseGroup {
+function attachSentenceChapters<T extends CourseGroup>(
+  course: T,
+  prefix: string,
+  description: string
+): T {
   return {
     ...course,
     chapters: createChunkChapters(
       course.id,
-      '自定义句子',
+      prefix,
       0,
       course.words.length,
       1,
-      '练习从阅读端收藏的句子，逐句拼写与听写。'
+      description
     ),
   };
+}
+
+function buildCustomCourse(course: CustomCourse): CourseGroup {
+  return attachSentenceChapters(
+    course,
+    '自定义句子',
+    '练习从阅读端收藏的句子，逐句拼写与听写。'
+  );
+}
+
+function buildAdminSentenceCourse(course: AdminSentenceCourse): AdminSentenceCourse {
+  if (course.chapters.length > 0) return course;
+  return attachSentenceChapters(
+    course,
+    '句子章节',
+    '练习管理员上传的句子，逐句拼写与听写。'
+  );
 }
 
 const MY_COURSES_KEY = 'julebu_my_course_packs_v2';
@@ -98,8 +136,8 @@ const SCENARIO_MERGE_MIGRATION_KEY = 'julebu_scenario_courses_merged_v1';
 const EXTRA_COURSES_MIGRATION_KEY = 'julebu_extra_courses_added_v1';
 const HIGH_FREQUENCY_COURSE_ID = 'high-frequency-function-words';
 
-function mergeUnique(base: string[], extra: string[]): string[] {
-  return Array.from(new Set([...base, ...extra]));
+function mergeUnique(...lists: string[][]): string[] {
+  return Array.from(new Set(lists.flat()));
 }
 
 function loadSavedMyCourseIds(): string[] | null {
@@ -117,10 +155,11 @@ function loadSavedMyCourseIds(): string[] | null {
 function resolveMyCourseIds(catalog: CourseSummary[]): string[] {
   const validCatalogIds = new Set(catalog.map((course) => course.id));
   const customIds = loadStoredCustomCourseIds();
-  const customIdSet = new Set(customIds);
+  const adminIds = loadStoredAdminSentenceCourseIds();
+  const localIdSet = new Set([...customIds, ...adminIds]);
   const saved = loadSavedMyCourseIds();
   let ids = saved
-    ? saved.filter((id) => validCatalogIds.has(id) || customIdSet.has(id))
+    ? saved.filter((id) => validCatalogIds.has(id) || localIdSet.has(id))
     : catalog.map((course) => course.id);
 
   const collectionIds = (collection: CourseSummary['collection']) =>
@@ -155,7 +194,7 @@ function resolveMyCourseIds(catalog: CourseSummary[]): string[] {
     ids = mergeUnique(ids, collectionIds('extra'));
     localStorage.setItem(EXTRA_COURSES_MIGRATION_KEY, '1');
   }
-  return mergeUnique(ids, customIds);
+  return mergeUnique(ids, customIds, adminIds);
 }
 
 interface ActiveCourseState {
@@ -204,6 +243,12 @@ function App() {
     isTaskClaimed,
   } = useLearningActivity();
   const { customCourses, addToCustomCourse, removeCustomCourse } = useCustomCourses();
+  const {
+    adminCourses,
+    publishAdminSentences,
+    updateAdminCourse,
+    removeAdminCourse,
+  } = useAdminSentenceCourses();
 
   const customEntries = useMemo(
     () =>
@@ -222,13 +267,34 @@ function App() {
       }),
     [customCourses]
   );
-  const customCourseLookup = useMemo(
-    () => new Map(customEntries.map(({ course }) => [course.id, course])),
-    [customEntries]
+  const adminEntries = useMemo(
+    () =>
+      adminCourses.map((course) => {
+        const fullCourse = buildAdminSentenceCourse(course);
+        const summary: CourseSummary = {
+          id: fullCourse.id,
+          category: fullCourse.category,
+          title: fullCourse.title,
+          mode: 'themes',
+          chapterCount: fullCourse.chapters.length || 1,
+          wordCount: fullCourse.words.length,
+          collection: 'admin',
+        };
+        return { course: fullCourse, summary };
+      }),
+    [adminCourses]
+  );
+  const localEntries = useMemo(
+    () => [...customEntries, ...adminEntries],
+    [customEntries, adminEntries]
+  );
+  const localCourseLookup = useMemo(
+    () => new Map(localEntries.map(({ course }) => [course.id, course])),
+    [localEntries]
   );
   const allCourseEntries = useMemo(
-    () => [...(catalogCourses ?? []), ...customEntries.map(({ summary }) => summary)],
-    [catalogCourses, customEntries]
+    () => [...(catalogCourses ?? []), ...localEntries.map(({ summary }) => summary)],
+    [catalogCourses, localEntries]
   );
   const validCatalogIds = useMemo(
     () => new Set((catalogCourses ?? []).map((course) => course.id)),
@@ -236,11 +302,11 @@ function App() {
   );
   const loadCourseById = useCallback(
     (courseId: string) => {
-      const customCourse = customCourseLookup.get(courseId);
-      if (customCourse) return Promise.resolve(customCourse);
+      const localCourse = localCourseLookup.get(courseId);
+      if (localCourse) return Promise.resolve(localCourse);
       return loadCourse(courseId);
     },
-    [customCourseLookup]
+    [localCourseLookup]
   );
 
   useEffect(() => {
@@ -308,9 +374,9 @@ function App() {
         title: entry.title,
         mode,
       });
-      const customCourse = customCourseLookup.get(entry.id);
-      if (customCourse) {
-        setPreviewState({ status: 'ready', course: customCourse, mode });
+      const localCourse = localCourseLookup.get(entry.id);
+      if (localCourse) {
+        setPreviewState({ status: 'ready', course: localCourse, mode });
         return;
       }
       loadCourse(entry.id)
@@ -329,7 +395,7 @@ function App() {
           });
         });
     },
-    [customCourseLookup]
+    [localCourseLookup]
   );
 
   const startCourse = useCallback(
@@ -483,6 +549,58 @@ function App() {
     [startCourse]
   );
 
+  const handlePublishAdminSentences = useCallback(
+    (input: PublishAdminSentenceInput): PublishAdminSentenceResult => {
+      const result = publishAdminSentences(input);
+      if (result.added > 0) {
+        const courseId = result.course.id;
+        setMyCourseIds((current) =>
+          current.includes(courseId) ? current : [...current, courseId]
+        );
+      }
+      return {
+        ...result,
+        course: buildAdminSentenceCourse(result.course),
+      };
+    },
+    [publishAdminSentences]
+  );
+
+  const handleUpdateAdminCourse = useCallback(
+    (
+      input: UpdateAdminSentenceCourseInput
+    ): UpdateAdminSentenceCourseResult => {
+      const result = updateAdminCourse(input);
+      if (result.course) {
+        const courseId = result.course.id;
+        setMyCourseIds((current) =>
+          current.includes(courseId) ? current : [...current, courseId]
+        );
+        return {
+          ...result,
+          course: buildAdminSentenceCourse(result.course),
+        };
+      }
+      return result;
+    },
+    [updateAdminCourse]
+  );
+
+  const handleDeleteAdminCourse = useCallback(
+    (courseId: string) => {
+      removeAdminCourse(courseId);
+      setMyCourseIds((current) => current.filter((id) => id !== courseId));
+    },
+    [removeAdminCourse]
+  );
+
+  const handleStartAdminCourse = useCallback(
+    (course: CourseGroup) => {
+      handleStartCustomCourse(course, 'themes');
+    },
+    [handleStartCustomCourse]
+  );
+
   if (activeState) {
     const practiceCourse = activeState.range
       ? {
@@ -598,10 +716,9 @@ function App() {
               />
             </Suspense>
           )}
-          {(view === 'courses' || view === 'mall') && (
+          {view === 'courses' && (
             <Suspense fallback={<PageLoading label="正在加载课程库…" />}>
               <CourseLibrary
-                variant={view === 'mall' ? 'mall' : 'courses'}
                 courseEntries={allCourseEntries}
                 myCourseIds={myCourseIds}
                 progress={progress}
@@ -610,6 +727,11 @@ function App() {
                 onRemoveCoursePack={handleRemoveCoursePack}
                 onNavigate={handleNavigate}
               />
+            </Suspense>
+          )}
+          {view === 'essays' && (
+            <Suspense fallback={<PageLoading label="正在加载作文赏析…" />}>
+              <EssayGallery />
             </Suspense>
           )}
           {view === 'reader' &&
@@ -646,10 +768,23 @@ function App() {
                 />
               </Suspense>
             ))}
+          {view === 'admin' && (
+            <Suspense fallback={<PageLoading label="正在加载管理员页面…" />}>
+              <AdminSentenceUpload
+                courses={adminEntries.map(({ course }) => course)}
+                onPublishSentences={handlePublishAdminSentences}
+                onUpdateCourse={handleUpdateAdminCourse}
+                onDeleteCourse={handleDeleteAdminCourse}
+                onStartCourse={handleStartAdminCourse}
+                onNavigate={handleNavigate}
+              />
+            </Suspense>
+          )}
           {view !== 'home' &&
             view !== 'courses' &&
-            view !== 'mall' &&
-            view !== 'reader' && (
+            view !== 'essays' &&
+            view !== 'reader' &&
+            view !== 'admin' && (
               <Suspense fallback={<PageLoading label="正在加载页面…" />}>
                 <SecondaryView
                   view={view}

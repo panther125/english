@@ -41,7 +41,8 @@ export type CourseCollection =
   | 'theme'
   | 'exam'
   | 'dictation'
-  | 'custom';
+  | 'custom'
+  | 'admin';
 
 export interface CourseSummary {
   id: string;
